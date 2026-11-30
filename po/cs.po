@@ -12,19 +12,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fractal\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/fractal/issues\n"
-"POT-Creation-Date: 2026-11-16 13:17+0000\n"
-"PO-Revision-Date: 2026-11-23 14:43+0100\n"
-"Last-Translator: Patrik Sivek <patriksivek@gnome.org>\n"
+"POT-Creation-Date: 2026-11-30 09:16+0000\n"
+"PO-Revision-Date: 2026-11-30 11:02+0100\n"
+"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: Czech\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Gtranslator 51.0\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.Fractal.desktop.in.in:2
-#: data/org.gnome.Fractal.metainfo.xml.in.in:7
+#: data/org.gnome.Fractal.desktop.in.in:2 data/org.gnome.Fractal.metainfo.xml.in.in:7
 #: src/login/session_setup_view.blp:22 src/window.blp:9
 msgid "Fractal"
 msgstr "Fractal"
@@ -84,14 +83,14 @@ msgstr "Konverzujte na Matrixu"
 
 #: data/org.gnome.Fractal.metainfo.xml.in.in:10
 msgid ""
-"Fractal is a Matrix messaging app for GNOME written in Rust. Its interface "
-"is optimized for collaboration in large groups, such as free software "
-"projects, and will fit all screens, big or small."
+"Fractal is a Matrix messaging app for GNOME written in Rust. Its interface is "
+"optimized for collaboration in large groups, such as free software projects, and "
+"will fit all screens, big or small."
 msgstr ""
-"Fractal je aplikace pro komunikaci ve skupinách Matrix pro pracovní "
-"prostředí GNOME. Je napsaná v jazyce Rust a její uživatelské rozhraní je "
-"optimalizované pro spolupráci ve velkých skupinách, jako jsou různé otevřené "
-"softwarové projekty, a hodí se na všechny obrazovky, velké i malé."
+"Fractal je aplikace pro komunikaci ve skupinách Matrix pro pracovní prostředí "
+"GNOME. Je napsaná v jazyce Rust a její uživatelské rozhraní je optimalizované pro "
+"spolupráci ve velkých skupinách, jako jsou různé otevřené softwarové projekty, a "
+"hodí se na všechny obrazovky, velké i malé."
 
 #: data/org.gnome.Fractal.metainfo.xml.in.in:14
 msgid "Highlights:"
@@ -99,11 +98,11 @@ msgstr "Hlavní přednosti:"
 
 #: data/org.gnome.Fractal.metainfo.xml.in.in:16
 msgid ""
-"Find rooms to discuss your favorite topics, or talk privately to people, "
-"securely thanks to end-to-end encryption"
+"Find rooms to discuss your favorite topics, or talk privately to people, securely "
+"thanks to end-to-end encryption"
 msgstr ""
-"Najděte místnosti, kde můžete diskutovat o svých oblíbených tématech nebo "
-"mluvit soukromě s lidmi, bezpečně díky end-to-end šifrování"
+"Najděte místnosti, kde můžete diskutovat o svých oblíbených tématech nebo mluvit "
+"soukromě s lidmi, bezpečně díky end-to-end šifrování"
 
 #: data/org.gnome.Fractal.metainfo.xml.in.in:17
 msgid "Send rich formatted messages, files, or your current location"
@@ -111,11 +110,11 @@ msgstr "Odesílejte formátované zprávy, soubory nebo svou aktuální polohu"
 
 #: data/org.gnome.Fractal.metainfo.xml.in.in:18
 msgid ""
-"Reply to specific messages, react with emoji, mention users or rooms, edit "
-"or remove messages"
+"Reply to specific messages, react with emoji, mention users or rooms, edit or "
+"remove messages"
 msgstr ""
-"Odpovídejte na konkrétní zprávy, reagujte pomocí emotikonů, zmiňujte "
-"uživatele nebo místnosti, upravujte nebo odebírejte zprávy"
+"Odpovídejte na konkrétní zprávy, reagujte pomocí emotikonů, zmiňujte uživatele "
+"nebo místnosti, upravujte nebo odebírejte zprávy"
 
 #: data/org.gnome.Fractal.metainfo.xml.in.in:19
 msgid "View images, and play audio and video directly in the conversation"
@@ -171,89 +170,93 @@ msgstr "Soubor"
 msgid "Choose…"
 msgstr "Vybrat…"
 
+#. Translators: 'Room encryption keys' are encryption keys for
+#. all rooms.
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:150
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:151
 #: src/account_settings/encryption_page/mod.blp:150
 msgid "Export Room Encryption Keys"
 msgstr "Exportovat šifrovací klíče místnosti"
 
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:153
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:154
 msgid ""
-"Exporting your room encryption keys allows you to make a backup to be able "
-"to decrypt your messages in end-to-end encrypted rooms on another device or "
-"with another Matrix client."
+"Exporting your room encryption keys allows you to make a backup to be able to "
+"decrypt your messages in end-to-end encrypted rooms on another device or with "
+"another Matrix client."
 msgstr ""
-"Exportování šifrovacích klíčů místnosti vám umožní vytvořit zálohu, abyste "
-"mohli dešifrovat své zprávy v místnostech s koncovým šifrováním na jiném "
-"zařízení nebo pomocí jiného klienta Matrixu."
+"Exportování šifrovacích klíčů místnosti vám umožní vytvořit zálohu, abyste mohli "
+"dešifrovat své zprávy v místnostech s koncovým šifrováním na jiném zařízení nebo "
+"pomocí jiného klienta Matrixu."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:156
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:157
 msgid ""
-"The backup must be stored in a safe place and must be protected with a "
-"strong passphrase that will be used to encrypt the data."
+"The backup must be stored in a safe place and must be protected with a strong "
+"passphrase that will be used to encrypt the data."
 msgstr ""
-"Záloha musí být uložena na bezpečném místě a musí být chráněna silnou "
-"přístupovou frází, která bude použita k šifrování dat."
+"Záloha musí být uložena na bezpečném místě a musí být chráněna silnou přístupovou "
+"frází, která bude použita k šifrování dat."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:159
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:160
 msgid "Export Keys"
 msgstr "Exportovat klíče"
 
+#. Translators: 'Room encryption keys' are encryption keys for
+#. all rooms.
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:162
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:164
 #: src/account_settings/encryption_page/mod.blp:159
 msgid "Import Room Encryption Keys"
 msgstr "Importovat šifrovací klíče místnosti"
 
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:165
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:167
 msgid ""
-"Importing your room encryption keys allows you to decrypt your messages in "
-"end-to-end encrypted rooms with a previous backup from a Matrix client."
+"Importing your room encryption keys allows you to decrypt your messages in end-to-"
+"end encrypted rooms with a previous backup from a Matrix client."
 msgstr ""
 "Importování šifrovacích klíčů místnosti vám umožní dešifrovat vaše zprávy v "
 "místnostech s koncovým šifrováním pomocí předchozí zálohy z klienta Matrixu."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:168
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:170
 msgid "Enter the passphrase provided when the backup file was created."
 msgstr "Zadejte přístupové heslo poskytnuté při vytváření záložního souboru."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:171
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:173
 msgid "Import Keys"
 msgstr "Importovat klíče"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:184
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:186
 #: src/components/avatar/editable.rs:513
 msgid "Choose"
 msgstr "Vybrat"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:193
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:195
 msgid "fractal-encryption-keys"
 msgstr "fractal-šifrovací-klíče"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:199
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:201
 msgid "Save Encryption Keys To…"
 msgstr "Uložit šifrovací klíče do…"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:202
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:204
 msgid "Import Encryption Keys From…"
 msgstr "Importovat šifrovací klíče z…"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:215
-#: src/utils/matrix/media_message.rs:258
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:217
+#: src/utils/matrix/media_message.rs:259
 msgid "Could not access file"
 msgstr "Nezdařilo se získat přístup k souboru"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:244
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:246
 msgid "Passphrases do not match"
 msgstr "Přístupové fráze se neshodují"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:321
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:323
 msgid "Room encryption keys exported successfully"
 msgstr "Šifrovací klíče místnosti byly úspěšně exportovány"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:327
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:329
 #, rust-format
 msgid "Imported 1 room encryption key"
 msgid_plural "Imported {n} room encryption keys"
@@ -261,15 +264,15 @@ msgstr[0] "Byl importován šifrovací klíč 1 místnosti"
 msgstr[1] "Byly importovány šifrovací klíče {n} místností"
 msgstr[2] "Byly importovány šifrovací klíče {n} místností"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:341
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:343
 msgid "Could not export the keys"
 msgstr "Nezdařilo se exportovat klíče"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:354
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:356
 msgid "The passphrase doesn't match the one used to export the keys."
 msgstr "Přístupová fráze se neshoduje s heslem použitým k exportu klíčů."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:359
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:361
 msgid "Could not import the keys"
 msgstr "Nezdařilo se importovat klíče"
 
@@ -283,11 +286,10 @@ msgstr "Šifrovací identita"
 
 #: src/account_settings/encryption_page/mod.blp:11
 msgid ""
-"Allows you to verify other Matrix accounts and automatically trust their "
-"verified sessions"
+"Allows you to verify other Matrix accounts and automatically trust their verified "
+"sessions"
 msgstr ""
-"Umožňuje ověřit další účty Matrix a automaticky důvěřovat jejich ověřeným "
-"sezením"
+"Umožňuje ověřit další účty Matrix a automaticky důvěřovat jejich ověřeným sezením"
 
 #: src/account_settings/encryption_page/mod.blp:75
 msgid "Account Recovery"
@@ -295,11 +297,11 @@ msgstr "Obnovení účtu"
 
 #: src/account_settings/encryption_page/mod.blp:77
 msgid ""
-"Allows to fully recover your account with a recovery key or passphrase, if "
-"you ever lose access to all your sessions"
+"Allows to fully recover your account with a recovery key or passphrase, if you "
+"ever lose access to all your sessions"
 msgstr ""
-"Umožňuje plně obnovit váš účet pomocí klíče pro obnovení nebo přístupové "
-"fráze, pokud někdy ztratíte přístup ke všem svým sezením"
+"Umožňuje plně obnovit váš účet pomocí klíče pro obnovení nebo přístupové fráze, "
+"pokud někdy ztratíte přístup ke všem svým sezením"
 
 #: src/account_settings/encryption_page/mod.rs:151
 msgid "No Crypto Identity"
@@ -359,8 +361,7 @@ msgid "Account Recovery Disabled"
 msgstr "Obnovení účtu zakázáno"
 
 #: src/account_settings/encryption_page/mod.rs:226
-msgid ""
-"Enable recovery to be able to restore your account without another device"
+msgid "Enable recovery to be able to restore your account without another device"
 msgstr "Povolte obnovení, abyste mohli obnovit svůj účet bez dalšího zařízení"
 
 #: src/account_settings/encryption_page/mod.rs:232
@@ -475,11 +476,11 @@ msgstr ""
 #. Translators: Deactivation is a permanent action that occurs on the server.
 #: src/account_settings/general_page/deactivate_account_subpage.blp:59
 msgid ""
-"To confirm that you really want to deactivate this account, type in your "
-"Matrix user ID:"
+"To confirm that you really want to deactivate this account, type in your Matrix "
+"user ID:"
 msgstr ""
-"Abyste potvrdili, že jej opravdu chcete deaktivovat, zadejte své uživatelské "
-"ID Matrixu:"
+"Abyste potvrdili, že jej opravdu chcete deaktivovat, zadejte své uživatelské ID "
+"Matrixu:"
 
 #: src/account_settings/general_page/deactivate_account_subpage.rs:156
 msgid "Account successfully deactivated"
@@ -513,11 +514,11 @@ msgstr "Odhlášení se nezdařilo"
 
 #: src/account_settings/general_page/log_out_subpage.blp:121
 msgid ""
-"Logging out of this session failed. You can try again, or, if this is a "
-"permanent error, you can remove the session."
+"Logging out of this session failed. You can try again, or, if this is a permanent "
+"error, you can remove the session."
 msgstr ""
-"Odhlášení z tohoto sezení se nezdařilo. Můžete to zkusit znovu, nebo pokud "
-"se jedná o trvalou chybu, můžete sezení odstranit."
+"Odhlášení z tohoto sezení se nezdařilo. Můžete to zkusit znovu, nebo pokud se "
+"jedná o trvalou chybu, můžete sezení odstranit."
 
 #: src/account_settings/general_page/log_out_subpage.blp:136
 #: src/account_settings/user_session/user_session_list_subpage.blp:83
@@ -533,11 +534,10 @@ msgstr "Zkusit znovu"
 #: src/account_settings/general_page/log_out_subpage.blp:147
 msgid ""
 "Removing the session deletes the associated data from the system, but your "
-"homeserver and other sessions will not be aware that this session was logged "
-"out."
+"homeserver and other sessions will not be aware that this session was logged out."
 msgstr ""
-"Odstraněním sezení odstraníte přidružená data ze systému, ale váš domovský "
-"server a další sezení nebudou vědět, že toto sezení bylo odhlášeno."
+"Odstraněním sezení odstraníte přidružená data ze systému, ale váš domovský server "
+"a další sezení nebudou vědět, že toto sezení bylo odhlášeno."
 
 #: src/account_settings/general_page/log_out_subpage.blp:162
 msgid "Remove Session"
@@ -545,23 +545,22 @@ msgstr "Smazat sezení"
 
 #: src/account_settings/general_page/log_out_subpage.rs:83
 msgid ""
-"The crypto identity and account recovery are not set up properly. If this is "
-"your last connected session and you have no recent local backup of your "
-"encryption keys, you will not be able to restore your account."
+"The crypto identity and account recovery are not set up properly. If this is your "
+"last connected session and you have no recent local backup of your encryption "
+"keys, you will not be able to restore your account."
 msgstr ""
-"Šifrovací identita a obnovení účtu nejsou správně nastaveny. Pokud je toto "
-"vaše poslední připojené sezení a nemáte žádnou nedávnou místní zálohu vašich "
+"Šifrovací identita a obnovení účtu nejsou správně nastaveny. Pokud je toto vaše "
+"poslední připojené sezení a nemáte žádnou nedávnou místní zálohu vašich "
 "šifrovacích klíčů, nebudete moci obnovit svůj účet."
 
 #: src/account_settings/general_page/log_out_subpage.rs:91
 msgid ""
-"This is your last connected session. Make sure that you can still access "
-"your recovery key or passphrase, or to backup your encryption keys before "
-"logging out."
+"This is your last connected session. Make sure that you can still access your "
+"recovery key or passphrase, or to backup your encryption keys before logging out."
 msgstr ""
-"Toto je vaše poslední připojené sezení. Před odhlášením se ujistěte, že máte "
-"stále přístup ke svému klíči pro obnovení či přístupové frázi nebo zálohujte "
-"své šifrovací klíče."
+"Toto je vaše poslední připojené sezení. Před odhlášením se ujistěte, že máte stále "
+"přístup ke svému klíči pro obnovení či přístupové frázi nebo zálohujte své "
+"šifrovací klíče."
 
 #: src/account_settings/general_page/mod.blp:6
 msgid "General"
@@ -605,8 +604,8 @@ msgstr "Správa účtu"
 msgid "Advanced Information"
 msgstr "Upřesňující informace"
 
-#: src/account_settings/general_page/mod.blp:104
-#: src/login/homeserver_page.blp:6 src/login/homeserver_page.blp:44
+#: src/account_settings/general_page/mod.blp:104 src/login/homeserver_page.blp:6
+#: src/login/homeserver_page.blp:44
 msgid "Homeserver"
 msgstr "Domovský server"
 
@@ -655,55 +654,55 @@ msgstr "Nezdařilo se načíst soubor"
 msgid "Could not upload avatar"
 msgstr "Nezdařilo se nahrát avatar"
 
-#: src/account_settings/general_page/mod.rs:389
+#: src/account_settings/general_page/mod.rs:390
 #: src/session_view/room_details/edit_details_subpage.rs:236
 msgid "Could not change avatar"
 msgstr "Nezdařilo se změnit avatar"
 
-#: src/account_settings/general_page/mod.rs:406
+#: src/account_settings/general_page/mod.rs:407
 #: src/session_view/room_details/edit_details_subpage.rs:261
 msgid "Remove Avatar?"
 msgstr "Odebrat avatar?"
 
-#: src/account_settings/general_page/mod.rs:407
+#: src/account_settings/general_page/mod.rs:408
 msgid "Do you really want to remove your avatar?"
 msgstr "Opravdu chcete odebrat váš avatar?"
 
-#: src/account_settings/general_page/mod.rs:410
+#: src/account_settings/general_page/mod.rs:411
 #: src/components/dialogs/message_dialogs.rs:58
 #: src/components/dialogs/message_dialogs.rs:323
 #: src/components/dialogs/message_dialogs.rs:409
-#: src/components/dialogs/message_dialogs.rs:469
-#: src/components/dialogs/message_dialogs.rs:491
-#: src/components/dialogs/message_dialogs.rs:513
+#: src/components/dialogs/message_dialogs.rs:470
+#: src/components/dialogs/message_dialogs.rs:492
+#: src/components/dialogs/message_dialogs.rs:514
 #: src/identity_verification_view/confirm_qr_code_page.blp:55
 #: src/session_view/room_details/edit_details_subpage.rs:267
-#: src/session_view/room_details/general_page.rs:1021
+#: src/session_view/room_details/general_page.rs:1025
 #: src/session_view/room_details/upgrade_dialog/mod.blp:134
-#: src/session_view/room_history/event_actions/group.rs:584
-#: src/session_view/room_history/event_actions/group.rs:648
+#: src/session_view/room_history/event_actions/group.rs:602
+#: src/session_view/room_history/event_actions/group.rs:666
 #: src/session_view/room_history/message_toolbar/mod.blp:72
 #: src/session_view/room_history/verification_info_bar.rs:177
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: src/account_settings/general_page/mod.rs:411
+#: src/account_settings/general_page/mod.rs:412
 #: src/components/dialogs/message_dialogs.rs:232
 #: src/session_view/room_details/edit_details_subpage.rs:268
-#: src/session_view/room_history/event_actions/group.rs:585
+#: src/session_view/room_history/event_actions/group.rs:603
 msgid "Remove"
 msgstr "Odebrat"
 
-#: src/account_settings/general_page/mod.rs:445
+#: src/account_settings/general_page/mod.rs:447
 #: src/session_view/room_details/edit_details_subpage.rs:293
 msgid "Could not remove avatar"
 msgstr "Nezdařilo se odstranit avatar"
 
-#: src/account_settings/general_page/mod.rs:494
+#: src/account_settings/general_page/mod.rs:496
 msgid "Name changed successfully"
 msgstr "Jméno bylo úspěšně změněno"
 
-#: src/account_settings/general_page/mod.rs:544
+#: src/account_settings/general_page/mod.rs:548
 msgid "Could not change display name"
 msgstr "Nezdařilo se změnit zobrazované jméno"
 
@@ -730,11 +729,9 @@ msgstr "Globální"
 
 #: src/account_settings/notifications_page.blp:25
 msgid ""
-"Which messages trigger notifications in rooms that do not have more specific "
-"rules"
+"Which messages trigger notifications in rooms that do not have more specific rules"
 msgstr ""
-"Které zprávy spouštějí oznámení v místnostech, které nemají konkrétnější "
-"pravidla"
+"Které zprávy spouštějí oznámení v místnostech, které nemají konkrétnější pravidla"
 
 #: src/account_settings/notifications_page.blp:28
 msgid "All messages in all rooms"
@@ -743,8 +740,7 @@ msgstr "Všechny zprávy ve všech místnostech"
 #: src/account_settings/notifications_page.blp:34
 msgid "All messages in direct chats, and mentions and keywords in all rooms"
 msgstr ""
-"Všechny zprávy v přímých konverzacích a zmínky a klíčová slova ve všech "
-"místnostech"
+"Všechny zprávy v přímých konverzacích a zmínky a klíčová slova ve všech místnostech"
 
 #: src/account_settings/notifications_page.blp:40
 msgid "Only mentions and keywords in all rooms"
@@ -756,11 +752,11 @@ msgstr "Klíčová slova"
 
 #: src/account_settings/notifications_page.blp:49
 msgid ""
-"Messages that contain one of these keywords trigger notifications. Matching "
-"on these keywords is case-insensitive."
+"Messages that contain one of these keywords trigger notifications. Matching on "
+"these keywords is case-insensitive."
 msgstr ""
-"Zprávy, které obsahují jedno z těchto klíčových slov, spouštějí oznámení. "
-"Při shodě těchto klíčových slov se nerozlišují malá a velká písmena."
+"Zprávy, které obsahují jedno z těchto klíčových slov, spouštějí oznámení. Při "
+"shodě těchto klíčových slov se nerozlišují malá a velká písmena."
 
 #: src/account_settings/notifications_page.blp:61
 #: src/account_settings/notifications_page.blp:62
@@ -793,12 +789,12 @@ msgid "Could not add notification keyword"
 msgstr "Nezdařilo se přidat klíčové slovo pro oznámení"
 
 #: src/account_settings/safety_page/ignored_users_subpage/ignored_user_row.blp:30
-#: src/components/user_page.rs:746
+#: src/components/user_page.rs:748
 msgid "Stop Ignoring"
 msgstr "Přestaňte ignorovat"
 
 #: src/account_settings/safety_page/ignored_users_subpage/ignored_user_row.rs:85
-#: src/components/user_page.rs:767
+#: src/components/user_page.rs:769
 msgid "Could not stop ignoring user"
 msgstr "Ignorování uživatele se nezdařilo zrušit"
 
@@ -821,8 +817,7 @@ msgstr "Žádní ignorovaní uživatelé"
 
 #: src/account_settings/safety_page/ignored_users_subpage/mod.blp:65
 msgid "You can add users to this list from their room member profile"
-msgstr ""
-"Do tohoto seznamu můžete přidat uživatele z jejich profilu člena místnosti"
+msgstr "Do tohoto seznamu můžete přidat uživatele z jejich profilu člena místnosti"
 
 #: src/account_settings/safety_page/mod.blp:6
 msgid "Safety"
@@ -830,12 +825,11 @@ msgstr "Bezpečnost"
 
 #: src/account_settings/safety_page/mod.blp:13
 msgid ""
-"All messages or invitations sent by these users will be ignored. You will "
-"still see some of their activity, like when they join or leave a room."
+"All messages or invitations sent by these users will be ignored. You will still "
+"see some of their activity, like when they join or leave a room."
 msgstr ""
-"Všechny zprávy nebo pozvání odeslané těmito uživateli budou ignorovány. "
-"Stále uvidíte část jejich aktivity, například když se připojí nebo opustí "
-"místnost."
+"Všechny zprávy nebo pozvání odeslané těmito uživateli budou ignorovány. Stále "
+"uvidíte část jejich aktivity, například když se připojí nebo opustí místnost."
 
 #: src/account_settings/safety_page/mod.blp:21
 msgid "Privacy"
@@ -847,11 +841,11 @@ msgstr "Odesílat potvrzení o přečtení"
 
 #: src/account_settings/safety_page/mod.blp:26
 msgid ""
-"Allow other members of the rooms you participate in to track which messages "
-"you have seen"
+"Allow other members of the rooms you participate in to track which messages you "
+"have seen"
 msgstr ""
-"Umožnit ostatním členům místností, kterých jste členem, aby mohli sledovat, "
-"které zprávy jste viděli"
+"Umožnit ostatním členům místností, kterých jste členem, aby mohli sledovat, které "
+"zprávy jste viděli"
 
 #: src/account_settings/safety_page/mod.blp:31
 msgid "Send Typing Notifications"
@@ -859,11 +853,11 @@ msgstr "Odesílat upozornění o psaní"
 
 #: src/account_settings/safety_page/mod.blp:32
 msgid ""
-"Allow other members of the rooms you participate in to see when you are "
-"typing a message"
+"Allow other members of the rooms you participate in to see when you are typing a "
+"message"
 msgstr ""
-"Umožnit ostatním členům místností, kterých jste členem, aby viděli, když "
-"píšete zprávu"
+"Umožnit ostatním členům místností, kterých jste členem, aby viděli, když píšete "
+"zprávu"
 
 #: src/account_settings/safety_page/mod.blp:37
 msgid "Media Previews"
@@ -871,11 +865,11 @@ msgstr "Náhledy médií"
 
 #: src/account_settings/safety_page/mod.blp:39
 msgid ""
-"Which rooms automatically show previews for images and videos. Hidden "
-"previews can always be shown by clicking on the media."
+"Which rooms automatically show previews for images and videos. Hidden previews can "
+"always be shown by clicking on the media."
 msgstr ""
-"Ve kterých místnostech se automaticky zobrazují náhledy obrázků a videí. "
-"Skryté náhledy lze vždy zobrazit kliknutím na médium."
+"Ve kterých místnostech se automaticky zobrazují náhledy obrázků a videí. Skryté "
+"náhledy lze vždy zobrazit kliknutím na médium."
 
 #: src/account_settings/safety_page/mod.blp:43
 msgid "Show in all rooms"
@@ -1012,8 +1006,7 @@ msgstr "Sezení nebylo nalezeno"
 msgid "Confirm Change"
 msgstr "Potvrdit změnu"
 
-#: src/components/action_button.blp:62
-#: src/components/camera/qrcode_scanner.blp:14
+#: src/components/action_button.blp:62 src/components/camera/qrcode_scanner.blp:14
 #: src/login/session_setup_view.blp:16 src/session_view/explore/mod.blp:63
 #: src/session_view/room_details/history_viewer/audio.blp:17
 #: src/session_view/room_details/history_viewer/file.blp:16
@@ -1093,11 +1086,11 @@ msgstr "Ověřit vaše nové sezení"
 
 #: src/components/crypto/identity_setup_view.blp:45
 msgid ""
-"Verifying your session allows you and the people you chat with to be sure "
-"that no one is trying to impersonate you or intercept your conversations."
+"Verifying your session allows you and the people you chat with to be sure that no "
+"one is trying to impersonate you or intercept your conversations."
 msgstr ""
-"Ověření vašeho sezení umožňuje vám i lidem, se kterými konverzujete, mít "
-"jistotu, že se za vás nikdo nepokouší vydávat nebo zachytit vaše konverzace."
+"Ověření vašeho sezení umožňuje vám i lidem, se kterými konverzujete, mít jistotu, "
+"že se za vás nikdo nepokouší vydávat nebo zachytit vaše konverzace."
 
 #: src/components/crypto/identity_setup_view.blp:58
 msgid "Verify With Another Session"
@@ -1134,8 +1127,8 @@ msgstr "Nastavit šifrovací identitu"
 #: src/components/crypto/identity_setup_view.blp:155
 #: src/components/crypto/identity_setup_view.blp:232
 msgid ""
-"Your crypto identity allows you to verify other Matrix accounts and "
-"automatically trust their verified sessions."
+"Your crypto identity allows you to verify other Matrix accounts and automatically "
+"trust their verified sessions."
 msgstr ""
 "Vaše šifrovací identita vám umožňuje ověřit další účty Matrix a automaticky "
 "důvěřovat jejich ověřeným sezením."
@@ -1151,23 +1144,22 @@ msgstr "Nastavit"
 
 #: src/components/crypto/identity_setup_view.blp:245
 msgid ""
-"You should reset your crypto identity if a device that does not belong to "
-"you managed to be verified."
+"You should reset your crypto identity if a device that does not belong to you "
+"managed to be verified."
 msgstr ""
-"Pokud se podařilo ověřit zařízení, které vám nepatří, měli byste resetovat "
-"svou šifrovací identitu."
+"Pokud se podařilo ověřit zařízení, které vám nepatří, měli byste resetovat svou "
+"šifrovací identitu."
 
 #: src/components/crypto/identity_setup_view.blp:257
 msgid "To proceed, you will also need to reset your account recovery key."
-msgstr ""
-"Abyste mohli pokračovat, budete také muset resetovat klíč pro obnovení účtu."
+msgstr "Abyste mohli pokračovat, budete také muset resetovat klíč pro obnovení účtu."
 
-#: src/components/crypto/identity_setup_view.rs:415
+#: src/components/crypto/identity_setup_view.rs:416
 #: src/identity_verification_view/cancelled_page.rs:196
 msgid "Could not send a new verification request"
 msgstr "Nezdařilo se odeslat nový požadavek na ověření"
 
-#: src/components/crypto/identity_setup_view.rs:467
+#: src/components/crypto/identity_setup_view.rs:468
 msgid "Could not create the crypto identity"
 msgstr "Nezdařilo se vytvořit šifrovací identitu"
 
@@ -1177,18 +1169,18 @@ msgstr "Obnovte plný přístup ke svému účtu."
 
 #: src/components/crypto/recovery_setup_view.blp:52
 msgid ""
-"To access the recovery data, we need the recovery passphrase or the recovery "
-"key that is usually set up when you create your account."
+"To access the recovery data, we need the recovery passphrase or the recovery key "
+"that is usually set up when you create your account."
 msgstr ""
-"Pro přístup k datům pro obnovení potřebujeme přístupovou frázi pro obnovení "
-"nebo klíč pro obnovení, který se obvykle nastavuje při vytváření účtu."
+"Pro přístup k datům pro obnovení potřebujeme přístupovou frázi pro obnovení nebo "
+"klíč pro obnovení, který se obvykle nastavuje při vytváření účtu."
 
 #: src/components/crypto/recovery_setup_view.blp:69
 msgid "Recovery Passphrase or Key"
 msgstr "Přístupová fráze nebo klíč pro obnovení"
 
 #: src/components/crypto/recovery_setup_view.blp:77
-#: src/session_view/sidebar/mod.rs:362
+#: src/session_view/sidebar/mod.rs:364
 msgid "Recover"
 msgstr "Obnovit"
 
@@ -1215,8 +1207,7 @@ msgstr "Resetovat zálohu šifrovacích klíčů místnosti"
 
 #: src/components/crypto/recovery_setup_view.blp:176
 msgid ""
-"If you do not provide a new recovery passphrase, a recovery key will be "
-"created."
+"If you do not provide a new recovery passphrase, a recovery key will be created."
 msgstr ""
 "Pokud nezadáte novou přístupovou frázi pro obnovení, bude vytvořen klíč pro "
 "obnovení."
@@ -1225,13 +1216,12 @@ msgstr ""
 #: src/components/crypto/recovery_setup_view.blp:288
 msgid ""
 "You should not reuse the password of your Matrix account as a passphrase. "
-"Otherwise, if someone manages to get your account password, they will also "
-"be able to access all your encrypted conversations and to impersonate you."
+"Otherwise, if someone manages to get your account password, they will also be able "
+"to access all your encrypted conversations and to impersonate you."
 msgstr ""
-"Heslo svého účtu Matrix byste neměli znovu používat jako přístupovou frázi. "
-"V opačném případě, pokud se někomu podaří získat heslo k vašemu účtu, bude "
-"mít také přístup ke všem vašim šifrovaným konverzacím a může se za vás "
-"vydávat."
+"Heslo svého účtu Matrix byste neměli znovu používat jako přístupovou frázi. V "
+"opačném případě, pokud se někomu podaří získat heslo k vašemu účtu, bude mít také "
+"přístup ke všem vašim šifrovaným konverzacím a může se za vás vydávat."
 
 #: src/components/crypto/recovery_setup_view.blp:205
 #: src/components/crypto/recovery_setup_view.blp:305
@@ -1248,15 +1238,13 @@ msgid ""
 "Account recovery allows you to recover your crypto identity and to read your "
 "encrypted messages even if you lose access to all your sessions."
 msgstr ""
-"Obnovení účtu vám umožňuje obnovit vaši šifrovací identitu a číst "
-"zašifrované zprávy, i když ztratíte přístup ke všem svým sezením."
+"Obnovení účtu vám umožňuje obnovit vaši šifrovací identitu a číst zašifrované "
+"zprávy, i když ztratíte přístup ke všem svým sezením."
 
 #: src/components/crypto/recovery_setup_view.blp:276
-msgid ""
-"If you do not provide a recovery passphrase, a recovery key will be created."
+msgid "If you do not provide a recovery passphrase, a recovery key will be created."
 msgstr ""
-"Pokud nezadáte přístupovou frázi pro obnovení, bude vytvořen klíč pro "
-"obnovení."
+"Pokud nezadáte přístupovou frázi pro obnovení, bude vytvořen klíč pro obnovení."
 
 #: src/components/crypto/recovery_setup_view.blp:328
 #: src/components/crypto/recovery_setup_view.blp:354
@@ -1281,16 +1269,16 @@ msgstr "Obnova byla úspěšná, ale data pro obnovu nebyla úplná."
 
 #: src/components/crypto/recovery_setup_view.blp:469
 msgid ""
-"To fix this, you should reset the recovery from a session that has all the "
-"data, and attempt to recover this session again."
+"To fix this, you should reset the recovery from a session that has all the data, "
+"and attempt to recover this session again."
 msgstr ""
-"Chcete-li to vyřešit, měli byste resetovat obnovení ze sezení, které "
-"obsahuje všechna data, a pokusit se toto sezení obnovit znovu."
+"Chcete-li to vyřešit, měli byste resetovat obnovení ze sezení, které obsahuje "
+"všechna data, a pokusit se toto sezení obnovit znovu."
 
 #: src/components/crypto/recovery_setup_view.blp:478
 msgid ""
-"Note that account recovery can have a different name in other Matrix "
-"clients, like “key backup” or “secure backup”."
+"Note that account recovery can have a different name in other Matrix clients, like "
+"“key backup” or “secure backup”."
 msgstr ""
 "Všimněte si, že obnovení účtu může mít v jiných klientech Matrix jiný název, "
 "například „záloha klíče“ nebo „zabezpečená záloha“."
@@ -1308,8 +1296,8 @@ msgid ""
 "Required because the crypto identity in the recovery data is incomplete. "
 "Invalidates the verifications of all users and sessions."
 msgstr ""
-"Vyžadováno, protože šifrovací identita v datech pro obnovení není úplná. "
-"Zruší platnost ověření všech uživatelů a sezení."
+"Vyžadováno, protože šifrovací identita v datech pro obnovení není úplná. Zruší "
+"platnost ověření všech uživatelů a sezení."
 
 #: src/components/crypto/recovery_setup_view.rs:238
 msgid "You might not be able to read your past encrypted messages anymore"
@@ -1317,58 +1305,58 @@ msgstr "Možná již nebudete moci číst své dřívější zašifrované zprá
 
 #: src/components/crypto/recovery_setup_view.rs:244
 msgid ""
-"Required because the backup is not set up properly. You might not be able to "
-"read your past encrypted messages anymore."
+"Required because the backup is not set up properly. You might not be able to read "
+"your past encrypted messages anymore."
 msgstr ""
-"Vyžadováno, protože záloha není správně nastavena. Možná již nebudete moci "
-"číst své dřívější zašifrované zprávy."
+"Vyžadováno, protože záloha není správně nastavena. Možná již nebudete moci číst "
+"své dřívější zašifrované zprávy."
 
 #: src/components/crypto/recovery_setup_view.rs:265
 msgid ""
-"Make sure to store this recovery key in a safe place. You will need it to "
-"recover your account if you lose access to all your sessions."
+"Make sure to store this recovery key in a safe place. You will need it to recover "
+"your account if you lose access to all your sessions."
 msgstr ""
 "Tento klíč pro obnovení uložte na bezpečném místě. Budete jej potřebovat pro "
 "obnovení účtu, pokud ztratíte přístup ke všem svým sezením."
 
 #: src/components/crypto/recovery_setup_view.rs:269
 msgid ""
-"Make sure to remember your passphrase or to store it in a safe place. You "
-"will need it to recover your account if you lose access to all your sessions."
+"Make sure to remember your passphrase or to store it in a safe place. You will "
+"need it to recover your account if you lose access to all your sessions."
 msgstr ""
-"Přístupovou frázi si zapamatujte nebo ji uložte na bezpečném místě. Budete "
-"ji potřebovat pro obnovení účtu, pokud ztratíte přístup ke všem svým sezením."
+"Přístupovou frázi si zapamatujte nebo ji uložte na bezpečném místě. Budete ji "
+"potřebovat pro obnovení účtu, pokud ztratíte přístup ke všem svým sezením."
 
-#: src/components/crypto/recovery_setup_view.rs:330
+#: src/components/crypto/recovery_setup_view.rs:331
 msgid "The recovery passphrase or key is invalid"
 msgstr "Zadaná přístupová fráze nebo klíč pro obnovení jsou neplatné"
 
-#: src/components/crypto/recovery_setup_view.rs:333
+#: src/components/crypto/recovery_setup_view.rs:334
 msgid "Could not access recovery data"
 msgstr "Nezdařilo se získat přístup k datům pro obnovení"
 
-#: src/components/crypto/recovery_setup_view.rs:384
+#: src/components/crypto/recovery_setup_view.rs:385
 msgid "Could not reset the crypto identity"
 msgstr "Nezdařilo se resetovat šifrovací identitu"
 
-#: src/components/crypto/recovery_setup_view.rs:437
-#: src/components/crypto/recovery_setup_view.rs:446
-#: src/components/crypto/recovery_setup_view.rs:471
+#: src/components/crypto/recovery_setup_view.rs:439
+#: src/components/crypto/recovery_setup_view.rs:448
+#: src/components/crypto/recovery_setup_view.rs:473
 msgid "Could not reset account recovery"
 msgstr "Nezdařilo se resetovat obnovení účtu"
 
-#: src/components/crypto/recovery_setup_view.rs:506
+#: src/components/crypto/recovery_setup_view.rs:508
 msgid "Could not reset account recovery key"
 msgstr "Nezdařilo se resetovat obnovovací klíč účtu"
 
-#: src/components/crypto/recovery_setup_view.rs:544
+#: src/components/crypto/recovery_setup_view.rs:546
 msgid "Could not enable account recovery"
 msgstr "Obnovení účtu se nezdařilo aktivovat"
 
 #: src/components/dialogs/auth/in_browser_page.blp:36
 #: src/components/dialogs/auth/mod.blp:4
-#: src/components/dialogs/auth/password_page.blp:36
-#: src/login/in_browser_page.blp:6 src/login/in_browser_page.blp:39
+#: src/components/dialogs/auth/password_page.blp:36 src/login/in_browser_page.blp:6
+#: src/login/in_browser_page.blp:39
 msgid "Authentication"
 msgstr "Ověření"
 
@@ -1377,8 +1365,7 @@ msgid ""
 "Please authenticate the operation via the browser and, once completed, press "
 "confirm"
 msgstr ""
-"Ověřte prosím operaci prostřednictvím prohlížeče a po dokončení stiskněte "
-"Potvrdit"
+"Ověřte prosím operaci prostřednictvím prohlížeče a po dokončení stiskněte Potvrdit"
 
 #: src/components/dialogs/auth/in_browser_page.blp:74
 #: src/login/in_browser_page.blp:77
@@ -1397,11 +1384,11 @@ msgstr "_Zrušit"
 msgid "C_onfirm"
 msgstr "P_otvrdit"
 
-#: src/components/dialogs/auth/mod.rs:314
+#: src/components/dialogs/auth/mod.rs:318
 msgid "The password is invalid."
 msgstr "Heslo je neplatné."
 
-#: src/components/dialogs/auth/mod.rs:316 src/login/mod.rs:625
+#: src/components/dialogs/auth/mod.rs:320 src/login/mod.rs:629
 msgid "An unexpected error occurred."
 msgstr "Došlo k neočekávané chybě."
 
@@ -1416,19 +1403,19 @@ msgstr "Odmítnout pozvání?"
 
 #: src/components/dialogs/message_dialogs.rs:27
 msgid ""
-"Do you really want to decline this invite? You can join this room on your "
-"own later."
+"Do you really want to decline this invite? You can join this room on your own "
+"later."
 msgstr ""
 "Opravdu chcete toto pozvání odmítnout? Později se do této místnosti můžete "
 "připojit sami."
 
 #: src/components/dialogs/message_dialogs.rs:31
 msgid ""
-"Do you really want to decline this invite? You will not be able to join this "
-"room without it."
+"Do you really want to decline this invite? You will not be able to join this room "
+"without it."
 msgstr ""
-"Opravdu chcete toto pozvání odmítnout? Bez něj se do této místnosti nebudete "
-"moci připojit."
+"Opravdu chcete toto pozvání odmítnout? Bez něj se do této místnosti nebudete moci "
+"připojit."
 
 #: src/components/dialogs/message_dialogs.rs:34
 #: src/identity_verification_view/accept_request_page.blp:55
@@ -1447,10 +1434,9 @@ msgstr "Opravdu chcete opustit tuto místnost? Můžete se vrátit později."
 
 #: src/components/dialogs/message_dialogs.rs:44
 msgid ""
-"Do you really want to leave this room? You will not be able to come back "
-"without an invitation."
-msgstr ""
-"Opravdu chcete opustit tuto místnost? Bez pozvání se nebudete moci vrátit."
+"Do you really want to leave this room? You will not be able to come back without "
+"an invitation."
+msgstr "Opravdu chcete opustit tuto místnost? Bez pozvání se nebudete moci vrátit."
 
 #: src/components/dialogs/message_dialogs.rs:47
 msgid "Leave"
@@ -1465,74 +1451,72 @@ msgstr "Ignorovat uživatele {user}"
 msgid "All messages or invitations sent by this user will be ignored"
 msgstr "Všechny zprávy nebo pozvání odeslané tímto uživatelem budou ignorovány"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:132
 #, rust-format
 msgid "Ban {user}?"
 msgstr "Zablokovat uživatele {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:136
 #, rust-format
 msgid ""
-"Are you sure you want to ban {user_id}? They will not be able to join the "
-"room again until someone unbans them."
+"Are you sure you want to ban {user_id}? They will not be able to join the room "
+"again until someone unbans them."
 msgstr ""
-"Opravdu chcete zablokovat uživatele {user_id}? Nebude se moci znovu připojit "
-"k místnosti, dokud zákaz někdo nezruší."
+"Opravdu chcete zablokovat uživatele {user_id}? Nebude se moci znovu připojit k "
+"místnosti, dokud zákaz někdo nezruší."
 
 #. Translators: As in, 'Ban room member'.
-#: src/components/dialogs/message_dialogs.rs:139
-#: src/components/user_page.blp:142
+#: src/components/dialogs/message_dialogs.rs:139 src/components/user_page.blp:142
 #: src/session_view/room_details/permissions/permissions_subpage.blp:240
 msgid "Ban"
 msgstr "Zablokovat"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:150
 #, rust-format
 msgid "Revoke Invite for {user}?"
 msgstr "Zrušit pozvání pro uživatele {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:157
 #, rust-format
 msgid ""
-"Are you sure you want to revoke the invite for {user_id}? They will still be "
-"able to join the room on their own."
+"Are you sure you want to revoke the invite for {user_id}? They will still be able "
+"to join the room on their own."
 msgstr ""
-"Opravdu chcete zrušit pozvání pro uživatele {user_id}? Stále se bude moci "
-"připojit do místnosti sám."
+"Opravdu chcete zrušit pozvání pro uživatele {user_id}? Stále se bude moci připojit "
+"do místnosti sám."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:164
 #, rust-format
 msgid ""
-"Are you sure you want to revoke the invite for {user_id}? They will not be "
-"able to join the room again until someone reinvites them."
+"Are you sure you want to revoke the invite for {user_id}? They will not be able to "
+"join the room again until someone reinvites them."
 msgstr ""
-"Opravdu chcete zrušit pozvání pro uživatele {user_id}? Do místnosti se "
-"nebude moci znovu připojit, dokud jej někdo znovu nepozve."
+"Opravdu chcete zrušit pozvání pro uživatele {user_id}? Do místnosti se nebude moci "
+"znovu připojit, dokud jej někdo znovu nepozve."
 
-#: src/components/dialogs/message_dialogs.rs:168
-#: src/components/user_page.rs:390
+#: src/components/dialogs/message_dialogs.rs:168 src/components/user_page.rs:392
 msgid "Revoke Invite"
 msgstr "Zrušit pozvání"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:175
 #, rust-format
 msgid "Deny Access to {user}?"
 msgstr "Odepřít přístup uživateli {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:181
 #, rust-format
 msgid "Are you sure you want to deny access to {user_id}?"
@@ -1547,88 +1531,86 @@ msgstr "Zamítnout přístup"
 msgid "Kick {user}?"
 msgstr "Vykopnout {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:196
 #, rust-format
 msgid ""
-"Are you sure you want to kick {user_id}? They will still be able to join the "
-"room again on their own."
+"Are you sure you want to kick {user_id}? They will still be able to join the room "
+"again on their own."
 msgstr ""
 "Opravdu chcete vykopnout uživatele {user_id}? Stále se bude moci sám znovu "
 "připojit k místnosti."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:203
 #, rust-format
 msgid ""
-"Are you sure you want to kick {user_id}? They will not be able to join the "
-"room again until someone invites them."
+"Are you sure you want to kick {user_id}? They will not be able to join the room "
+"again until someone invites them."
 msgstr ""
-"Opravdu chcete vykopnout uživatele {user_id}? Do místnosti se nebude moci "
-"znovu připojit, dokud jej někdo nepozve."
+"Opravdu chcete vykopnout uživatele {user_id}? Do místnosti se nebude moci znovu "
+"připojit, dokud jej někdo nepozve."
 
 #. Translators: As in, 'Kick room member'.
-#: src/components/dialogs/message_dialogs.rs:207
-#: src/components/user_page.rs:393
+#: src/components/dialogs/message_dialogs.rs:207 src/components/user_page.rs:395
 #: src/session_view/room_details/permissions/permissions_subpage.blp:228
 msgid "Kick"
 msgstr "Vykopnout"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:218
 #, rust-format
 msgid "Remove Messages Sent by {user}?"
 msgstr "Smazat zprávy odeslané uživatelem {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:224
 #, rust-format
 msgid ""
-"This removes all the messages received from the homeserver. Are you sure you "
-"want to remove 1 message sent by {user_id}? This cannot be undone."
+"This removes all the messages received from the homeserver. Are you sure you want "
+"to remove 1 message sent by {user_id}? This cannot be undone."
 msgid_plural ""
-"This removes all the messages received from the homeserver. Are you sure you "
-"want to remove {n} messages sent by {user_id}? This cannot be undone."
+"This removes all the messages received from the homeserver. Are you sure you want "
+"to remove {n} messages sent by {user_id}? This cannot be undone."
 msgstr[0] ""
-"Toto smaže všechny zprávy přijaté z domovského serveru. Opravdu chcete "
-"smazat 1 zprávu odeslanou uživatelem {user_id}? Toto nelze vrátit zpět."
+"Toto smaže všechny zprávy přijaté z domovského serveru. Opravdu chcete smazat 1 "
+"zprávu odeslanou uživatelem {user_id}? Toto nelze vrátit zpět."
 msgstr[1] ""
-"Toto smaže všechny zprávy přijaté z domovského serveru. Opravdu chcete "
-"smazat {n} zprávy odeslané uživatelem {user_id}? Toto nelze vrátit zpět."
+"Toto smaže všechny zprávy přijaté z domovského serveru. Opravdu chcete smazat {n} "
+"zprávy odeslané uživatelem {user_id}? Toto nelze vrátit zpět."
 msgstr[2] ""
-"Toto smaže všechny zprávy přijaté z domovského serveru. Opravdu chcete "
-"smazat {n} zpráv odeslaných uživatelem {user_id}? Toto nelze vrátit zpět."
+"Toto smaže všechny zprávy přijaté z domovského serveru. Opravdu chcete smazat {n} "
+"zpráv odeslaných uživatelem {user_id}? Toto nelze vrátit zpět."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:238
 #, rust-format
 msgid "No Messages Sent by {user}"
 msgstr "Žádné zprávy odeslané uživatelem {user}"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:244
 #, rust-format
 msgid ""
-"There are no messages received from the homeserver sent by {user_id}. You "
-"can try to load more by going further back in the room history."
+"There are no messages received from the homeserver sent by {user_id}. You can try "
+"to load more by going further back in the room history."
 msgstr ""
-"Nebyly nalezeny žádné zprávy přijaté z domovského serveru odeslané "
-"uživatelem {user_id}. Můžete zkusit načíst další procházením starší historie "
-"místnosti."
+"Nebyly nalezeny žádné zprávy přijaté z domovského serveru odeslané uživatelem "
+"{user_id}. Můžete zkusit načíst další procházením starší historie místnosti."
 
 #: src/components/dialogs/message_dialogs.rs:272
-#: src/session_view/room_history/event_actions/group.rs:630
+#: src/session_view/room_history/event_actions/group.rs:648
 msgid "Reason (optional)"
 msgstr "Důvod (volitelný)"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:296
 #, rust-format
 msgid "Remove the latest message sent by the user"
@@ -1656,92 +1638,91 @@ msgid ""
 "Are you sure you want to mute {user_id}? They will not be able to send new "
 "messages to this room."
 msgstr ""
-"Opravdu chcete ztišit uživatele {user_id}? Nebude moci do této místnosti "
-"posílat nové zprávy."
+"Opravdu chcete ztišit uživatele {user_id}? Nebude moci do této místnosti posílat "
+"nové zprávy."
 
 #: src/components/dialogs/message_dialogs.rs:398
 msgid ""
-"Are you sure you want to mute these members? They will not be able to send "
-"new messages to this room."
+"Are you sure you want to mute these members? They will not be able to send new "
+"messages to this room."
 msgstr ""
-"Opravdu chcete ztišit tyto uživatele? Nebudou moci do této místnosti posílat "
-"nové zprávy."
+"Opravdu chcete ztišit tyto uživatele? Nebudou moci do této místnosti posílat nové "
+"zprávy."
 
-#. Translators: In this string, 'Mute' is a verb, as in 'Mute room member'.
-#: src/components/dialogs/message_dialogs.rs:411
+#. Translators: In this string, 'Mute' is a verb, as in 'Mute room
+#. member'.
+#: src/components/dialogs/message_dialogs.rs:412
 msgid "Mute"
 msgstr "Ztišit"
 
 #. Translators: Do NOT translate the content between '{' and '}',
 #. this is a variable name.
-#: src/components/dialogs/message_dialogs.rs:440
+#: src/components/dialogs/message_dialogs.rs:441
 #, rust-format
 msgid "Promote {user}?"
 msgstr "Povýšit uživatele {user}?"
 
-#: src/components/dialogs/message_dialogs.rs:444
+#: src/components/dialogs/message_dialogs.rs:445
 msgid "Promote Members?"
 msgstr "Povýšit uživatele?"
 
 #. Translators: Do NOT translate the content between '{' and '}',
 #. this is a variable name. The count cannot be zero.
-#: src/components/dialogs/message_dialogs.rs:453
+#: src/components/dialogs/message_dialogs.rs:454
 #, rust-format
 msgid ""
 "If you promote {user_id} to the same level as yours, you will not be able to "
 "demote them in the future."
 msgstr ""
-"Pokud povýšíte uživatele {user_id} na stejnou úroveň, jako je vaše, nebudete "
-"moci úroveň tohoto uživatele v budoucnu snížit."
+"Pokud povýšíte uživatele {user_id} na stejnou úroveň, jako je vaše, nebudete moci "
+"úroveň tohoto uživatele v budoucnu snížit."
 
-#: src/components/dialogs/message_dialogs.rs:458
+#: src/components/dialogs/message_dialogs.rs:459
 msgid ""
-"If you promote these members to the same level as yours, you will not be "
-"able to demote them in the future."
+"If you promote these members to the same level as yours, you will not be able to "
+"demote them in the future."
 msgstr ""
 "Pokud povýšíte tyto uživatele na stejnou úroveň, jako je vaše, nebudete moci "
 "úroveň těchto uživatelů v budoucnu snížit."
 
-#: src/components/dialogs/message_dialogs.rs:470
+#: src/components/dialogs/message_dialogs.rs:471
 msgid "Promote"
 msgstr "Povýšit"
 
 #. / Show a dialog to confirm the demotion of our own user.
-#: src/components/dialogs/message_dialogs.rs:479
+#: src/components/dialogs/message_dialogs.rs:480
 msgid "Demote Yourself?"
 msgstr "Snížit vlastní úroveň?"
 
-#: src/components/dialogs/message_dialogs.rs:481
+#: src/components/dialogs/message_dialogs.rs:482
 msgid ""
-"Are you sure you want to lower your power level? You will need to ask "
-"another member with a higher power level to undo this."
+"Are you sure you want to lower your power level? You will need to ask another "
+"member with a higher power level to undo this."
 msgstr ""
-"Jste si jistí, že chcete snížit svou úroveň oprávnění? Budete muset požádat "
-"jiného člena s vyšší úrovní oprávnění, aby tuto akci zrušil."
+"Jste si jistí, že chcete snížit svou úroveň oprávnění? Budete muset požádat jiného "
+"člena s vyšší úrovní oprávnění, aby tuto akci zrušil."
 
-#: src/components/dialogs/message_dialogs.rs:492
+#: src/components/dialogs/message_dialogs.rs:493
 msgid "Demote"
 msgstr "Snížit úroveň"
 
-#: src/components/dialogs/message_dialogs.rs:503
+#: src/components/dialogs/message_dialogs.rs:504
 msgid "Save Changes?"
 msgstr "Uložit změny?"
 
-#: src/components/dialogs/message_dialogs.rs:505
-msgid ""
-"This page contains unsaved changes. Changes which are not saved will be lost."
+#: src/components/dialogs/message_dialogs.rs:506
+msgid "This page contains unsaved changes. Changes which are not saved will be lost."
 msgstr ""
-"Tato stránka obsahuje neuložené změny. Změny, které se neuloží, budou "
-"ztraceny."
+"Tato stránka obsahuje neuložené změny. Změny, které se neuloží, budou ztraceny."
 
-#: src/components/dialogs/message_dialogs.rs:514
+#: src/components/dialogs/message_dialogs.rs:515
 msgid "Discard"
 msgstr "Zahodit"
 
-#: src/components/dialogs/message_dialogs.rs:515
+#: src/components/dialogs/message_dialogs.rs:516
 #: src/session_view/room_details/edit_details_subpage.blp:98
 #: src/session_view/room_details/history_viewer/file_row.rs:144
-#: src/utils/matrix/media_message.rs:233
+#: src/utils/matrix/media_message.rs:234
 msgid "Save"
 msgstr "Uložit"
 
@@ -1766,33 +1747,32 @@ msgstr "Chcete-li vyhledat místnost, zadejte adresu nebo odkaz"
 
 #. Translators: This is a verb, as in 'Look up Room'.
 #: src/components/dialogs/room_preview.blp:90
-#: src/components/dialogs/room_preview.rs:257
+#: src/components/dialogs/room_preview.rs:258
 msgid "Look Up"
 msgstr "Vyhledat"
 
 #. Translators: This is a verb, as in 'View Room'.
-#: src/components/dialogs/room_preview.rs:254
-#: src/components/dialogs/room_preview.rs:362
+#: src/components/dialogs/room_preview.rs:255
+#: src/components/dialogs/room_preview.rs:363
 #: src/session_view/explore/public_room_row.rs:182
-#: src/session_view/room_history/message_toolbar/mod.rs:382
+#: src/session_view/room_history/message_toolbar/mod.rs:383
 #: src/session_view/room_history/mod.blp:82
 #: src/session_view/room_history/state/creation.blp:20
 msgid "View"
 msgstr "Zobrazit"
 
-#: src/components/dialogs/room_preview.rs:317
+#: src/components/dialogs/room_preview.rs:318
 msgid ""
-"The room details cannot be previewed. It can be because the room is not "
-"known by the homeserver or because its details are private. You can still "
-"try to join it."
+"The room details cannot be previewed. It can be because the room is not known by "
+"the homeserver or because its details are private. You can still try to join it."
 msgstr ""
-"Podrobnosti o místnosti nelze zobrazit. Může to být proto, že domovský "
-"server místnost nezná nebo protože její podrobnosti jsou soukromé. Stále se "
-"můžete zkusit připojit."
+"Podrobnosti o místnosti nelze zobrazit. Může to být proto, že domovský server "
+"místnost nezná nebo protože její podrobnosti jsou soukromé. Stále se můžete zkusit "
+"připojit."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/components/dialogs/room_preview.rs:340
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/components/dialogs/room_preview.rs:341
 #: src/session_view/explore/public_room_row.rs:161
 #, rust-format
 msgid "1 member"
@@ -1801,14 +1781,14 @@ msgstr[0] "1 člen"
 msgstr[1] "{n} členové"
 msgstr[2] "{n} členů"
 
-#: src/components/dialogs/room_preview.rs:364
+#: src/components/dialogs/room_preview.rs:365
 #: src/session_view/explore/public_room_row.rs:187
 msgid "Request an Invite"
 msgstr "Požádat o pozvání"
 
-#: src/components/dialogs/room_preview.rs:366
+#: src/components/dialogs/room_preview.rs:367
 #: src/session_view/explore/public_room_row.rs:195
-#: src/session_view/room_history/message_toolbar/mod.rs:384
+#: src/session_view/room_history/message_toolbar/mod.rs:385
 msgid "Join"
 msgstr "Vstoupit"
 
@@ -1824,11 +1804,11 @@ msgstr "Pozastavit"
 msgid "Play"
 msgstr "Přehrát"
 
-#: src/components/media/audio_player/mod.rs:387
+#: src/components/media/audio_player/mod.rs:388
 msgid "Error reading audio file"
 msgstr "Chyba při čtení zvukového souboru"
 
-#: src/components/media/audio_player/mod.rs:475
+#: src/components/media/audio_player/mod.rs:477
 msgid "Could not retrieve audio file"
 msgstr "Nezdařilo se získat zvukový soubor"
 
@@ -1885,17 +1865,17 @@ msgstr "Více informací"
 
 #: src/components/power_level_selection/row.blp:118
 msgid ""
-"Creator is an immutable role that can be attributed to several users when "
-"creating a room. Creators always have a higher power level than any other "
-"room members, except other creators, and have the permission to do anything "
-"in the room. The only way to demote a creator is to replace the current room "
-"with another one with a different creator, by upgrading the room for example."
+"Creator is an immutable role that can be attributed to several users when creating "
+"a room. Creators always have a higher power level than any other room members, "
+"except other creators, and have the permission to do anything in the room. The "
+"only way to demote a creator is to replace the current room with another one with "
+"a different creator, by upgrading the room for example."
 msgstr ""
 "Tvůrce je neměnná role, kterou lze při vytváření místnosti přiřadit několika "
-"uživatelům. Tvůrci mají vždy vyšší úroveň oprávnění než všichni ostatní "
-"členové místnosti, s výjimkou ostatních tvůrců, a mají oprávnění v místnosti "
-"dělat cokoli. Jediný způsob, jak snížit úroveň tvůrce, je nahradit aktuální "
-"místnost jinou s jiným tvůrcem, například vylepšením místnosti."
+"uživatelům. Tvůrci mají vždy vyšší úroveň oprávnění než všichni ostatní členové "
+"místnosti, s výjimkou ostatních tvůrců, a mají oprávnění v místnosti dělat cokoli. "
+"Jediný způsob, jak snížit úroveň tvůrce, je nahradit aktuální místnost jinou s "
+"jiným tvůrcem, například vylepšením místnosti."
 
 #: src/components/user_page.blp:107
 msgid "Role"
@@ -1931,7 +1911,7 @@ msgstr "Zabezpečení"
 #: src/components/user_page.blp:199
 #: src/identity_verification_view/accept_request_page.blp:66
 #: src/session_view/room_history/verification_info_bar.rs:172
-#: src/session_view/sidebar/mod.rs:355
+#: src/session_view/sidebar/mod.rs:357
 msgid "Verify"
 msgstr "Ověřit"
 
@@ -1944,7 +1924,7 @@ msgid "Create Direct Chat"
 msgstr "Vytvořit přímou konverzaci"
 
 #: src/components/user_page.rs:305
-#: src/session_view/create_direct_chat_dialog/mod.rs:202
+#: src/session_view/create_direct_chat_dialog/mod.rs:203
 msgid "Could not create a new Direct Chat"
 msgstr "Nezdařilo se vytvořit novou přímou konverzaci"
 
@@ -1954,69 +1934,73 @@ msgid "In {room_name}"
 msgstr "V místnosti {room_name}"
 
 #. Translators: As in, 'The room member was invited'.
-#. Translators: This is singular, as in 'Invited Room Member'.
+#. Translators: This is singular, as in 'Invited Room
+#. Member'.
 #: src/components/user_page.rs:347
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:121
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:122
 msgctxt "member"
 msgid "Invited"
 msgstr "Pozván"
 
 #. Translators: As in, 'The room member was banned'.
-#. Translators: This is singular, as in 'Banned Room Member'.
+#. Translators: This is singular, as in 'Banned Room
+#. Member'.
 #: src/components/user_page.rs:351
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:130
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:133
 msgctxt "member"
 msgid "Banned"
 msgstr "Zablokován"
 
-#. Translators: As in, 'The room member requested an invite'.
-#: src/components/user_page.rs:355
+#. Translators: As in, 'The room member requested an
+#. invite'.
+#: src/components/user_page.rs:356
 msgctxt "member"
 msgid "Requested an Invite"
 msgstr "Požádali o pozvání"
 
-#. Translators: As in, 'The room member has an unknown role'.
-#: src/components/user_page.rs:359
+#. Translators: As in, 'The room member has an unknown
+#. role'.
+#: src/components/user_page.rs:361
 msgctxt "member"
 msgid "Unknown"
 msgstr "Neznámý"
 
-#: src/components/user_page.rs:391
+#: src/components/user_page.rs:393
 msgid "Deny Request"
 msgstr "Zamítnout žádost"
 
-#: src/components/user_page.rs:499
+#: src/components/user_page.rs:501
 msgid "Could not change the role"
 msgstr "Nezdařilo se změnit roli"
 
-#: src/components/user_page.rs:520
+#: src/components/user_page.rs:522
 msgid "Could not invite user"
 msgstr "Nezdařilo se pozvat uživatele"
 
-#: src/components/user_page.rs:554
-#: src/session_view/room_history/event_actions/group.rs:722
+#: src/components/user_page.rs:556
+#: src/session_view/room_history/event_actions/group.rs:764
 msgid "Could not revoke invite of user"
 msgstr "Nezdařilo se odvolat pozvání uživatele"
 
-#: src/components/user_page.rs:555
+#: src/components/user_page.rs:557
 msgid "Could not deny access to user"
 msgstr "Zamítnutí přístupu uživateli se nezdařilo"
 
-#: src/components/user_page.rs:556
+#: src/components/user_page.rs:558
 msgid "Could not kick user"
 msgstr "Vykopnutí uživatele se nezdařilo"
 
-#: src/components/user_page.rs:602
+#: src/components/user_page.rs:604
 msgid "Could not ban user"
 msgstr "Zablokování uživatele se nezdařilo"
 
-#: src/components/user_page.rs:633
+#: src/components/user_page.rs:635
 msgid "Could not unban user"
 msgstr "Odblokování uživatele se nezdařilo"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/components/user_page.rs:681
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/components/user_page.rs:683
 #, rust-format
 msgid "Could not remove 1 message sent by the user"
 msgid_plural "Could not remove {n} messages sent by the user"
@@ -2024,31 +2008,31 @@ msgstr[0] "Nezdařilo se odstranit 1 zprávu odeslanou uživatelem"
 msgstr[1] "Nezdařilo se odstranit {n} zprávy odeslané uživatelem"
 msgstr[2] "Nezdařilo se odstranit {n} zpráv odeslaných uživatelem"
 
-#: src/components/user_page.rs:697
+#: src/components/user_page.rs:699
 msgid "Identity verified"
 msgstr "Identita ověřena"
 
-#: src/components/user_page.rs:704
+#: src/components/user_page.rs:706
 msgid "Identity not verified"
 msgstr "Identita nebyla ověřena"
 
-#: src/components/user_page.rs:719
+#: src/components/user_page.rs:721
 msgid "Could not start user verification"
 msgstr "Spuštění ověření uživatele se nezdařilo"
 
-#: src/components/user_page.rs:744
+#: src/components/user_page.rs:746
 msgid "Ignored"
 msgstr "Ignorován"
 
-#: src/components/user_page.rs:749
+#: src/components/user_page.rs:751
 msgid "Not Ignored"
 msgstr "Neignorován"
 
-#: src/components/user_page.rs:750
+#: src/components/user_page.rs:752
 msgid "Ignore"
 msgstr "Ignorovat"
 
-#: src/components/user_page.rs:770 src/session_view/invite.rs:307
+#: src/components/user_page.rs:772 src/session_view/invite.rs:309
 #: src/session_view/sidebar/row.rs:767
 msgid "Could not ignore user"
 msgstr "Ignorování uživatele se nezdařilo"
@@ -2070,35 +2054,31 @@ msgstr "Chyba portálu utajení"
 
 #: src/error_page.blp:59
 msgid ""
-"Fractal relies on a Secret Portal to manage your sensitive session "
-"information and an error occurred while we were trying to restore your "
-"sessions."
+"Fractal relies on a Secret Portal to manage your sensitive session information and "
+"an error occurred while we were trying to restore your sessions."
 msgstr ""
-"Fractal při správě vašich citlivých informací o sezení spoléhá na portál "
-"utajení a při pokusu o obnovení vašeho sezení došlo k chybě."
+"Fractal při správě vašich citlivých informací o sezení spoléhá na portál utajení a "
+"při pokusu o obnovení vašeho sezení došlo k chybě."
 
 #: src/error_page.blp:75
-msgid ""
-"Here are a few things that might help you fix issues with the Secret Portal:"
+msgid "Here are a few things that might help you fix issues with the Secret Portal:"
 msgstr ""
-"Zde je několik věcí, které vám mohou pomoci vyřešit problémy s portálem "
-"utajení:"
+"Zde je několik věcí, které vám mohou pomoci vyřešit problémy s portálem utajení:"
 
 #: src/error_page.blp:94
 msgid ""
-"Make sure you have a Secret Portal Backend Provider installed, like gnome-"
-"keyring."
+"Make sure you have a Secret Portal Backend Provider installed, like gnome-keyring."
 msgstr ""
-"Ujistěte se, že máte nainstalovaného poskytovatele backendu portálu utajení, "
-"jako je gnome-keyring."
+"Ujistěte se, že máte nainstalovaného poskytovatele backendu portálu utajení, jako "
+"je gnome-keyring."
 
 #: src/error_page.blp:119
 msgid ""
-"If you prefer to use a Secret Service Provider instead, you need to allow "
-"Fractal to interact with it, like this:"
+"If you prefer to use a Secret Service Provider instead, you need to allow Fractal "
+"to interact with it, like this:"
 msgstr ""
-"Pokud místo toho dáváte přednost použití poskytovatele služeb utajení, "
-"musíte aplikaci Fractal umožnit interakci s ním, například takto:"
+"Pokud místo toho dáváte přednost použití poskytovatele služeb utajení, musíte "
+"aplikaci Fractal umožnit interakci s ním, například takto:"
 
 #: src/error_page.blp:152
 msgid "Copy Command"
@@ -2110,11 +2090,9 @@ msgstr "Zkontrolujte, zda máte výchozí klíčenku a zda je odemčená."
 
 #: src/error_page.blp:191
 msgid ""
-"Check the application logs and your distribution’s documentation for more "
-"details."
+"Check the application logs and your distribution’s documentation for more details."
 msgstr ""
-"Další podrobnosti naleznete v záznamech aplikace a dokumentaci vaší "
-"distribuce."
+"Další podrobnosti naleznete v záznamech aplikace a dokumentaci vaší distribuce."
 
 #: src/error_page.blp:206
 msgid "Could Not Initialize Session"
@@ -2149,8 +2127,7 @@ msgid ""
 "{user} asked to be verified. Verifying a user increases the security of the "
 "conversation."
 msgstr ""
-"Uživatel {user} požádal o ověření. Ověření uživatele zvyšuje bezpečnost "
-"konverzace."
+"Uživatel {user} požádal o ověření. Ověření uživatele zvyšuje bezpečnost konverzace."
 
 #: src/identity_verification_view/accept_request_page.rs:162
 msgid "Could not decline verification request"
@@ -2168,8 +2145,8 @@ msgstr "Odeslat nový požadavek"
 msgid "The verification was cancelled from the other session."
 msgstr "Ověření bylo zrušeno druhým sezením."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/identity_verification_view/cancelled_page.rs:146
 #, rust-format
 msgid "The verification was cancelled by {user}."
@@ -2237,13 +2214,12 @@ msgstr "Ověřit sezení"
 msgid "Scan this QR code from the other session."
 msgstr "Naskenujte tento QR kód z jiného sezení."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/choose_method_page.rs:190
 #, rust-format
 msgid "Ask {user} to scan this QR code from their session."
-msgstr ""
-"Požádejte uživatele {user}, aby naskenoval tento QR kód ze svého sezení."
+msgstr "Požádejte uživatele {user}, aby naskenoval tento QR kód ze svého sezení."
 
 #: src/identity_verification_view/choose_method_page.rs:199
 msgid "Select a verification method to proceed."
@@ -2282,16 +2258,15 @@ msgstr "Nové sezení je nyní připraveno odesílat a přijímat zabezpečené 
 msgid "Verification Complete"
 msgstr "Ověření dokončeno"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/identity_verification_view/completed_page.rs:131
 #, rust-format
 msgid ""
-"{user} is verified and you can now be sure that your communication will be "
-"private."
+"{user} is verified and you can now be sure that your communication will be private."
 msgstr ""
-"Uživatel {user} je ověřen a nyní si můžete být jisti, že vaše komunikace "
-"bude soukromá."
+"Uživatel {user} je ověřen a nyní si můžete být jisti, že vaše komunikace bude "
+"soukromá."
 
 #: src/identity_verification_view/confirm_qr_code_page.blp:19
 msgid "Confirm Scan"
@@ -2305,8 +2280,8 @@ msgstr "Potvrdit"
 msgid "Does the other session show a confirmation?"
 msgstr "Zobrazuje druhé sezení potvrzení?"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/confirm_qr_code_page.rs:135
 #, rust-format
 msgid "Does {user} see a confirmation on their session?"
@@ -2356,44 +2331,41 @@ msgstr "Naskenovat QR kód"
 
 #: src/identity_verification_view/no_supported_methods_page.blp:48
 msgid ""
-"You can accept this verification from another session or decline it for all "
-"your sessions"
+"You can accept this verification from another session or decline it for all your "
+"sessions"
 msgstr ""
-"Toto ověření můžete přijmout z jiného sezení nebo jej odmítnout pro všechny "
-"vaše sezení"
+"Toto ověření můžete přijmout z jiného sezení nebo jej odmítnout pro všechny vaše "
+"sezení"
 
 #: src/identity_verification_view/no_supported_methods_page.rs:139
-msgid ""
-"None of the methods offered by the other client are supported by Fractal."
+msgid "None of the methods offered by the other client are supported by Fractal."
 msgstr "Fractal nepodporuje žádný ze způsobů nabízených druhým klientem."
 
 #: src/identity_verification_view/no_supported_methods_page.rs:142
 msgid ""
-"A login request was received, but none of the methods offered by the other "
-"client are supported by Fractal."
+"A login request was received, but none of the methods offered by the other client "
+"are supported by Fractal."
 msgstr ""
 "Byl přijat požadavek na přihlášení, ale Fractal nepodporuje žádný ze způsobů "
 "nabízených druhým klientem."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/no_supported_methods_page.rs:151
 #, rust-format
-msgid ""
-"None of the methods offered by {user}’s client are supported by Fractal."
-msgstr ""
-"Fractal nepodporuje žádný ze způsobů nabízených klientem uživatele {user}."
+msgid "None of the methods offered by {user}’s client are supported by Fractal."
+msgstr "Fractal nepodporuje žádný ze způsobů nabízených klientem uživatele {user}."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/no_supported_methods_page.rs:158
 #, rust-format
 msgid ""
-"{user} sent a verification request, but none of the methods offered by the "
-"other client are supported by Fractal."
+"{user} sent a verification request, but none of the methods offered by the other "
+"client are supported by Fractal."
 msgstr ""
-"Uživatel {user} poslal žádost o ověření, ale žádný ze způsobů nabízených "
-"druhým klientem není podporován Fractalem."
+"Uživatel {user} poslal žádost o ověření, ale žádný ze způsobů nabízených druhým "
+"klientem není podporován Fractalem."
 
 #: src/identity_verification_view/no_supported_methods_page.rs:170
 msgid "Decline Verification"
@@ -2405,22 +2377,20 @@ msgstr "Nezdařilo se odmítnout ověření"
 
 #: src/identity_verification_view/qr_code_scanned_page.rs:119
 msgid ""
-"You scanned the QR code successfully. You may need to confirm the "
-"verification from the other session."
+"You scanned the QR code successfully. You may need to confirm the verification "
+"from the other session."
 msgstr ""
-"Úspěšně jste naskenovali QR kód. Možná budete muset potvrdit ověření z "
-"jiného sezení."
+"Úspěšně jste naskenovali QR kód. Možná budete muset potvrdit ověření z jiného "
+"sezení."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/identity_verification_view/qr_code_scanned_page.rs:124
 #, rust-format
 msgid ""
-"You scanned the QR code successfully. {user} may need to confirm the "
-"verification."
+"You scanned the QR code successfully. {user} may need to confirm the verification."
 msgstr ""
-"Úspěšně jste naskenovali QR kód. Uživatel {user} možná bude muset ověření "
-"potvrdit."
+"Úspěšně jste naskenovali QR kód. Uživatel {user} možná bude muset ověření potvrdit."
 
 #: src/identity_verification_view/room_left_page.blp:38
 msgid "You are no longer in the room where the verification was taking place"
@@ -2441,14 +2411,12 @@ msgstr "Shoduje se"
 #: src/identity_verification_view/sas_page.rs:151
 msgid "Check if the same emoji appear in the same order on the other client."
 msgstr ""
-"Zkontrolujte, zda se na druhém klientu zobrazují stejné Emodži ve stejném "
-"pořadí."
+"Zkontrolujte, zda se na druhém klientu zobrazují stejné Emodži ve stejném pořadí."
 
 #: src/identity_verification_view/sas_page.rs:155
 msgid "Check if the same numbers appear in the same order on the other client."
 msgstr ""
-"Zkontrolujte, zda se na druhém klientu zobrazují stejná čísla ve stejném "
-"pořadí."
+"Zkontrolujte, zda se na druhém klientu zobrazují stejná čísla ve stejném pořadí."
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a
 #. variable name.
@@ -2458,19 +2426,19 @@ msgid ""
 "Ask {user} if they see the following emoji appear in the same order on their "
 "screen."
 msgstr ""
-"Zeptejte se uživatele {user}, zda se mu na obrazovce zobrazují následující "
-"Emodži ve stejném pořadí."
+"Zeptejte se uživatele {user}, zda se mu na obrazovce zobrazují následující Emodži "
+"ve stejném pořadí."
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a
 #. variable name.
 #: src/identity_verification_view/sas_page.rs:172
 #, rust-format
 msgid ""
-"Ask {user} if they see the following numbers appear in the same order on "
-"their screen."
+"Ask {user} if they see the following numbers appear in the same order on their "
+"screen."
 msgstr ""
-"Zeptejte se uživatele {user}, zda se mu na obrazovce zobrazují následující "
-"čísla ve stejném pořadí."
+"Zeptejte se uživatele {user}, zda se mu na obrazovce zobrazují následující čísla "
+"ve stejném pořadí."
 
 #: src/identity_verification_view/sas_page.rs:253
 msgid "Could not send that the data does not match"
@@ -2488,8 +2456,8 @@ msgstr "Ukažte QR kód, který chcete naskenovat jiným zařízením"
 msgid "Scan the QR code displayed by the other session."
 msgstr "Naskenujte QR kód zobrazený druhým sezením."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/scan_qr_code_page.rs:163
 #, rust-format
 msgid "Scan the QR code shown on the device of {user}."
@@ -2501,11 +2469,11 @@ msgstr "Nezdařilo se ověřit naskenovaný QR kód"
 
 #: src/identity_verification_view/wait_for_other_page.blp:45
 msgid ""
-"To be secure, the verification should happen in person or use a trusted way "
-"of communication."
+"To be secure, the verification should happen in person or use a trusted way of "
+"communication."
 msgstr ""
-"Aby byla zajištěna bezpečnost, mělo by ověření probíhat osobně nebo být "
-"použit důvěryhodný způsob komunikace."
+"Aby byla zajištěna bezpečnost, mělo by ověření probíhat osobně nebo být použit "
+"důvěryhodný způsob komunikace."
 
 #: src/identity_verification_view/wait_for_other_page.blp:61
 msgid "The request is not showing up on the other device?"
@@ -2523,15 +2491,15 @@ msgstr "Získat další zařízení"
 msgid "Accept the verification request from another session or device."
 msgstr "Přijmout požadavek na ověření z jiného sezení nebo zařízení."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/wait_for_other_page.rs:134
 #, rust-format
 msgid "Waiting for {user}"
 msgstr "Čekání na uživatele {user}"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/wait_for_other_page.rs:140
 #, rust-format
 msgid "Ask {user} to accept the verification request."
@@ -2543,15 +2511,15 @@ msgstr "Objevení domovského serveru"
 
 #: src/login/advanced_dialog.blp:12
 msgid ""
-"Auto-discovery, also known as “well-known lookup”, allows to discover the "
-"URL of a Matrix homeserver from a domain name. This should only be disabled "
-"if your homeserver doesn’t support auto-discovery or if you want to provide "
-"the URL yourself."
+"Auto-discovery, also known as “well-known lookup”, allows to discover the URL of a "
+"Matrix homeserver from a domain name. This should only be disabled if your "
+"homeserver doesn’t support auto-discovery or if you want to provide the URL "
+"yourself."
 msgstr ""
-"Automatické zjištění, známé také jako „dobře známé vyhledávání“, umožňuje z "
-"názvu domény zjistit adresu URL domovského serveru Matrixu. Toto by mělo být "
-"zakázáno pouze v případě, že váš domovský server nepodporuje automatické "
-"zjištění nebo pokud chcete adresu URL zadat sami."
+"Automatické zjištění, známé také jako „dobře známé vyhledávání“, umožňuje z názvu "
+"domény zjistit adresu URL domovského serveru Matrixu. Toto by mělo být zakázáno "
+"pouze v případě, že váš domovský server nepodporuje automatické zjištění nebo "
+"pokud chcete adresu URL zadat sami."
 
 #: src/login/advanced_dialog.blp:16
 msgid "_Auto-Discovery"
@@ -2591,8 +2559,8 @@ msgstr "Doména vašeho domovského serveru Matrix, například gnome.org"
 msgid "Homeserver URL"
 msgstr "URL domovského serveru"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/login/homeserver_page.rs:132
 #, rust-format
 msgid "The URL of your Matrix homeserver, for example {address}"
@@ -2608,8 +2576,7 @@ msgstr "Ověření dokončeno"
 
 #: src/login/local_server.rs:38
 msgid ""
-"The authorization step is complete. You can close this page and go back to "
-"Fractal."
+"The authorization step is complete. You can close this page and go back to Fractal."
 msgstr ""
 "Krok ověření je dokončen. Tuto stránku můžete zavřít a vrátit se do aplikace "
 "Fractal."
@@ -2630,8 +2597,8 @@ msgstr "Heslo"
 msgid "Login via SSO"
 msgstr "Přihlášení přes SSO"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/login/method_page.rs:96
 #, rust-format
 msgid "Log in to {domain_name}"
@@ -2653,16 +2620,16 @@ msgstr "Toto sezení je připraveno odesílat a přijímat zabezpečené zprávy
 msgid "Start Chatting"
 msgstr "Začít konverzaci"
 
-#: src/login/mod.rs:384 src/login/mod.rs:541 src/login/mod.rs:552
-#: src/login/mod.rs:640 src/login/mod.rs:665
+#: src/login/mod.rs:386 src/login/mod.rs:543 src/login/mod.rs:554
+#: src/login/mod.rs:644 src/login/mod.rs:669
 msgid "Could not set up login"
 msgstr "Nezdařilo se nastavit přihlášení"
 
-#: src/login/mod.rs:593 src/login/mod.rs:602
+#: src/login/mod.rs:595 src/login/mod.rs:604
 msgid "Could not open URL"
 msgstr "Nezdařilo se otevřít adresu URL"
 
-#: src/login/mod.rs:734
+#: src/login/mod.rs:738
 msgid "Could not store session"
 msgstr "Nezdařilo se získat tajný klíč v uloženém sezení"
 
@@ -2674,8 +2641,8 @@ msgstr "Nastavení sezení"
 msgid "Fetching Account Data…"
 msgstr "Načítání dat účtu…"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/secret/linux.rs:249
 #, rust-format
 msgid "Fractal: Matrix credentials for {user_id}"
@@ -2699,11 +2666,11 @@ msgstr "Soubor úložiště tajemství byl změněn jiným procesem."
 
 #: src/secret/linux.rs:527
 msgid ""
-"The request to the Flatpak Secret Portal was cancelled. Make sure to accept "
-"any prompt asking to access it."
+"The request to the Flatpak Secret Portal was cancelled. Make sure to accept any "
+"prompt asking to access it."
 msgstr ""
-"Požadavek na Flatpak portál utajení byl zrušen. Ujistěte se, že přijmete "
-"každou výzvu s žádostí o přístup."
+"Požadavek na Flatpak portál utajení byl zrušen. Ujistěte se, že přijmete každou "
+"výzvu s žádostí o přístup."
 
 #: src/secret/linux.rs:530
 msgid ""
@@ -2715,16 +2682,13 @@ msgstr ""
 
 #: src/secret/linux.rs:533
 msgid ""
-"An unexpected error occurred when interacting with the D-Bus Secret Portal "
-"backend."
-msgstr ""
-"Při interakci s backendem D-Bus portálu utajení došlo k neočekávané chybě."
+"An unexpected error occurred when interacting with the D-Bus Secret Portal backend."
+msgstr "Při interakci s backendem D-Bus portálu utajení došlo k neočekávané chybě."
 
 #: src/secret/linux.rs:536
 msgid "The Flatpak Secret Portal provided a key that is too weak to be secure."
 msgstr ""
-"Flatpak portál utajení poskytl klíč, který je příliš slabý na to, aby byl "
-"bezpečný."
+"Flatpak portál utajení poskytl klíč, který je příliš slabý na to, aby byl bezpečný."
 
 #: src/secret/linux.rs:538 src/secret/linux.rs:555
 msgid "The collection or item is locked."
@@ -2735,8 +2699,7 @@ msgid "The item was deleted."
 msgstr "Položka byla smazána."
 
 #: src/secret/linux.rs:553 src/secret/linux.rs:568
-msgid ""
-"An unexpected error occurred when interacting with the D-Bus Secret Service."
+msgid "An unexpected error occurred when interacting with the D-Bus Secret Service."
 msgstr "Při interakci s D-Bus Secret Service došlo k neočekávané chybě."
 
 #: src/secret/linux.rs:557
@@ -2749,33 +2712,33 @@ msgstr "Sbírka nebo položka neexistuje."
 
 #: src/secret/linux.rs:562
 msgid ""
-"The request to the D-Bus Secret Service was cancelled. Make sure to accept "
-"any prompt asking to access it."
+"The request to the D-Bus Secret Service was cancelled. Make sure to accept any "
+"prompt asking to access it."
 msgstr ""
-"Žádost D-Bus Secret Service byla zrušena. Ujistěte se, že přijmete každou "
-"výzvu s žádostí o přístup."
+"Žádost D-Bus Secret Service byla zrušena. Ujistěte se, že přijmete každou výzvu s "
+"žádostí o přístup."
 
 #: src/secret/linux.rs:565
 msgid ""
-"Could not access the default collection. Make sure a keyring was created and "
-"set as default."
+"Could not access the default collection. Make sure a keyring was created and set "
+"as default."
 msgstr ""
-"Nezdařilo se získat přístup k výchozí kolekci. Ujistěte se, že byla "
-"vytvořena klíčenka a nastavena jako výchozí."
+"Nezdařilo se získat přístup k výchozí kolekci. Ujistěte se, že byla vytvořena "
+"klíčenka a nastavena jako výchozí."
 
-#: src/session/mod.rs:831
+#: src/session/mod.rs:835
 msgid "Could not log the session out"
 msgstr "Odhlášení sezení se nezdařilo"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/session/notifications/mod.rs:338
 #, rust-format
 msgid "{user} sent a verification request"
 msgstr "Uživatel {user} odeslal požadavek na ověření"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/session/notifications/mod.rs:400
 #, rust-format
 msgid "Verify your new session “{name}”"
@@ -2816,8 +2779,8 @@ msgstr "Uživatel {user} poslal nálepku."
 msgid "{user}: {message}"
 msgstr "{user}: {message}"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}', this
+#. is a variable name.
 #: src/session/notifications/mod.rs:579
 #, rust-format
 msgid "{user} invited you"
@@ -2827,10 +2790,9 @@ msgstr "Uživatel {user} vás pozval"
 msgid "Incoming video call. Use another client to answer."
 msgstr "Příchozí videohovor. Pro přijetí hovoru použijte jiného klienta."
 
-#. Translators: Do NOT translate the content between '{' and '}', this
-#. is a variable name.
-#: src/session/notifications/mod.rs:613
-#: src/session_view/room_history/call_row.rs:127
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/session/notifications/mod.rs:613 src/session_view/room_history/call_row.rs:127
 #, rust-format
 msgid "Incoming video call from {user}. Use another client to answer."
 msgstr ""
@@ -2841,15 +2803,13 @@ msgstr ""
 msgid "Incoming call. Use another client to answer."
 msgstr "Příchozí hovor. Pro přijetí hovoru použijte jiného klienta."
 
-#. Translators: Do NOT translate the content between '{' and '}', this
-#. is a variable name.
-#: src/session/notifications/mod.rs:621
-#: src/session_view/room_history/call_row.rs:141
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/session/notifications/mod.rs:621 src/session_view/room_history/call_row.rs:141
 #, rust-format
 msgid "Incoming call from {user}. Use another client to answer."
 msgstr ""
-"Příchozí hovor od uživatele {user}. Pro přijetí hovoru použijte jiného "
-"klienta."
+"Příchozí hovor od uživatele {user}. Pro přijetí hovoru použijte jiného klienta."
 
 #: src/session/room/join_rule.rs:259
 msgid "Only invited users, and users can request an invite"
@@ -2859,15 +2819,15 @@ msgstr "Požádat o pozvání mohou pouze pozvaní uživatelé a uživatelé"
 msgid "Only invited users"
 msgstr "Pouze pozvaní uživatelé"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/session/room/join_rule.rs:275
 #, rust-format
 msgid "Members of {room}, and users can request an invite"
 msgstr "Členové místnosti {room} a uživatelé mohou požádat o pozvání"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/session/room/join_rule.rs:282
 #, rust-format
 msgid "Members of {room}"
@@ -2878,25 +2838,27 @@ msgid "Any registered user"
 msgstr "Jakýkoli registrovaný uživatel"
 
 #: src/session/room/join_rule.rs:288
-#: src/session_view/room_details/general_page.rs:966
+#: src/session_view/room_details/general_page.rs:970
 msgid "Unsupported rule"
 msgstr "Nepodporované pravidlo"
 
-#. Translators: This is the name of a room that is empty but had another
-#. user before. Do NOT translate the content between
-#. '{' and '}', this is a variable name.
-#: src/session/room/mod.rs:392
+#. Translators: This is the name of a room that is empty
+#. but had another user before. Do NOT translate the
+#. content between '{' and '}', this is a variable name.
+#: src/session/room/mod.rs:393
 #, rust-format
 msgid "Empty Room (was {user})"
 msgstr "Prázdná místnost (byla {user})"
 
-#. Translators: This is the name of a room without other users.
-#: src/session/room/mod.rs:395
+#. Translators: This is the name of a room without other
+#. users.
+#: src/session/room/mod.rs:397
 msgid "Empty Room"
 msgstr "Prázdná místnost"
 
-#. Translators: This is displayed when the room name is unknown yet.
-#: src/session/room/mod.rs:405
+#. Translators: This is displayed when the room name is unknown
+#. yet.
+#: src/session/room/mod.rs:408
 msgid "Unknown"
 msgstr "Neznámý"
 
@@ -2923,21 +2885,22 @@ msgstr "Správce"
 msgid "Creator"
 msgstr "Tvůrce"
 
-#. Translators: As in 'Muted room member', a member that cannot send messages.
-#: src/session/room/permissions.rs:71
+#. Translators: As in 'Muted room member', a member that cannot send
+#. messages.
+#: src/session/room/permissions.rs:72
 msgid "Muted"
 msgstr "Ztišen"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session/room_list/mod.rs:329
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/session/room_list/mod.rs:330
 #, rust-format
 msgid "Could not join room {room_name}"
 msgstr "Nezdařilo se připojit k místnosti {room_name}"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session/room_list/mod.rs:361
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/session/room_list/mod.rs:362
 #, rust-format
 msgid "Could not request an invite to room {room_name}"
 msgstr "Nezdařilo se požádat o pozvání do místnosti {room_name}"
@@ -2955,13 +2918,13 @@ msgid "Verifications"
 msgstr "Ověření"
 
 #: src/session/sidebar_data/section/name.rs:83
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:140
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:385
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:144
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:387
 msgid "Invite Requests"
 msgstr "Požadavky na pozvání"
 
 #: src/session/sidebar_data/section/name.rs:84
-#: src/session_view/room_details/invite_subpage/list.rs:262
+#: src/session_view/room_details/invite_subpage/list.rs:263
 msgid "Invited"
 msgstr "Pozván"
 
@@ -2982,86 +2945,117 @@ msgid "Historical"
 msgstr "Historické"
 
 #. Translators: Time in 24h format, i.e. "23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:324
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:327
 msgid "Last seen at %H:%M"
 msgstr "Naposledy online v %H:%M"
 
 #. Translators: Time in 12h format, i.e. "11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:329
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:335
 msgid "Last seen at %I:%M %p"
 msgstr "Naposledy online v %I:%M %p"
 
-#. Translators: this a time in 24h format, i.e. "Last seen yesterday at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:339
+#. Translators: this a time in 24h format, i.e. "Last seen
+#. yesterday at 23:04".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:349
 #, no-c-format
 msgid "Last seen yesterday at %H:%M"
 msgstr "Naposledy online včera v %H:%M"
 
-#. Translators: this is a time in 12h format, i.e. "Last seen Yesterday at 11:04
-#. PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:346
+#. Translators: this is a time in 12h format, i.e. "Last
+#. seen Yesterday at 11:04 PM".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:359
 #, no-c-format
 msgid "Last seen yesterday at %I:%M %p"
 msgstr "Naposledy online včera v %I:%M %p"
 
-#. Translators: this is the name of the week day followed by a time in 24h
-#. format, i.e. "Last seen Monday at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:357
+#. Translators: this is the name of the week day followed by
+#. a time in 24h format, i.e. "Last seen Monday at 23:04".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:373
 #, no-c-format
 msgid "Last seen %A at %H:%M"
 msgstr "Naposledy online v %A, %H:%M"
 
-#. Translators: this is the week day name followed by a time in 12h format, i.e.
-#. "Last seen Monday at 11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:364
+#. Translators: this is the week day name followed by a time
+#. in 12h format, i.e. "Last seen Monday at 11:04 PM".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:383
 #, no-c-format
 msgid "Last seen %A at %I:%M %p"
 msgstr "Naposledy online v %A, %I:%M %p"
 
-#. Translators: this is the month and day and the time in 24h format, i.e. "Last
-#. seen February 3 at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:373
+#. Translators: this is the month and day and the time in
+#. 24h format, i.e. "Last seen February 3 at 23:04".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:395
 #, no-c-format
 msgid "Last seen %B %-e at %H:%M"
 msgstr "Naposledy online %-e. %B, %H:%M"
 
-#. Translators: this is the month and day and the time in 12h format, i.e. "Last
-#. seen February 3 at 11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:380
+#. Translators: this is the month and day and the time in
+#. 12h format, i.e. "Last seen February 3 at 11:04 PM".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:405
 #, no-c-format
 msgid "Last seen %B %-e at %I:%M %p"
 msgstr "Naposledy online %-e. %B, %I:%M %p"
 
-#. Translators: this is the full date and the time in 24h format, i.e. "Last
-#. seen February 3 2015 at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:388
+#. Translators: this is the full date and the time in 24h
+#. format, i.e. "Last seen February 3 2015 at 23:04".
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:416
 #, no-c-format
 msgid "Last seen %B %-e %Y at %H:%M"
 msgstr "Naposledy online %-e. %B, %Y v %H:%M"
 
-#. Translators: this is the full date and the time in 12h format, i.e. "Last
-#. seen February 3 2015 at 11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:395
+#. Translators: this is the full date and the time in 12h
+#. format, i.e. "Last seen February 3 2015 at 11:04 PM".
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:426
 #, no-c-format
 msgid "Last seen %B %-e %Y at %I:%M %p"
 msgstr "Naposledy online %-e. %B, %Y v %I:%M %p"
@@ -3092,8 +3086,8 @@ msgstr "Historie místností"
 
 #: src/session_view/content.blp:45 src/session_view/invite_request.blp:13
 #: src/session_view/invite_request.blp:37
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:138
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:383
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:142
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:385
 msgid "Invite Request"
 msgstr "Požadavek na pozvání"
 
@@ -3141,7 +3135,7 @@ msgstr "Nebyli nalezeni žádní uživatelé odpovídající vzoru vyhledáván�
 msgid "An error occurred while searching for matches"
 msgstr "Při hledání shod došlo k chybě"
 
-#: src/session_view/create_direct_chat_dialog/mod.rs:160
+#: src/session_view/create_direct_chat_dialog/mod.rs:161
 msgid "An error occurred while searching for users"
 msgstr "Při hledání uživatelů došlo k chybě"
 
@@ -3182,8 +3176,8 @@ msgid "Cannot be disabled later"
 msgstr "Nemůže být později zakázáno"
 
 #: src/session_view/create_room_dialog.blp:128
-#: src/session_view/room_details/addresses_subpage/mod.rs:431
-#: src/session_view/room_details/general_page.rs:709
+#: src/session_view/room_details/addresses_subpage/mod.rs:432
+#: src/session_view/room_details/general_page.rs:713
 msgid "Main Address"
 msgstr "Hlavní adresa"
 
@@ -3285,23 +3279,23 @@ msgstr "O_dmítnout"
 msgid "_Accept"
 msgstr "_Přijmout"
 
-#. Translators: Do NOT translate the content between '{' and '}', these
-#. are variable names.
-#: src/session_view/invite.rs:191
+#. Translators: Do NOT translate the content between '{'
+#. and '}', these are variable names.
+#: src/session_view/invite.rs:192
 #, rust-format
 msgid "{user_name} ({user_id}) invited you"
 msgstr "Uživatel {user_name} ({user_id}) vás pozval"
 
 #. Translators: Do NOT translate the content between '{' and '}', this
 #. is a variable name.
-#: src/session_view/invite.rs:256 src/session_view/sidebar/row.rs:721
+#: src/session_view/invite.rs:257 src/session_view/sidebar/row.rs:721
 #, rust-format
 msgid "Could not accept invitation for {room}"
 msgstr "Nezdařilo se přijmout pozvání do místnosti {room}"
 
 #. Translators: Do NOT translate the content between '{' and '}', this
 #. is a variable name.
-#: src/session_view/invite.rs:295 src/session_view/sidebar/row.rs:711
+#: src/session_view/invite.rs:297 src/session_view/sidebar/row.rs:711
 #, rust-format
 msgid "Could not decline invitation for {room}"
 msgstr "Nezdařilo se odmítnout pozvání do místnosti {room}"
@@ -3349,11 +3343,11 @@ msgstr "Celá obrazovka"
 msgid "Exit Fullscreen"
 msgstr "Ukončit režim celé obrazovky"
 
-#: src/session_view/media_viewer.rs:478
+#: src/session_view/media_viewer.rs:482
 msgid "Image copied to clipboard"
 msgstr "Obrázek byl zkopírován do schránky"
 
-#: src/session_view/media_viewer.rs:518
+#: src/session_view/media_viewer.rs:522
 #: src/session_view/room_history/event_actions/group.rs:63
 msgid "Message link copied to clipboard"
 msgstr "Odkaz na zprávu byl zkopírován do schránky"
@@ -3373,22 +3367,21 @@ msgstr "Veřejné adresy"
 
 #: src/session_view/room_details/addresses_subpage/mod.blp:15
 msgid ""
-"Public addresses are advertised for all users in the room and the main "
-"address is used to identify a room publicly. Before adding an address to "
-"this list, it must be registered as a local address."
+"Public addresses are advertised for all users in the room and the main address is "
+"used to identify a room publicly. Before adding an address to this list, it must "
+"be registered as a local address."
 msgstr ""
-"Veřejné adresy jsou inzerovány pro všechny uživatele v místnosti a hlavní "
-"adresa se používá k veřejné identifikaci místnosti. Před přidáním adresy do "
-"tohoto seznamu musí být registrována jako místní adresa."
+"Veřejné adresy jsou inzerovány pro všechny uživatele v místnosti a hlavní adresa "
+"se používá k veřejné identifikaci místnosti. Před přidáním adresy do tohoto "
+"seznamu musí být registrována jako místní adresa."
 
 #: src/session_view/room_details/addresses_subpage/mod.blp:45
 msgid ""
-"Local addresses can only be registered with your own homeserver. If they are "
-"not made public, only people on your homeserver can discover them."
+"Local addresses can only be registered with your own homeserver. If they are not "
+"made public, only people on your homeserver can discover them."
 msgstr ""
-"Místní adresy lze registrovat pouze na vašem vlastním domovském serveru. "
-"Pokud nejsou zveřejněny, mohou je objevit pouze lidé na vašem domovském "
-"serveru."
+"Místní adresy lze registrovat pouze na vašem vlastním domovském serveru. Pokud "
+"nejsou zveřejněny, mohou je objevit pouze lidé na vašem domovském serveru."
 
 #: src/session_view/room_details/addresses_subpage/mod.blp:77
 #: src/session_view/room_details/addresses_subpage/mod.blp:78
@@ -3400,82 +3393,82 @@ msgstr "Přidat veřejnou adresu"
 msgid "Register Local Address"
 msgstr "Registrovat místní adresu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:328
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:329
 #, rust-format
 msgid "Local Addresses on {homeserver}"
 msgstr "Místní adresy na {homeserver}"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:390
+#: src/session_view/room_details/addresses_subpage/mod.rs:391
 msgid "Remove address"
 msgstr "Odebrat adresu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:394
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:395
 #, rust-format
 msgid "Remove “{address}”"
 msgstr "Odebrat „{address}“"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:455
+#: src/session_view/room_details/addresses_subpage/mod.rs:456
 msgid "Set as main address"
 msgstr "Nastavit jako hlavní adresu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:461
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:462
 #, rust-format
 msgid "Set “{address}” as main address"
 msgstr "Nastavit „{address}“ jako hlavní adresu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:504
+#: src/session_view/room_details/addresses_subpage/mod.rs:505
 msgid "Could not remove public address"
 msgstr "Nezdařilo se odstranit veřejnou adresu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:529
+#: src/session_view/room_details/addresses_subpage/mod.rs:530
 msgid "Could not set main public address"
 msgstr "Nezdařilo se nastavit veřejnou adresu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:577
+#: src/session_view/room_details/addresses_subpage/mod.rs:578
 msgid "Could not add public address"
 msgstr "Nezdařilo se přidat veřejnou adresu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:581
+#: src/session_view/room_details/addresses_subpage/mod.rs:582
 msgid "This address is not registered as a local address"
 msgstr "Tato adresa není registrována jako místní adresa"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:584
+#: src/session_view/room_details/addresses_subpage/mod.rs:585
 msgid "This address does not belong to this room"
 msgstr "Tato adresa nepatří do této místnosti"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:639
+#: src/session_view/room_details/addresses_subpage/mod.rs:640
 msgid "Unregister local address"
 msgstr "Zrušit registraci místní adresy"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:643
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:644
 #, rust-format
 msgid "Unregister “{address}”"
 msgstr "Zrušit registraci „{address}“"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:679
+#: src/session_view/room_details/addresses_subpage/mod.rs:680
 msgid "Could not unregister local address"
 msgstr "Nezdařilo se zrušit registraci místní adresy"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:712
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:713
 #, rust-format
 msgid "Register “{address}”"
 msgstr "Registrovat „{address}“"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:749
+#: src/session_view/room_details/addresses_subpage/mod.rs:750
 msgid "Could not register local address"
 msgstr "Nezdařilo se registrovat místní adresu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:753
+#: src/session_view/room_details/addresses_subpage/mod.rs:754
 msgid "This address is already registered"
 msgstr "Tato adresa je již registrována"
 
@@ -3503,15 +3496,15 @@ msgstr "Opravdu chcete odebrat avatar této místnosti?"
 msgid "Room name saved successfully"
 msgstr "Název místnosti byl úspěšně uložen"
 
-#: src/session_view/room_details/edit_details_subpage.rs:397
+#: src/session_view/room_details/edit_details_subpage.rs:398
 msgid "Could not change room name"
 msgstr "Nezdařilo se změnit název místnosti"
 
-#: src/session_view/room_details/edit_details_subpage.rs:435
+#: src/session_view/room_details/edit_details_subpage.rs:436
 msgid "Room description saved successfully"
 msgstr "Popis místnosti byl úspěšně uložen"
 
-#: src/session_view/room_details/edit_details_subpage.rs:511
+#: src/session_view/room_details/edit_details_subpage.rs:513
 msgid "Could not change room description"
 msgstr "Nezdařilo se změnit popis místnosti"
 
@@ -3525,7 +3518,7 @@ msgid "Edit Details"
 msgstr "Upravit podrobnosti"
 
 #: src/session_view/room_details/general_page.blp:72
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:425
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:427
 msgid "There are no members in this room"
 msgstr "V této místnosti nejsou žádní členové"
 
@@ -3641,110 +3634,110 @@ msgstr "Vylepšit…"
 msgid "Federation"
 msgstr "Federace"
 
-#: src/session_view/room_details/general_page.rs:486
-#: src/session_view/room_details/general_page.rs:537
-#: src/session_view/room_details/invite_subpage/list.rs:260
+#: src/session_view/room_details/general_page.rs:488
+#: src/session_view/room_details/general_page.rs:541
+#: src/session_view/room_details/invite_subpage/list.rs:261
 msgid "Member"
 msgstr "Člen"
 
-#: src/session_view/room_details/general_page.rs:488
-#: src/session_view/room_details/general_page.rs:539
+#: src/session_view/room_details/general_page.rs:490
+#: src/session_view/room_details/general_page.rs:543
 msgid "Members"
 msgstr "Členové"
 
-#: src/session_view/room_details/general_page.rs:664
+#: src/session_view/room_details/general_page.rs:668
 msgid "Could not change notifications setting"
 msgstr "Nezdařilo se změnit nastavení oznámení"
 
-#: src/session_view/room_details/general_page.rs:704
-#: src/session_view/room_details/general_page.rs:743
+#: src/session_view/room_details/general_page.rs:708
+#: src/session_view/room_details/general_page.rs:747
 msgid "Copy address"
 msgstr "Kopírovat adresu"
 
-#: src/session_view/room_details/general_page.rs:705
-#: src/session_view/room_details/general_page.rs:744
+#: src/session_view/room_details/general_page.rs:709
+#: src/session_view/room_details/general_page.rs:748
 msgid "Address copied to clipboard"
 msgstr "Adresa byla zkopírována do schránky"
 
-#: src/session_view/room_details/general_page.rs:786
+#: src/session_view/room_details/general_page.rs:790
 msgid "Room link copied to clipboard"
 msgstr "Odkaz na místnost byl zkopírován do schránky"
 
-#: src/session_view/room_details/general_page.rs:845
+#: src/session_view/room_details/general_page.rs:849
 msgid "Could not change guest access"
 msgstr "Nezdařilo se změnit přístup hosta"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/general_page.rs:862
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/general_page.rs:866
 #, rust-format
 msgid "Publish in the {homeserver} directory"
 msgstr "Zveřejnit v adresáři místností serveru {homeserver}"
 
-#: src/session_view/room_details/general_page.rs:937
+#: src/session_view/room_details/general_page.rs:941
 msgid "Could not publish room in directory"
 msgstr "Nezdařilo se zveřejnit místnost v adresáři"
 
-#: src/session_view/room_details/general_page.rs:939
+#: src/session_view/room_details/general_page.rs:943
 msgid "Could not unpublish room from directory"
 msgstr "Nezdařilo se zrušit zveřejnění místnosti v adresáři"
 
-#: src/session_view/room_details/general_page.rs:957
+#: src/session_view/room_details/general_page.rs:961
 #: src/session_view/room_details/history_visibility_subpage.blp:53
 msgid "Anyone, even if they are not in the room"
 msgstr "Kdokoli, i když není v této místnosti"
 
-#: src/session_view/room_details/general_page.rs:960
+#: src/session_view/room_details/general_page.rs:964
 #: src/session_view/room_details/history_visibility_subpage.blp:59
 msgid "Members only, since this option was selected"
 msgstr "Pouze pro členy, protože tato možnost byla vybrána"
 
-#: src/session_view/room_details/general_page.rs:962
+#: src/session_view/room_details/general_page.rs:966
 #: src/session_view/room_details/history_visibility_subpage.blp:65
 msgid "Members only, since they were invited"
 msgstr "Pouze pro členy, protože byli pozváni"
 
-#: src/session_view/room_details/general_page.rs:964
+#: src/session_view/room_details/general_page.rs:968
 #: src/session_view/room_details/history_visibility_subpage.blp:71
 msgid "Members only, since they joined the room"
 msgstr "Pouze pro členy, protože se připojili k místnosti"
 
-#: src/session_view/room_details/general_page.rs:1016
+#: src/session_view/room_details/general_page.rs:1020
 msgid "Enable Encryption?"
 msgstr "Povolit šifrování?"
 
-#: src/session_view/room_details/general_page.rs:1017
+#: src/session_view/room_details/general_page.rs:1021
 msgid ""
 "Enabling encryption will prevent new members to read the history before they "
 "arrived. This cannot be disabled later."
 msgstr ""
-"Povolení šifrování zabrání novým členům číst historii před příchodem. Toto "
-"nelze později zakázat."
+"Povolení šifrování zabrání novým členům číst historii před příchodem. Toto nelze "
+"později zakázat."
 
-#: src/session_view/room_details/general_page.rs:1022
-#: src/session_view/sidebar/mod.rs:353 src/session_view/sidebar/mod.rs:359
+#: src/session_view/room_details/general_page.rs:1026
+#: src/session_view/sidebar/mod.rs:355 src/session_view/sidebar/mod.rs:361
 msgid "Enable"
 msgstr "Povolit"
 
-#: src/session_view/room_details/general_page.rs:1033
+#: src/session_view/room_details/general_page.rs:1037
 msgid "Could not enable encryption"
 msgstr "Šifrování se nezdařilo aktivovat"
 
 #. Translators: As in, 'Room federated'.
-#: src/session_view/room_details/general_page.rs:1093
+#: src/session_view/room_details/general_page.rs:1097
 msgid "Federated"
 msgstr "Federované"
 
 #. Translators: As in, 'Room not federated'.
-#: src/session_view/room_details/general_page.rs:1096
+#: src/session_view/room_details/general_page.rs:1100
 msgid "Not federated"
 msgstr "Není federované"
 
-#: src/session_view/room_details/general_page.rs:1130
+#: src/session_view/room_details/general_page.rs:1134
 msgid "Room upgraded successfully"
 msgstr "Místnost byla úspěšně vylepšena"
 
-#: src/session_view/room_details/general_page.rs:1134
+#: src/session_view/room_details/general_page.rs:1138
 msgid "Could not upgrade room"
 msgstr "Nezdařilo se vylepšit místnost"
 
@@ -3796,12 +3789,12 @@ msgstr "Historie souborů"
 #: src/session_view/room_details/history_viewer/file_row.rs:143
 #: src/session_view/room_history/message_row/file.blp:24
 #: src/session_view/room_history/message_row/file.blp:28
-#: src/utils/matrix/media_message.rs:231
+#: src/utils/matrix/media_message.rs:232
 msgid "Save File"
 msgstr "Uložit soubor"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/session_view/room_details/history_viewer/file_row.rs:74
 #, rust-format
 msgid "Save {filename}"
@@ -3816,7 +3809,7 @@ msgid "Open File"
 msgstr "Otevřít soubor"
 
 #: src/session_view/room_details/history_viewer/file_row.rs:157
-#: src/utils/matrix/media_message.rs:250
+#: src/utils/matrix/media_message.rs:251
 msgid "Could not save file"
 msgstr "Nezdařilo se uložit soubor"
 
@@ -3848,7 +3841,7 @@ msgstr "_Uložit"
 msgid "Could not change who can read history"
 msgstr "Nezdařilo se změnit, kdo může číst historii"
 
-#: src/session_view/room_details/invite_subpage/list.rs:261
+#: src/session_view/room_details/invite_subpage/list.rs:262
 msgid "Banned"
 msgstr "Zablokován"
 
@@ -3878,14 +3871,14 @@ msgstr "Vyhledávání uživatelů"
 
 #. Translators: Do NOT translate the content between '{' and '}', these
 #. are variable names.
-#: src/session_view/room_details/invite_subpage/mod.rs:235
+#: src/session_view/room_details/invite_subpage/mod.rs:236
 #, rust-format
 msgid "Could not invite {user} to {room}"
 msgstr "Nezdařilo se pozvat uživatele {user} do místnosti {room}"
 
 #. Translators: Do NOT translate the content between '{' and '}', these
 #. are variable names. The count is always greater than 1.
-#: src/session_view/room_details/invite_subpage/mod.rs:247
+#: src/session_view/room_details/invite_subpage/mod.rs:248
 #, rust-format
 msgid "Could not invite 1 user to {room}"
 msgid_plural "Could not invite {n} users to {room}"
@@ -3907,11 +3900,11 @@ msgstr "Povolit požadavky na pozvání"
 
 #: src/session_view/room_details/join_rule_subpage.rs:112
 msgid ""
-"The version of this room does not support all possibilities. Upgrade this "
-"room to the latest version to see more options."
+"The version of this room does not support all possibilities. Upgrade this room to "
+"the latest version to see more options."
 msgstr ""
-"Verze této místnosti nepodporuje všechny možnosti. Aktualizujte tuto "
-"místnost na nejnovější verzi, abyste viděli více možností."
+"Verze této místnosti nepodporuje všechny možnosti. Aktualizujte tuto místnost na "
+"nejnovější verzi, abyste viděli více možností."
 
 #: src/session_view/room_details/join_rule_subpage.rs:230
 msgid "Could not change who can join"
@@ -3921,14 +3914,16 @@ msgstr "Nezdařilo se změnit, kdo se může připojit"
 msgid "Identity Verified"
 msgstr "Identita ověřena"
 
-#. Translators: This is plural, as in 'Invited Room Members'.
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:124
+#. Translators: This is plural, as in 'Invited Room
+#. Members'.
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:126
 msgctxt "members"
 msgid "Invited"
 msgstr "Pozvaní"
 
-#. Translators: This is plural, as in 'Banned Room Members'.
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:133
+#. Translators: This is plural, as in 'Banned Room
+#. Members'.
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:137
 msgctxt "members"
 msgid "Banned"
 msgstr "Zablokovaní"
@@ -3948,60 +3943,60 @@ msgid "Search for room members"
 msgstr "Hledat členy místnosti"
 
 #: src/session_view/room_details/members_page/members_list_view/mod.blp:73
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:339
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:341
 msgid "Could not load the full list of room members"
 msgstr "Nezdařilo se načíst úplný seznam členů místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:362
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:364
 msgid "Room Member"
 msgstr "Člen místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:364
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:366
 msgid "Room Members"
 msgstr "Členové místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:369
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:371
 msgid "Invited Room Member"
 msgstr "Pozvaný člen místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:371
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:373
 msgid "Invited Room Members"
 msgstr "Pozvaní členové místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:376
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:378
 msgid "Banned Room Member"
 msgstr "Zablokovaný člen místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:378
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:380
 msgid "Banned Room Members"
 msgstr "Zablokovaní členové místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:424
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:426
 #: src/session_view/room_details/permissions/members_subpage.blp:51
 msgid "No Room Members"
 msgstr "Žádní členové místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:429
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:431
 msgid "No Invited Room Members"
 msgstr "Žádní členové pozvaní do místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:430
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:432
 msgid "There are no invited members in this room"
 msgstr "V této místnosti nejsou žádní pozvaní členové"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:434
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:436
 msgid "No Banned Room Members"
 msgstr "Žádní zablokovaní členové místnosti"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:435
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:437
 msgid "There are no banned members in this room"
 msgstr "V této místnosti nejsou žádní zablokovaní členové"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:439
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:441
 msgid "No Invite Requests"
 msgstr "Žádné požadavky na pozvání"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:440
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:442
 msgid "There are no invite requests in this room"
 msgstr "V této místnosti nejsou žádné požadavky na pozvání"
 
@@ -4050,8 +4045,7 @@ msgid "There are no room members with assigned power levels in this room"
 msgstr "V této místnosti nejsou žádní členové s přiřazenými úrovněmi oprávnění"
 
 #: src/session_view/room_details/permissions/members_subpage.rs:197
-msgid ""
-"There are no room members with assigned power levels matching the search"
+msgid "There are no room members with assigned power levels matching the search"
 msgstr ""
 "Nebyli nalezeni žádní členové místnosti s přiřazenými úrovněmi oprávnění "
 "odpovídající hledání"
@@ -4151,7 +4145,7 @@ msgstr "Úrovně oprávnění definované pro všechny členy místnosti"
 msgid "Default Power Level"
 msgstr "Výchozí úroveň oprávnění"
 
-#: src/session_view/room_details/permissions/permissions_subpage.rs:584
+#: src/session_view/room_details/permissions/permissions_subpage.rs:585
 msgid "Could not save permissions"
 msgstr "Nezdařilo se uložit oprávnění"
 
@@ -4163,17 +4157,15 @@ msgstr "Vylepšit místnost"
 
 #: src/session_view/room_details/upgrade_dialog/mod.blp:65
 msgid ""
-"Upgrading a room to a more recent version allows to benefit from new "
-"features from the Matrix specification. It can also be used to reset the "
-"room state, which should make the room faster to join. However it should be "
-"used sparingly because it can be disruptive, as room members need to join "
-"the new room manually."
+"Upgrading a room to a more recent version allows to benefit from new features from "
+"the Matrix specification. It can also be used to reset the room state, which "
+"should make the room faster to join. However it should be used sparingly because "
+"it can be disruptive, as room members need to join the new room manually."
 msgstr ""
-"Vylepšení místnosti na novější verzi umožňuje využívat nové funkce "
-"specifikace Matrixu. Může být také použito k resetování stavu místnosti, což "
-"by mělo urychlit připojení k místnosti. Mělo by se však používat střídmě, "
-"protože může působit rušivě, jelikož členové místnosti se musí do nové "
-"místnosti připojit ručně."
+"Vylepšení místnosti na novější verzi umožňuje využívat nové funkce specifikace "
+"Matrixu. Může být také použito k resetování stavu místnosti, což by mělo urychlit "
+"připojení k místnosti. Mělo by se však používat střídmě, protože může působit "
+"rušivě, jelikož členové místnosti se musí do nové místnosti připojit ručně."
 
 #: src/session_view/room_details/upgrade_dialog/mod.blp:85
 msgid "Version"
@@ -4181,13 +4173,13 @@ msgstr "Verze"
 
 #: src/session_view/room_details/upgrade_dialog/mod.blp:97
 msgid ""
-"After the upgrade, you will be the only member of the room and other members "
-"will need to be re-invited manually. This could be avoided by using third-"
-"party upgrade tooling that handles this for you."
+"After the upgrade, you will be the only member of the room and other members will "
+"need to be re-invited manually. This could be avoided by using third-party upgrade "
+"tooling that handles this for you."
 msgstr ""
-"Po vylepšení budete jediným členem místnosti a ostatní členy bude nutné "
-"znovu pozvat ručně. Tomu se lze vyhnout použitím nástrojů pro vylepšení od "
-"třetích stran, které to zvládnou za vás."
+"Po vylepšení budete jediným členem místnosti a ostatní členy bude nutné znovu "
+"pozvat ručně. Tomu se lze vyhnout použitím nástrojů pro vylepšení od třetích "
+"stran, které to zvládnou za vás."
 
 #. Translators: In this string, 'Upgrade' is a verb, as in 'Upgrade Room'.
 #: src/session_view/room_details/upgrade_dialog/mod.blp:141
@@ -4206,35 +4198,35 @@ msgstr "experimentální"
 
 #: src/session_view/room_details/upgrade_dialog/mod.rs:204
 msgid ""
-"After the upgrade, you will be the only creator in the room. The other "
-"creator will be demoted to the default power level."
+"After the upgrade, you will be the only creator in the room. The other creator "
+"will be demoted to the default power level."
 msgstr ""
-"Po vylepšení budete jediným tvůrcem v místnosti. Druhý tvůrce bude "
-"degradován na výchozí úroveň oprávnění."
+"Po vylepšení budete jediným tvůrcem v místnosti. Druhý tvůrce bude degradován na "
+"výchozí úroveň oprávnění."
 
 #: src/session_view/room_details/upgrade_dialog/mod.rs:208
 msgid ""
-"After the upgrade, you will be the only creator in the room. The other "
-"creators will be demoted to the default power level."
+"After the upgrade, you will be the only creator in the room. The other creators "
+"will be demoted to the default power level."
 msgstr ""
-"Po vylepšení budete jediným tvůrcem v místnosti. Ostatní tvůrci budou "
-"degradováni na výchozí úroveň oprávnění."
+"Po vylepšení budete jediným tvůrcem v místnosti. Ostatní tvůrci budou degradováni "
+"na výchozí úroveň oprávnění."
 
 #: src/session_view/room_details/upgrade_dialog/mod.rs:213
 msgid ""
-"After the upgrade, you will be the only creator in the room. The current "
-"creator will be demoted to the default power level."
+"After the upgrade, you will be the only creator in the room. The current creator "
+"will be demoted to the default power level."
 msgstr ""
-"Po vylepšení budete jediným tvůrcem v místnosti. Aktuální tvůrce bude "
-"degradován na výchozí úroveň oprávnění."
+"Po vylepšení budete jediným tvůrcem v místnosti. Aktuální tvůrce bude degradován "
+"na výchozí úroveň oprávnění."
 
 #: src/session_view/room_details/upgrade_dialog/mod.rs:217
 msgid ""
-"After the upgrade, you will be the only creator in the room. The current "
-"creators will be demoted to the default power level."
+"After the upgrade, you will be the only creator in the room. The current creators "
+"will be demoted to the default power level."
 msgstr ""
-"Po vylepšení budete jediným tvůrcem v místnosti. Aktuální tvůrci budou "
-"degradováni na výchozí úroveň oprávnění."
+"Po vylepšení budete jediným tvůrcem v místnosti. Aktuální tvůrci budou degradováni "
+"na výchozí úroveň oprávnění."
 
 #: src/session_view/room_history/call_row.rs:122
 msgid "Outgoing video call."
@@ -4248,23 +4240,29 @@ msgstr "Odchozí hovor."
 msgid "This is the start of the visible history"
 msgstr "Toto je začátek viditelné historie"
 
-#. Translators: This is a date format in the day divider without the
-#. year. For example, "Friday, May 5".
-#. Please use `-` before specifiers that add spaces on single
-#. digits. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/divider_row.rs:102
+#. Translators: This is a date format in the day divider
+#. without the year. For example, "Friday, May 5".
+#. Please use `-` before specifiers that add spaces on
+#. single digits.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/divider_row.rs:105
 msgid "%A, %B %-e"
 msgstr "%A, %-e. %B"
 
-#. Translators: This is a date format in the day divider with the
-#. year. For ex. "Friday, May 5, 2023".
-#. Please use `-` before specifiers that add spaces on single
-#. digits. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/divider_row.rs:108
+#. Translators: This is a date format in the day divider
+#. with the year. For ex. "Friday, May 5, 2023".
+#. Please use `-` before specifiers that add spaces on
+#. single digits.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/divider_row.rs:114
 msgid "%A, %B %-e, %Y"
 msgstr "%A, %-e. %B %Y"
 
-#: src/session_view/room_history/divider_row.rs:115
+#: src/session_view/room_history/divider_row.rs:121
 msgid "New Messages"
 msgstr "Nové zprávy"
 
@@ -4307,71 +4305,78 @@ msgstr "_Vlastnosti"
 msgid "_Discard"
 msgstr "Zaho_dit"
 
-#: src/session_view/room_history/event_actions/context_menu.blp:98
+#: src/session_view/room_history/event_actions/context_menu.blp:96
+msgid "_Discard Edit"
+msgstr "Zaho_dit úpravu"
+
+#: src/session_view/room_history/event_actions/context_menu.blp:104
 msgid "Rep_ort…"
 msgstr "Nah_lásit…"
 
-#: src/session_view/room_history/event_actions/context_menu.blp:104
+#: src/session_view/room_history/event_actions/context_menu.blp:110
 msgid "Re_move"
 msgstr "Od_stranit"
 
 #: src/session_view/room_history/event_actions/context_menu.rs:83
-#: src/session_view/sidebar/mod.rs:405
+#: src/session_view/sidebar/mod.rs:407
 msgid "Context Menu"
 msgstr "Kontextová nabídka"
 
-#: src/session_view/room_history/event_actions/group.rs:337
+#: src/session_view/room_history/event_actions/group.rs:355
 msgid "Thumbnail copied to clipboard"
 msgstr "Miniatura byla zkopírována do schránky"
 
-#: src/session_view/room_history/event_actions/group.rs:511
+#: src/session_view/room_history/event_actions/group.rs:529
 msgid "Text copied to clipboard"
 msgstr "Text byl zkopírován do schránky"
 
-#: src/session_view/room_history/event_actions/group.rs:578
+#: src/session_view/room_history/event_actions/group.rs:596
 msgid "Remove Message?"
 msgstr "Smazat zprávu?"
 
-#: src/session_view/room_history/event_actions/group.rs:580
+#: src/session_view/room_history/event_actions/group.rs:598
 msgid "Do you really want to remove this message? This cannot be undone."
 msgstr "Opravdu chcete odstranit tuto zprávu? Toto nelze vrátit zpět."
 
-#: src/session_view/room_history/event_actions/group.rs:594
+#: src/session_view/room_history/event_actions/group.rs:612
 msgid "Could not remove message"
 msgstr "Zprávu se nezdařilo odstranit"
 
-#: src/session_view/room_history/event_actions/group.rs:609
+#: src/session_view/room_history/event_actions/group.rs:627
 msgid "Could not toggle reaction"
 msgstr "Reakci se nezdařilo přepnout"
 
-#: src/session_view/room_history/event_actions/group.rs:641
+#: src/session_view/room_history/event_actions/group.rs:659
 msgid "Report Event?"
 msgstr "Nahlásit událost?"
 
-#: src/session_view/room_history/event_actions/group.rs:643
+#: src/session_view/room_history/event_actions/group.rs:661
 msgid ""
 "Reporting an event will send its unique ID to the administrator of your "
-"homeserver. The administrator will not be able to see the content of the "
-"event if it is encrypted or redacted."
+"homeserver. The administrator will not be able to see the content of the event if "
+"it is encrypted or redacted."
 msgstr ""
-"Nahlášení události odešle její jedinečné ID správci vašeho domovského "
-"serveru. Správce neuvidí obsah události, pokud je zašifrovaná nebo "
-"redigovaná."
+"Nahlášení události odešle její jedinečné ID správci vašeho domovského serveru. "
+"Správce neuvidí obsah události, pokud je zašifrovaná nebo redigovaná."
 
 #. Translators: This is a verb, as in 'Report Event'.
-#: src/session_view/room_history/event_actions/group.rs:650
+#: src/session_view/room_history/event_actions/group.rs:668
 msgid "Report"
 msgstr "Nahlásit"
 
-#: src/session_view/room_history/event_actions/group.rs:668
+#: src/session_view/room_history/event_actions/group.rs:686
 msgid "Could not report event"
 msgstr "Nezdařilo se nahlásit událost"
 
-#: src/session_view/room_history/event_actions/group.rs:688
+#: src/session_view/room_history/event_actions/group.rs:706
 msgid "Could not discard message"
 msgstr "Zprávu se nezdařilo smazat"
 
-#: src/session_view/room_history/event_actions/group.rs:717
+#: src/session_view/room_history/event_actions/group.rs:730
+msgid "Could not discard edit"
+msgstr "Nezdařilo se zahodit úpravu"
+
+#: src/session_view/room_history/event_actions/group.rs:759
 msgid "Revoking invite…"
 msgstr "Zrušení pozvání…"
 
@@ -4474,17 +4479,23 @@ msgstr "Odesláno v {time}"
 
 #. Translators: this is a date and a time in 12h format.
 #. For example, "May 5 at 01:20 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/member_timestamp/row.rs:109
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/member_timestamp/row.rs:112
 msgid "%B %-e at %I:%M %p"
 msgstr "%-e. %B v %l:%M %p"
 
 #. Translators: this is a date and a time in 24h format.
 #. For example, "May 5 at 13:20".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/member_timestamp/row.rs:115
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/member_timestamp/row.rs:121
 msgid "%B %-e at %H:%M"
 msgstr "%-e. %B v %H:%M"
 
@@ -4498,8 +4509,8 @@ msgid ""
 "Could not decrypt this message, decryption will be retried once the keys are "
 "available."
 msgstr ""
-"Tuto zprávu nelze dešifrovat, dešifrování bude zopakováno, jakmile budou "
-"klíče k dispozici."
+"Tuto zprávu nelze dešifrovat, dešifrování bude zopakováno, jakmile budou klíče k "
+"dispozici."
 
 #: src/session_view/room_history/message_row/content.rs:322
 msgid "This message was removed."
@@ -4551,8 +4562,8 @@ msgstr "Upraveno"
 msgid "Show Sender Profile"
 msgstr "Zobrazit profil odesílatele"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/message_row/reaction/mod.rs:200
 #, rust-format
 msgid "1 member reacted with {reaction_key}"
@@ -4575,12 +4586,12 @@ msgid "In Reply To"
 msgstr "V odpovědi"
 
 #. Translators: This is a verb, as in 'Mention user'.
-#: src/session_view/room_history/message_row/sender_name.rs:186
+#: src/session_view/room_history/message_row/sender_name.rs:187
 msgid "Mention"
 msgstr "Zmínit"
 
 #. Translators: this is the fallback title for an expander.
-#: src/session_view/room_history/message_row/text/widgets.rs:465
+#: src/session_view/room_history/message_row/text/widgets.rs:467
 msgid "Details"
 msgstr "Podrobnosti"
 
@@ -4592,40 +4603,40 @@ msgstr "Kliknutím zobrazíte náhled"
 msgid "Hide media preview"
 msgstr "Skrýt náhled médií"
 
-#: src/session_view/room_history/message_row/visual_media.rs:553
+#: src/session_view/room_history/message_row/visual_media.rs:554
 msgid "Image"
 msgstr "Obrázek"
 
-#: src/session_view/room_history/message_row/visual_media.rs:554
+#: src/session_view/room_history/message_row/visual_media.rs:555
 msgid "Sticker"
 msgstr "Nálepka"
 
-#: src/session_view/room_history/message_row/visual_media.rs:555
+#: src/session_view/room_history/message_row/visual_media.rs:556
 msgid "Video"
 msgstr "Video"
 
-#: src/session_view/room_history/message_row/visual_media.rs:560
+#: src/session_view/room_history/message_row/visual_media.rs:561
 #, rust-format
 msgid "Image: {filename}"
 msgstr "Obrázek: {filename}"
 
-#: src/session_view/room_history/message_row/visual_media.rs:563
+#: src/session_view/room_history/message_row/visual_media.rs:564
 #, rust-format
 msgid "Sticker: {filename}"
 msgstr "Nálepka: {filename}"
 
-#: src/session_view/room_history/message_row/visual_media.rs:566
+#: src/session_view/room_history/message_row/visual_media.rs:567
 #, rust-format
 msgid "Video: {filename}"
 msgstr "Video: {filename}"
 
-#: src/session_view/room_history/message_row/visual_media.rs:740
-#: src/utils/media/image/mod.rs:932
+#: src/session_view/room_history/message_row/visual_media.rs:744
+#: src/utils/media/image/mod.rs:933
 msgid "Could not retrieve media"
 msgstr "Nezdařilo se získat média"
 
-#: src/session_view/room_history/message_row/visual_media.rs:789
-#: src/utils/media/image/mod.rs:934
+#: src/session_view/room_history/message_row/visual_media.rs:794
+#: src/utils/media/image/mod.rs:935
 msgid "An unexpected error occurred"
 msgstr "Došlo k neočekávané chybě"
 
@@ -4633,11 +4644,11 @@ msgstr "Došlo k neočekávané chybě"
 msgid "_Send"
 msgstr "_Odeslat"
 
-#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:685
+#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:689
 msgid "Public Room Mention Auto-completion"
 msgstr "Automatické dokončování zmínky o veřejné místnosti"
 
-#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:687
+#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:691
 msgid "Room Member Mention Auto-completion"
 msgstr "Automatické dokončování zmínky o členovi místnosti"
 
@@ -4676,93 +4687,94 @@ msgstr "Odeslat zprávu"
 msgid "You don’t have permission to send messages to this room"
 msgstr "Nemáte oprávnění odesílat zprávy do této místnosti"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:372
+#: src/session_view/room_history/message_toolbar/mod.rs:373
 msgid "The conversation continues in a new room"
 msgstr "Konverzace pokračuje v nové místnosti"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:374
+#: src/session_view/room_history/message_toolbar/mod.rs:375
 msgid "The conversation has ended"
 msgstr "Konverzace byla ukončena"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name. In this string, 'Reply' is a noun.
-#: src/session_view/room_history/message_toolbar/mod.rs:540
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. In this string, 'Reply' is a
+#. noun.
+#: src/session_view/room_history/message_toolbar/mod.rs:543
 #, rust-format
 msgid "Reply to {user}"
 msgstr "Odpovědět uživateli {user}"
 
 #. / Update the displayed related event for the given edit.
 #. Translators: In this string, 'Edit' is a noun.
-#: src/session_view/room_history/message_toolbar/mod.rs:558
+#: src/session_view/room_history/message_toolbar/mod.rs:561
 msgctxt "room-history"
 msgid "Edit"
 msgstr "Úprava"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:735
+#: src/session_view/room_history/message_toolbar/mod.rs:738
 msgid "Could not send reply"
 msgstr "Nezdařilo se odeslat odpověď"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:751
+#: src/session_view/room_history/message_toolbar/mod.rs:772
 msgid "Could not send edit"
 msgstr "Nezdařilo se odeslat úpravu"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:762
+#: src/session_view/room_history/message_toolbar/mod.rs:783
 msgid "Could not send message"
 msgstr "Zprávu se nezdařilo odeslat"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:808
+#: src/session_view/room_history/message_toolbar/mod.rs:830
 msgid "Your Location"
 msgstr "Vaše poloha"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session_view/room_history/message_toolbar/mod.rs:868
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_history/message_toolbar/mod.rs:893
 #, rust-format
 msgid "User Location {geo_uri} at {iso8601_datetime}"
 msgstr "Poloha uživatele {geo_uri} v {iso8601_datetime}"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:890
+#: src/session_view/room_history/message_toolbar/mod.rs:915
 msgid "Could not send location"
 msgstr "Nezdařilo se odeslat polohu"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:897
+#: src/session_view/room_history/message_toolbar/mod.rs:922
 msgid "The location request has been cancelled"
 msgstr "Požadavek na polohu byl zrušen"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:898
+#: src/session_view/room_history/message_toolbar/mod.rs:923
 msgid "The location services are disabled"
 msgstr "Služby určování polohy jsou zakázány"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:899
+#: src/session_view/room_history/message_toolbar/mod.rs:924
 msgid "Could not retrieve current location"
 msgstr "Nezdařilo se načíst aktuální polohu"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:934
+#: src/session_view/room_history/message_toolbar/mod.rs:959
 msgid "Could not send file"
 msgstr "Nezdařilo se odeslat soubor"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:988
+#: src/session_view/room_history/message_toolbar/mod.rs:1013
 msgid "Select File"
 msgstr "Vybrat soubor"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:990
+#: src/session_view/room_history/message_toolbar/mod.rs:1015
 msgid "Select"
 msgstr "Vybrat"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1005
+#: src/session_view/room_history/message_toolbar/mod.rs:1030
 msgid "Could not open file"
 msgstr "Nezdařilo se otevřít soubor"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1031
-#: src/session_view/room_history/message_toolbar/mod.rs:1039
+#: src/session_view/room_history/message_toolbar/mod.rs:1056
+#: src/session_view/room_history/message_toolbar/mod.rs:1064
 msgid "Error reading file"
 msgstr "Chyba při čtení souboru"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1100
+#: src/session_view/room_history/message_toolbar/mod.rs:1125
 msgid "Error getting image from clipboard"
 msgstr "Chyba při získávání obrázku ze schránky"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1117
+#: src/session_view/room_history/message_toolbar/mod.rs:1142
 msgid "Error getting file from clipboard"
 msgstr "Chyba při získávání souboru ze schránky"
 
@@ -4774,18 +4786,15 @@ msgstr "Ú_daje o místnosti"
 msgid "_Invite New Members…"
 msgstr "_Pozvat nové členy…"
 
-#: src/session_view/room_history/mod.blp:21
-#: src/session_view/sidebar/mod.blp:104
+#: src/session_view/room_history/mod.blp:21 src/session_view/sidebar/mod.blp:104
 msgid "_Leave Room"
 msgstr "_Opustit místnost"
 
-#: src/session_view/room_history/mod.blp:27
-#: src/session_view/sidebar/mod.blp:110
+#: src/session_view/room_history/mod.blp:27 src/session_view/sidebar/mod.blp:110
 msgid "Re_join Room"
 msgstr "Znovu _vstoupit do místnosti"
 
-#: src/session_view/room_history/mod.blp:33
-#: src/session_view/sidebar/mod.blp:116
+#: src/session_view/room_history/mod.blp:33 src/session_view/sidebar/mod.blp:116
 msgid "_Forget Room"
 msgstr "_Zapomenout místnost"
 
@@ -4796,11 +4805,10 @@ msgstr "Nabídka místnosti"
 #: src/session_view/room_history/mod.blp:72
 msgid "Call room - other clients may not show messages you send in this room."
 msgstr ""
-"Volací místnost - jiné klienty nemusí zobrazovat zprávy, které v této "
-"místnosti odesíláte."
+"Volací místnost - jiné klienty nemusí zobrazovat zprávy, které v této místnosti "
+"odesíláte."
 
-#: src/session_view/room_history/mod.blp:99
-#: src/session_view/room_history/mod.blp:106
+#: src/session_view/room_history/mod.blp:99 src/session_view/room_history/mod.blp:106
 msgid "Could Not Load Room"
 msgstr "Nezdařilo se načíst místnost"
 
@@ -4812,35 +4820,32 @@ msgstr "Posunout dolů"
 msgid "Drop Here to Send"
 msgstr "Přetažením sem odešlete"
 
-#: src/session_view/room_history/mod.rs:422
+#: src/session_view/room_history/mod.rs:424
 msgid "Error getting file from drop"
 msgstr "Chyba při získávání přetaženého souboru"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a variable name.
-#: src/session_view/room_history/mod.rs:1027
-#: src/session_view/sidebar/row.rs:744
+#: src/session_view/room_history/mod.rs:1031 src/session_view/sidebar/row.rs:744
 #, rust-format
 msgid "Could not leave {room}"
 msgstr "Nezdařilo se opustit místnost {room}"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a
 #. variable name.
-#: src/session_view/room_history/mod.rs:1050
-#: src/session_view/sidebar/row.rs:733
+#: src/session_view/room_history/mod.rs:1054 src/session_view/sidebar/row.rs:733
 #, rust-format
 msgid "Could not join {room}"
 msgstr "Nezdařilo se připojit k místnosti {room}"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a variable name.
-#: src/session_view/room_history/mod.rs:1067
-#: src/session_view/sidebar/row.rs:777
+#: src/session_view/room_history/mod.rs:1071 src/session_view/sidebar/row.rs:777
 #, rust-format
 msgid "Could not forget {room}"
 msgstr "Nezdařilo se zapomenout místnost {room}"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_history/mod.rs:1111
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_history/mod.rs:1116
 #, rust-format
 msgid "There is a pending invite request"
 msgid_plural "There are {n} pending invite requests"
@@ -4848,8 +4853,8 @@ msgstr[0] "Existuje nevyřízený požadavek na pozvání"
 msgstr[1] "Existují {n} nevyřízené požadavky na pozvání"
 msgstr[2] "Existuje {n} nevyřízených požadavků na pozvání"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/read_receipts_list/mod.rs:257
 #, rust-format
 msgid "Seen by 1 member"
@@ -4859,8 +4864,8 @@ msgstr[1] "Zobrazeno {n} členy"
 msgstr[2] "Zobrazeno {n} členy"
 
 #. / Update the tooltip of this list for a single member.
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/session_view/room_history/read_receipts_list/mod.rs:271
 #, rust-format
 msgid "Seen by {name}"
@@ -4870,10 +4875,10 @@ msgstr "Viděno uživatelem {name}"
 msgid "This room is encrypted from this point on."
 msgstr "Tato místnost je od tohoto okamžiku šifrována."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#. Translators: Do NOT translate the content between '{' and '}', these are
-#. variable names.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', these are variable names.
 #: src/session_view/room_history/state/content.rs:115
 #: src/session_view/room_history/state/content.rs:203
 #, rust-format
@@ -4890,8 +4895,8 @@ msgstr "Byla přijata nepodporovaná událost stavu."
 msgid "{user} joined this room."
 msgstr "Uživatel {user} se připojil do této místnosti."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/state/content.rs:171
 #, rust-format
 msgid "{user} left the room."
@@ -4939,8 +4944,8 @@ msgstr "Uživatel {user} odmítl pozvání."
 msgid "{sender} revoked the invitation for {user}."
 msgstr "Odesílatel {sender} odvolal pozvání uživatele {user}."
 
-#. Translators: Do NOT translate the content between '{' and '}', this
-#. is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/session_view/room_history/state/content.rs:239
 #, rust-format
 msgid "{user} requested to be invited to this room."
@@ -4959,8 +4964,7 @@ msgstr "Uživatel {user} odvolal svůj požadavek na pozvání do této místnos
 #, rust-format
 msgid "{sender} denied {user}’s request to be invited to this room."
 msgstr ""
-"Odesílatel {sender} odmítl požadavek uživatele {user} na pozvání do této "
-"místnosti."
+"Odesílatel {sender} odmítl požadavek uživatele {user} na pozvání do této místnosti."
 
 #: src/session_view/room_history/state/content.rs:263
 msgid "An unsupported room member event was received."
@@ -4972,8 +4976,7 @@ msgstr "Byla přijata nepodporovaná událost člena místnosti."
 #, rust-format
 msgid "{previous_user_name} changed their display name to {new_user_name}."
 msgstr ""
-"Uživatel {previous_user_name} změnil své zobrazované jméno na "
-"{new_user_name}."
+"Uživatel {previous_user_name} změnil své zobrazované jméno na {new_user_name}."
 
 #. Translators: Do NOT translate the content between
 #. '{' and '}', this is a variable name.
@@ -5018,10 +5021,10 @@ msgstr "Tato konverzace byla zahájena v jiné místnosti."
 msgid "The conversation starts here."
 msgstr "Konverzace začíná zde."
 
-#. Translators: This is a change in the room, not a change between
-#. rooms. Do NOT translate the content between '{' and '}', this
-#. is a variable name.
-#: src/session_view/room_history/state/group_row.rs:224
+#. Translators: This is a change in the room, not a change
+#. between rooms. Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_history/state/group_row.rs:225
 #, rust-format
 msgid "1 room change"
 msgid_plural "{n} room changes"
@@ -5033,15 +5036,15 @@ msgstr[2] "{n} změn místnosti"
 msgid "Open Room Details"
 msgstr "Otevřít podrobnosti o místnosti"
 
-#. Translators: Do NOT translate the content between '{' and '}', these are
-#. variable names.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', these are variable names.
 #: src/session_view/room_history/typing_row.rs:135
 #, rust-format
 msgid "{user} is typing…"
 msgstr "Uživatel {user} píše…"
 
-#. Translators: Do NOT translate the content between '{' and '}', these are
-#. variable names.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', these are variable names.
 #: src/session_view/room_history/typing_row.rs:142
 #, rust-format
 msgid "{n} member is typing…"
@@ -5058,8 +5061,8 @@ msgstr "Nezdařilo se přijmout ověření"
 msgid "Could not decline verification"
 msgstr "Nezdařilo se odmítnout ověření"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/verification_info_bar.rs:166
 #, rust-format
 msgid "{user_name} wants to be verified"
@@ -5149,53 +5152,55 @@ msgstr "Seznam místností"
 msgid "Allows to navigate between rooms"
 msgstr "Umožňuje navigaci mezi místnostmi"
 
-#: src/session_view/sidebar/mod.rs:353
+#: src/session_view/sidebar/mod.rs:355
 msgid "No crypto identity"
 msgstr "Žádná šifrovací identita"
 
-#: src/session_view/sidebar/mod.rs:355
+#: src/session_view/sidebar/mod.rs:357
 msgid "Crypto identity incomplete"
 msgstr "Šifrovací identita je neúplná"
 
-#: src/session_view/sidebar/mod.rs:359
+#: src/session_view/sidebar/mod.rs:361
 msgid "Account recovery disabled"
 msgstr "Obnovení účtu je zakázáno"
 
-#: src/session_view/sidebar/mod.rs:362
+#: src/session_view/sidebar/mod.rs:364
 msgid "Account recovery incomplete"
 msgstr "Obnovení účtu je nekompletní"
 
-#. Translators: A "call room" is a room where an audio or video call
-#. is always active, that users can join and leave at any time.
-#: src/session_view/sidebar/room_row.rs:257
+#. Translators: A "call room" is a room where an audio or video
+#. call is always active, that users can join and leave at any
+#. time.
+#: src/session_view/sidebar/room_row.rs:258
 msgid "Call room"
 msgstr "Volací místnost"
 
-#: src/session_view/sidebar/room_row.rs:262
+#: src/session_view/sidebar/room_row.rs:263
 msgid "Direct chat"
 msgstr "Přímá konverzace"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name. Presented to screen readers for "call rooms".
-#. A "call room" is a room where an audio or video call is always active,
-#. that users can join and leave at any time.
-#: src/session_view/sidebar/room_row.rs:289
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. Presented to screen readers
+#. for "call rooms". A "call room" is a room where an audio
+#. or video call is always active, that users can join and
+#. leave at any time.
+#: src/session_view/sidebar/room_row.rs:291
 #, rust-format
 msgid "{name} (call room)"
 msgstr "{name} (call room)"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name. Presented to screen readers when a room is a direct chat with
-#. another user.
-#: src/session_view/sidebar/room_row.rs:297
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. Presented to screen readers
+#. when a room is a direct chat with another user.
+#: src/session_view/sidebar/room_row.rs:299
 #, rust-format
 msgid "Direct chat with {name}"
 msgstr "Přímá konverzace s {name}"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name. Presented to screen readers when a room has notifications
-#. for unread messages.
-#: src/session_view/sidebar/room_row.rs:309
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. Presented to screen readers
+#. when a room has notifications for unread messages.
+#: src/session_view/sidebar/room_row.rs:311
 #, rust-format
 msgid "1 notification"
 msgid_plural "{count} notifications"
@@ -5207,25 +5212,24 @@ msgstr[2] "{count} oznámení"
 #: src/session_view/sidebar/row.rs:753
 #, rust-format
 msgid "Could not move {room} from {previous_category} to {new_category}"
-msgstr ""
-"Přesun místnosti {room} z {previous_category} do {new_category} se nezdařil"
+msgstr "Přesun místnosti {room} z {previous_category} do {new_category} se nezdařil"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/sidebar/row.rs:795
 #, rust-format
 msgid "Could not mark {room} as direct chat"
 msgstr "Nezdařilo se označit místnost {room} jako přímý chat"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/sidebar/row.rs:800
 #, rust-format
 msgid "Could not unmark {room} as direct chat"
 msgstr "Nezdařilo se zrušit označení místnosti {room} jako přímého chatu"
 
-#. Translators: This is an action to join a room and put it in the "Favorites"
-#. section.
+#. Translators: This is an action to join a room and put it
+#. in the "Favorites" section.
 #: src/session_view/sidebar/section_row.rs:124
 msgid "Join Room as Favorite"
 msgstr "Vstoupit do místnosti jako oblíbené"
@@ -5234,8 +5238,8 @@ msgstr "Vstoupit do místnosti jako oblíbené"
 msgid "Join Room"
 msgstr "Vstoupit do místnosti"
 
-#. Translators: This is an action to join a room and put it in the "Low
-#. Priority" section.
+#. Translators: This is an action to join a room and put it
+#. in the "Low Priority" section.
 #: src/session_view/sidebar/section_row.rs:128
 msgid "Join Room as Low Priority"
 msgstr "Vstoupit do místnosti jako s nízkou prioritou"
@@ -5265,8 +5269,8 @@ msgstr "Opustit místnost"
 msgid "Move to Favorites"
 msgstr "Přesunout do Oblíbených"
 
-#. Translators: This is an action to rejoin a room and put it in the "Favorites"
-#. section.
+#. Translators: This is an action to rejoin a room and put
+#. it in the "Favorites" section.
 #: src/session_view/sidebar/section_row.rs:153
 msgid "Rejoin Room as Favorite"
 msgstr "Znovu vstoupit do místnosti jako oblíbené"
@@ -5275,8 +5279,8 @@ msgstr "Znovu vstoupit do místnosti jako oblíbené"
 msgid "Rejoin Room"
 msgstr "Znovu vstoupit do místnosti"
 
-#. Translators: This is an action to rejoin a room and put it in the "Low
-#. Priority" section.
+#. Translators: This is an action to rejoin a room and put
+#. it in the "Low Priority" section.
 #: src/session_view/sidebar/section_row.rs:157
 msgid "Rejoin Room as Low Priority"
 msgstr "Znovu vstoupit do místnosti jako s nízkou prioritou"
@@ -5382,8 +5386,8 @@ msgstr "Neplatné přihlašovací údaje."
 msgid "Account deactivated."
 msgstr "Účet deaktivován."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/user_facing_error.rs:43
 #, rust-format
 msgid "Rate limit exceeded, retry in 1 second."
@@ -5424,7 +5428,7 @@ msgstr "Nezdařilo se otevřít úložiště."
 msgid "Voice Message"
 msgstr "Hlasová zpráva"
 
-#: src/utils/matrix/media_message.rs:125
+#: src/utils/matrix/media_message.rs:126
 #, rust-format
 msgid "Voice Message From {datetime}"
 msgstr "Hlasová zpráva z {datetime}"
@@ -5437,7 +5441,7 @@ msgstr "Nepodařilo se vygenerovat jedinečné ID sezení"
 msgid "Could not access the session tokens"
 msgstr "Nezdařilo se získat přístup k tokenům sezení"
 
-#: src/utils/media/image/mod.rs:933
+#: src/utils/media/image/mod.rs:934
 msgid "Image format not supported"
 msgstr "Formát obrázku není podporován"
 
@@ -5647,28 +5651,25 @@ msgstr "Sezení"
 #~ msgstr "Zadané uživatelské jméno nebo heslo je neplatné."
 
 #~ msgid "You exceeded the homeserver’s rate limit, retry in 1 second."
-#~ msgid_plural ""
-#~ "You exceeded the homeserver’s rate limit, retry in {n} seconds."
+#~ msgid_plural "You exceeded the homeserver’s rate limit, retry in {n} seconds."
 #~ msgstr[0] ""
-#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu za "
-#~ "1 sekundu."
+#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu za 1 "
+#~ "sekundu."
 #~ msgstr[1] ""
-#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu za "
-#~ "{n} sekundy."
+#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu za {n} "
+#~ "sekundy."
 #~ msgstr[2] ""
-#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu za "
-#~ "{n} sekund."
+#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu za {n} "
+#~ "sekund."
 
 #~ msgid "You exceeded the homeserver’s rate limit, try again later."
 #~ msgstr ""
-#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu "
-#~ "později."
+#~ "Překročili jste omezení rychlosti domovského serveru, zkuste to znovu později."
 
-#~ msgid ""
-#~ "Homeserver auto-discovery failed. Try entering the full URL manually."
+#~ msgid "Homeserver auto-discovery failed. Try entering the full URL manually."
 #~ msgstr ""
-#~ "Automatické zjištění domovského serveru se nezdařilo. Zkuste ručně zadat "
-#~ "celou adresu URL."
+#~ "Automatické zjištění domovského serveru se nezdařilo. Zkuste ručně zadat celou "
+#~ "adresu URL."
 
 #~ msgid "Copy Sender ID"
 #~ msgstr "Kopírovat ID odesílatele"
@@ -5756,20 +5757,20 @@ msgstr "Sezení"
 #~ msgstr "Běžný uživatel"
 
 #~ msgid ""
-#~ "Fractal’s support for encryption is unstable so you might lose access to "
-#~ "your encrypted message history. It is recommended to backup your "
-#~ "encryption keys before proceeding."
+#~ "Fractal’s support for encryption is unstable so you might lose access to your "
+#~ "encrypted message history. It is recommended to backup your encryption keys "
+#~ "before proceeding."
 #~ msgstr ""
-#~ "Podpora šifrování ve Fractalu je nestabilní, takže můžete ztratit přístup "
-#~ "k historii šifrovaných zpráv. Před pokračováním se doporučuje zálohovat "
-#~ "šifrovací klíče."
+#~ "Podpora šifrování ve Fractalu je nestabilní, takže můžete ztratit přístup k "
+#~ "historii šifrovaných zpráv. Před pokračováním se doporučuje zálohovat šifrovací "
+#~ "klíče."
 
 #~ msgid ""
-#~ "Fractal doesn’t support online backup of room encryption keys so you "
-#~ "might lose access to your encrypted message history."
+#~ "Fractal doesn’t support online backup of room encryption keys so you might lose "
+#~ "access to your encrypted message history."
 #~ msgstr ""
-#~ "Fractal nepodporuje online zálohování šifrovacích klíčů místnosti, takže "
-#~ "můžete ztratit přístup k historii šifrovaných zpráv."
+#~ "Fractal nepodporuje online zálohování šifrovacích klíčů místnosti, takže můžete "
+#~ "ztratit přístup k historii šifrovaných zpráv."
 
 #~ msgid "It is recommended to backup your encryption keys before proceeding."
 #~ msgstr "Před pokračováním se doporučuje zálohovat šifrovací klíče."
@@ -5862,37 +5863,36 @@ msgstr "Sezení"
 #~ msgstr "Téma (volitelné)"
 
 #~ msgid ""
-#~ "Fractal does not support online backup for encryption keys yet, so you "
-#~ "will need to back them up manually or your message history will be lost "
-#~ "if you lose access to all your sessions."
+#~ "Fractal does not support online backup for encryption keys yet, so you will "
+#~ "need to back them up manually or your message history will be lost if you lose "
+#~ "access to all your sessions."
 #~ msgstr ""
-#~ "Fractal zatím nepodporuje online zálohování šifrovacích klíčů, takže je "
-#~ "budete muset zálohovat ručně, jinak bude vaše historie zpráv ztracena, "
-#~ "pokud ztratíte přístup ke všem svým sezením."
+#~ "Fractal zatím nepodporuje online zálohování šifrovacích klíčů, takže je budete "
+#~ "muset zálohovat ručně, jinak bude vaše historie zpráv ztracena, pokud ztratíte "
+#~ "přístup ke všem svým sezením."
 
 #~ msgid "Failed to access camera"
 #~ msgstr "Přístup ke kameře se nezdařil"
 
 #~ msgid ""
-#~ "No other sessions are available to verify this session. You can either "
-#~ "restore cross-signing from another session and restart this process, or "
-#~ "reset the encryption identity."
+#~ "No other sessions are available to verify this session. You can either restore "
+#~ "cross-signing from another session and restart this process, or reset the "
+#~ "encryption identity."
 #~ msgstr ""
-#~ "Pro ověření tohoto sezení nejsou k dispozici žádná další sezení. Můžete "
-#~ "buď obnovit křížové podepisování z jiného sezení a restartovat tento "
-#~ "proces, nebo resetovat identitu šifrování."
+#~ "Pro ověření tohoto sezení nejsou k dispozici žádná další sezení. Můžete buď "
+#~ "obnovit křížové podepisování z jiného sezení a restartovat tento proces, nebo "
+#~ "resetovat identitu šifrování."
 
 #~ msgid ""
 #~ "If you lost access to all other sessions, you can create a new encryption "
-#~ "identity. Be careful because this will cancel the verifications of all "
-#~ "users and sessions."
+#~ "identity. Be careful because this will cancel the verifications of all users "
+#~ "and sessions."
 #~ msgstr ""
-#~ "Pokud jste ztratili přístup ke všem ostatním sezením, můžete vytvořit "
-#~ "novou šifrovací identitu. Buďte opatrní, protože tím zrušíte ověření "
-#~ "všech uživatelů a sezení."
+#~ "Pokud jste ztratili přístup ke všem ostatním sezením, můžete vytvořit novou "
+#~ "šifrovací identitu. Buďte opatrní, protože tím zrušíte ověření všech uživatelů "
+#~ "a sezení."
 
-#~ msgid ""
-#~ "You cancelled the authentication needed to create the encryption identity."
+#~ msgid "You cancelled the authentication needed to create the encryption identity."
 #~ msgstr "Zrušili jste ověření potřebné k vytvoření šifrovací identity."
 
 #~ msgid "An error occurred during the creation of the encryption identity."
@@ -5902,41 +5902,37 @@ msgstr "Sezení"
 #~ msgstr "Ověření sezení"
 
 #~ msgid ""
-#~ "Without another device you need a recovery passphrase or key to access "
-#~ "your messages"
+#~ "Without another device you need a recovery passphrase or key to access your "
+#~ "messages"
 #~ msgstr ""
-#~ "Bez dalšího zařízení potřebujete pro přístup ke zprávám přístupovou frázi "
-#~ "pro obnovení nebo klíč"
+#~ "Bez dalšího zařízení potřebujete pro přístup ke zprávám přístupovou frázi pro "
+#~ "obnovení nebo klíč"
 
 #~ msgid ""
-#~ "If you don’t have any of these you can reset your identity, but be aware "
-#~ "this makes your old messages inaccessible forever."
+#~ "If you don’t have any of these you can reset your identity, but be aware this "
+#~ "makes your old messages inaccessible forever."
 #~ msgstr ""
-#~ "Pokud nic z toho nemáte, můžete resetovat svou identitu, ale uvědomte si, "
-#~ "že tím budou vaše staré zprávy navždy nepřístupné."
+#~ "Pokud nic z toho nemáte, můžete resetovat svou identitu, ale uvědomte si, že "
+#~ "tím budou vaše staré zprávy navždy nepřístupné."
 
-#~ msgid ""
-#~ "Your Recovery Passphrase was set up when you first created this account."
+#~ msgid "Your Recovery Passphrase was set up when you first created this account."
 #~ msgstr ""
-#~ "Vaše přístupová fráze pro obnovení byla nastavena při prvním vytvoření "
-#~ "tohoto účtu."
+#~ "Vaše přístupová fráze pro obnovení byla nastavena při prvním vytvoření tohoto "
+#~ "účtu."
 
-#~ msgid ""
-#~ "If you opted for a Recovery Key instead go back and choose that option."
+#~ msgid "If you opted for a Recovery Key instead go back and choose that option."
 #~ msgstr ""
-#~ "Pokud jste se místo toho rozhodli pro klíč pro obnovení, vraťte se a "
-#~ "vyberte tuto možnost."
+#~ "Pokud jste se místo toho rozhodli pro klíč pro obnovení, vraťte se a vyberte "
+#~ "tuto možnost."
 
 #~ msgid "Your Recovery Key was set up when you first created this account."
-#~ msgstr ""
-#~ "Váš klíč pro obnovení byl nastaven při prvním vytvoření tohoto účtu."
+#~ msgstr "Váš klíč pro obnovení byl nastaven při prvním vytvoření tohoto účtu."
 
 #~ msgid ""
-#~ "If you opted for a Recovery Passphrase instead go back and choose that "
-#~ "option."
+#~ "If you opted for a Recovery Passphrase instead go back and choose that option."
 #~ msgstr ""
-#~ "Pokud jste se místo toho rozhodli pro přístupovou frázi pro obnovení, "
-#~ "vraťte se a vyberte tuto možnost."
+#~ "Pokud jste se místo toho rozhodli pro přístupovou frázi pro obnovení, vraťte se "
+#~ "a vyberte tuto možnost."
 
 #~ msgid "Matrix group messaging app"
 #~ msgstr "Aplikace pro komunikaci ve skupinách Matrix"
@@ -5981,19 +5977,19 @@ msgstr "Sezení"
 #~ "It seems like one of the Fractal sessions stored in the Secret Service is "
 #~ "corrupted. If you know how to fix it you should do so."
 #~ msgstr ""
-#~ "Zdá se, že jedna ze sezení Fractalu uložených v Secret Service je "
-#~ "poškozená. Pokud víte, jak to opravit, měli byste to udělat."
+#~ "Zdá se, že jedna ze sezení Fractalu uložených v Secret Service je poškozená. "
+#~ "Pokud víte, jak to opravit, měli byste to udělat."
 
 #~ msgid ""
-#~ "Alternatively, we could disconnect this session for you. This means you "
-#~ "will have to login again and you will lose access to your encrypted "
-#~ "messages, unless you have a session open in another client or you have "
-#~ "already backed up your encryption keys."
+#~ "Alternatively, we could disconnect this session for you. This means you will "
+#~ "have to login again and you will lose access to your encrypted messages, unless "
+#~ "you have a session open in another client or you have already backed up your "
+#~ "encryption keys."
 #~ msgstr ""
-#~ "Případně můžeme za vás toto sezení odpojit. To znamená, že se budete "
-#~ "muset znovu přihlásit a ztratíte přístup ke svým šifrovaným zprávám, "
-#~ "pokud nemáte otevřené sezení v jiném klientovi nebo jste si již "
-#~ "nezazálohovali své šifrovací klíče."
+#~ "Případně můžeme za vás toto sezení odpojit. To znamená, že se budete muset "
+#~ "znovu přihlásit a ztratíte přístup ke svým šifrovaným zprávám, pokud nemáte "
+#~ "otevřené sezení v jiném klientovi nebo jste si již nezazálohovali své šifrovací "
+#~ "klíče."
 
 #~ msgid "Clicking this button might disconnect more than one session!"
 #~ msgstr "Kliknutí na toto tlačítko může odpojit více než jedno sezení!"
@@ -6147,8 +6143,7 @@ msgstr "Sezení"
 #~ msgstr "Zavřít"
 
 #~ msgid ""
-#~ "Once you leave, you won’t be able to interact with people in the room "
-#~ "anymore."
+#~ "Once you leave, you won’t be able to interact with people in the room anymore."
 #~ msgstr ""
 #~ "Jakmile ji opustíte, nebudete moci nadále komunikovat s lidmi v místnosti."
 
@@ -6243,8 +6238,8 @@ msgstr "Sezení"
 #~ msgstr "Zadejte kód přijatý přes SMS"
 
 #~ msgid ""
-#~ "In order to add this email address, go to your inbox and follow the link "
-#~ "you received. Once you’ve done that, click Continue."
+#~ "In order to add this email address, go to your inbox and follow the link you "
+#~ "received. Once you’ve done that, click Continue."
 #~ msgstr ""
 #~ "Abyste přidali tuto e-mailovou adresu, běžte do jejích přijatých zpráv a "
 #~ "otevřete přijatý odkaz. Až to uděláte, klikněte na Pokračovat."
@@ -6320,8 +6315,7 @@ msgstr "Sezení"
 #~ msgstr "Dozvědět se o Fraktálu více"
 
 #~ msgid ""
-#~ "You’ve been invited to join <b>{room_name}</b> room by <b>{sender_name}</"
-#~ "b>"
+#~ "You’ve been invited to join <b>{room_name}</b> room by <b>{sender_name}</b>"
 #~ msgstr ""
 #~ "Byli jste uživatelem <b>{sender_name}</b> pozváni ke vstupu do místnosti "
 #~ "<b>{room_name}</b> "
