@@ -30,7 +30,6 @@
   <developer id="org.gnome.fractal">
     <name>The Fractal Team</name>
   </developer>
-  <update_contact>jsparber@gnome.org</update_contact>
   <translation type="gettext">fractal</translation>
 
   <screenshots>
