@@ -72,6 +72,44 @@
   </content_rating>
 
   <releases>@development-release@
+    <release version="15~beta" type="development" date="2026-12-04">
+      <description>
+        <p>
+          The period where security advisories fall is hopefully almost over 🍂, so it's about time
+          for us to bring forth a new release which you may refer to as Fractal 15.beta. On the
+          development side this cycle has been rather calm, but you may still enjoy the following
+          improvements:
+        </p>
+        <ul>
+          <li>
+            Several rendering papercuts have been addressed, like messages overflowing on small
+            screens, or random incorrect formatting.
+          </li>
+          <li>
+            You can now open the profile of people who invite you directly from the invite.
+          </li>
+          <li>
+            When sending an edit, its status appears next to the original message in the room
+            history. You can also cancel it if it fails to be sent to unblock the send queue.
+          </li>
+          <li>
+            In an encrypted room, we also check if you have the right to send an encrypted event.
+          </li>
+          <li>
+            We made sure that the licensing of all our files is clear by setting up REUSE on our
+            repository.
+          </li>
+        </ul>
+        <p>
+          As usual, this release includes other improvements, fixes and new translations thanks to
+          all our contributors, and our upstream projects.
+        </p>
+        <p>
+          As the version implies, there might be a slight risk of regressions, but it should be
+          mostly stable. If all goes well the next step is the release candidate!
+        </p>
+      </description>
+    </release>
     <release version="14.3" type="stable" date="2026-10-26">
       <description>
         <p>

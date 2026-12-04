@@ -72,7 +72,7 @@ You can get the official Fractal Flatpak from Flathub.
 
 ### Beta version
 
-The current beta version is 14.3 (same as stable).
+The current beta version is 15.beta (released December 4th 2026).
 
 It is available as a Flatpak on Flathub Beta.
 
