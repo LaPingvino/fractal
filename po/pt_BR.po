@@ -14,8 +14,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fractal main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/fractal/issues\n"
-"POT-Creation-Date: 2026-11-30 09:16+0000\n"
-"PO-Revision-Date: 2026-11-30 11:06-0300\n"
+"POT-Creation-Date: 2026-12-04 15:02+0000\n"
+"PO-Revision-Date: 2026-12-06 09:55-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -143,15 +143,15 @@ msgstr "Entre em múltiplas contas de uma vez (com suporte a conta única)"
 msgid "The Fractal Team"
 msgstr "A equipe do Fractal"
 
-#: data/org.gnome.Fractal.metainfo.xml.in.in:39
+#: data/org.gnome.Fractal.metainfo.xml.in.in:38
 msgid "Fractal’s main window"
 msgstr "Janela principal do Fractal"
 
-#: data/org.gnome.Fractal.metainfo.xml.in.in:43
+#: data/org.gnome.Fractal.metainfo.xml.in.in:42
 msgid "View the media history of a Matrix room"
 msgstr "Veja o histórico de media em uma sala Matrix"
 
-#: data/org.gnome.Fractal.metainfo.xml.in.in:47
+#: data/org.gnome.Fractal.metainfo.xml.in.in:46
 msgid "Fractal’s interface adapts to small screens"
 msgstr "Interface do Fractal adaptada para telas pequenas"
 
@@ -3784,7 +3784,7 @@ msgstr "Apenas membros, uma vez que entraram na sala"
 
 #: src/session_view/room_details/general_page.rs:1020
 msgid "Enable Encryption?"
-msgstr "Habilitar Encriptação?"
+msgstr "Habilitar criptografia?"
 
 #: src/session_view/room_details/general_page.rs:1021
 msgid ""
