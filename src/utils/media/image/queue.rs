@@ -1,14 +1,15 @@
 use std::{
+    cell::RefCell,
     collections::{HashMap, HashSet, VecDeque},
     fmt,
     future::IntoFuture,
     path::PathBuf,
-    sync::{Arc, LazyLock, Mutex, MutexGuard},
+    sync::{Arc, Mutex},
     time::Duration,
 };
 
 use futures_util::future::{BoxFuture, LocalBoxFuture};
-use gtk::glib;
+use gtk::{gdk, glib};
 use matrix_sdk::{
     Client,
     media::{MediaRequestParameters, UniqueKey},
@@ -16,7 +17,7 @@ use matrix_sdk::{
 use tokio::sync::broadcast;
 use tracing::{debug, warn};
 
-use super::{Image, ImageDecoderSource, ImageError};
+use super::{ImageDecoderSource, ImageError};
 use crate::{
     spawn, spawn_tokio,
     utils::{
@@ -25,8 +26,11 @@ use crate::{
     },
 };
 
-/// The default image request queue.
-pub(crate) static IMAGE_QUEUE: LazyLock<ImageRequestQueue> = LazyLock::new(ImageRequestQueue::new);
+thread_local! {
+    /// The data of the [`ImageRequestQueue`].
+    static IMAGE_QUEUE_INNER: RefCell<ImageRequestQueueInner> =
+        RefCell::new(ImageRequestQueueInner::new());
+}
 
 /// The default limit of the [`ImageRequestQueue`], aka the maximum number of
 /// concurrent image requests.
@@ -50,9 +54,16 @@ const STALLED_REQUEST_TIMEOUT: Duration = Duration::from_secs(10);
 /// - Watch requests that take too long to:
 ///   - Log them,
 ///   - Ignore them in the count of ongoing requests.
-pub(crate) struct ImageRequestQueue {
-    inner: Arc<Mutex<ImageRequestQueueInner>>,
-}
+///
+/// The image of a request is converted to a single [`gdk::Paintable`] that is
+/// shared by all the callers of the request. This is important for animated
+/// images, because the decoder of an animated image cannot be used
+/// concurrently.
+///
+/// It must only be used from the main thread, because the results of the
+/// requests are [`gdk::Paintable`]s, which are neither `Send` nor `Sync`. The
+/// data lives in a thread-local variable of the main thread.
+pub(crate) struct ImageRequestQueue;
 
 struct ImageRequestQueueInner {
     /// The current limit of the ongoing requests count.
@@ -72,24 +83,15 @@ struct ImageRequestQueueInner {
 }
 
 impl ImageRequestQueue {
-    /// Construct an empty `ImageRequestQueue` with the default settings.
-    fn new() -> Self {
-        Self {
-            inner: Mutex::new(ImageRequestQueueInner {
-                limit: DEFAULT_QUEUE_LIMIT,
-                requests: Default::default(),
-                ongoing: Default::default(),
-                stalled: Default::default(),
-                queue_default: Default::default(),
-                queue_low: Default::default(),
-            })
-            .into(),
-        }
-    }
-
-    /// Get a mutable copy of the inner data.
-    fn inner(&self) -> MutexGuard<'_, ImageRequestQueueInner> {
-        self.inner.lock().expect("Mutex should not be poisoned")
+    /// Run the given function with a mutable reference to the inner data.
+    ///
+    /// Panics if it is not called from the main thread.
+    fn with_inner<T>(f: impl FnOnce(&mut ImageRequestQueueInner) -> T) -> T {
+        assert!(
+            glib::MainContext::default().is_owner(),
+            "the image request queue should only be used from the main thread"
+        );
+        IMAGE_QUEUE_INNER.with_borrow_mut(f)
     }
 
     /// Add a request to download an image.
@@ -97,14 +99,12 @@ impl ImageRequestQueue {
     /// If another request for the same image already exists, this will reuse
     /// the same request.
     pub(crate) fn add_download_request(
-        &self,
         client: Client,
         settings: MediaRequestParameters,
         dimensions: Option<FrameDimensions>,
         priority: ImageRequestPriority,
     ) -> ImageRequestHandle {
-        self.inner()
-            .add_download_request(client, settings, dimensions, priority)
+        Self::with_inner(|inner| inner.add_download_request(client, settings, dimensions, priority))
     }
 
     /// Add a request to load an image from a file.
@@ -112,32 +112,45 @@ impl ImageRequestQueue {
     /// If another request for the same file already exists, this will reuse the
     /// same request.
     pub(crate) fn add_file_request(
-        &self,
         file: File,
         dimensions: Option<FrameDimensions>,
     ) -> ImageRequestHandle {
-        self.inner().add_file_request(file, dimensions)
+        Self::with_inner(|inner| inner.add_file_request(file, dimensions))
     }
 
     /// Mark the request with the given ID as stalled.
-    fn mark_as_stalled(&self, request_id: ImageRequestId) {
-        self.inner().mark_as_stalled(request_id);
+    fn mark_as_stalled(request_id: ImageRequestId) {
+        Self::with_inner(|inner| inner.mark_as_stalled(request_id));
     }
 
     /// Retry the request with the given ID.
     ///
     /// If `lower_limit` is `true`, we will also lower the limit of the queue.
-    fn retry_request(&self, request_id: &ImageRequestId, lower_limit: bool) {
-        self.inner().retry_request(request_id, lower_limit);
+    fn retry_request(request_id: &ImageRequestId, lower_limit: bool) {
+        Self::with_inner(|inner| inner.retry_request(request_id, lower_limit));
     }
 
     /// Remove the request with the given ID.
-    fn remove_request(&self, request_id: &ImageRequestId) {
-        self.inner().remove_request(request_id);
+    fn remove_request(request_id: &ImageRequestId) {
+        // Drop the request after the queue is released, so its `Drop`
+        // implementation never runs while the queue is borrowed.
+        let _request = Self::with_inner(|inner| inner.remove_request(request_id));
     }
 }
 
 impl ImageRequestQueueInner {
+    /// Construct an empty `ImageRequestQueueInner` with the default settings.
+    fn new() -> Self {
+        Self {
+            limit: DEFAULT_QUEUE_LIMIT,
+            requests: Default::default(),
+            ongoing: Default::default(),
+            stalled: Default::default(),
+            queue_default: Default::default(),
+            queue_low: Default::default(),
+        }
+    }
+
     /// Whether we have reache the current limit of concurrent requests.
     fn is_limit_reached(&self) -> bool {
         self.ongoing.len() >= self.limit
@@ -290,14 +303,18 @@ impl ImageRequestQueueInner {
     }
 
     /// Remove the request with the given ID.
-    fn remove_request(&mut self, request_id: &ImageRequestId) {
+    ///
+    /// Returns the removed request, if any.
+    fn remove_request(&mut self, request_id: &ImageRequestId) -> Option<ImageRequest> {
         self.ongoing.remove(request_id);
         self.stalled.remove(request_id);
         self.queue_default.retain(|id| id != request_id);
         self.queue_low.retain(|id| id != request_id);
-        self.requests.remove(request_id);
+        let request = self.requests.remove(request_id);
 
         self.spawn_next();
+
+        request
     }
 
     /// Spawn as many requests as possible.
@@ -330,6 +347,9 @@ impl ImageRequestQueueInner {
     }
 }
 
+/// The result of an image request.
+type ImageRequestResult = Result<gdk::Paintable, ImageError>;
+
 /// A request for an image.
 struct ImageRequest {
     /// The request to the image loader.
@@ -337,7 +357,9 @@ struct ImageRequest {
     /// The priority of the request.
     priority: ImageRequestPriority,
     /// The sender of the channel to use to send the result.
-    result_sender: broadcast::Sender<Result<Image, ImageError>>,
+    ///
+    /// All the callers of the request receive a clone of the same paintable.
+    result_sender: broadcast::Sender<ImageRequestResult>,
     /// The number of retries for this request.
     retries_count: u8,
     /// The handle for aborting the current task of this request.
@@ -351,7 +373,7 @@ impl ImageRequest {
     fn new(
         inner: ImageLoaderRequest,
         priority: ImageRequestPriority,
-    ) -> (Self, broadcast::Receiver<Result<Image, ImageError>>) {
+    ) -> (Self, broadcast::Receiver<ImageRequestResult>) {
         let (result_sender, result_receiver) = broadcast::channel(1);
         (
             Self {
@@ -383,66 +405,64 @@ impl ImageRequest {
         let task_handle = self.task_handle.clone();
         let stalled_timeout_source = self.stalled_timeout_source.clone();
 
-        glib::MainContext::default().spawn(async move {
-            let task_handle_clone = task_handle.clone();
+        let task_handle_clone = task_handle.clone();
 
-            let abort_handle = spawn!(async move{
-                let request_id = inner.source.request_id();
+        let abort_handle = spawn!(async move {
+            let request_id = inner.source.request_id();
 
-                let stalled_timeout_source_clone = stalled_timeout_source.clone();
-                let request_id_clone = request_id.clone();
-                let source = glib::timeout_add_once(STALLED_REQUEST_TIMEOUT, move || {
-                    // Drop the timeout source.
-                    let _ = stalled_timeout_source_clone.lock().map(|mut s| s.take());
+            let stalled_timeout_source_clone = stalled_timeout_source.clone();
+            let request_id_clone = request_id.clone();
+            let source = glib::timeout_add_once(STALLED_REQUEST_TIMEOUT, move || {
+                // Drop the timeout source.
+                let _ = stalled_timeout_source_clone.lock().map(|mut s| s.take());
 
-                    IMAGE_QUEUE.mark_as_stalled(request_id_clone.clone());
-                    debug!(
-                        "Request {request_id_clone} is taking longer than {} seconds, it is now marked as stalled",
-                        STALLED_REQUEST_TIMEOUT.as_secs()
-                    );
-                });
-                if let Ok(Some(source)) = stalled_timeout_source.lock().map(|mut s| s.replace(source)) {
-                    // This should not happen, but cancel the old timeout if we have one.
-                    source.remove();
-                }
-
-                let result = inner.await;
-
-                // Cancel the timeout.
-                if let Ok(Some(source)) = stalled_timeout_source.lock().map(|mut s| s.take()) {
-                    source.remove();
-                }
-
-                // Now that we have the result, do not offer to abort the task anymore.
-                let _ = task_handle_clone.lock().map(|mut s| s.take());
-
-                // If it is an error, maybe we can retry it.
-                if result
-                    .as_ref()
-                    .err()
-                    .is_some_and(|error| Self::can_retry(retries_count, *error))
-                {
-                    // Lower the limit of the queue, it is likely that glycin cannot spawn a sandbox.
-                    IMAGE_QUEUE.retry_request(&request_id, true);
-                    return;
-                }
-
-                // Send the result.
-                spawn_tokio!(async move {
-                    if let Err(error) = result_sender.send(result) {
-                        warn!("Could not send result of image request {request_id}: {error}");
-                    }
-
-                    IMAGE_QUEUE.remove_request(&request_id);
-                });
+                ImageRequestQueue::mark_as_stalled(request_id_clone.clone());
+                debug!(
+                    "Request {request_id_clone} is taking longer than {} seconds, it is now marked as stalled",
+                    STALLED_REQUEST_TIMEOUT.as_secs()
+                );
             });
-
-
-            if let Ok(Some(handle)) = task_handle.lock().map(|mut s| s.replace(abort_handle)) {
-                // This should not happen, but cancel the old task if we have one.
-                handle.abort();
+            if let Ok(Some(source)) = stalled_timeout_source.lock().map(|mut s| s.replace(source)) {
+                // This should not happen, but cancel the old timeout if we have
+                // one.
+                source.remove();
             }
+
+            let result = inner.await;
+
+            // Cancel the timeout.
+            if let Ok(Some(source)) = stalled_timeout_source.lock().map(|mut s| s.take()) {
+                source.remove();
+            }
+
+            // Now that we have the result, do not offer to abort the task
+            // anymore.
+            let _ = task_handle_clone.lock().map(|mut s| s.take());
+
+            // If it is an error, maybe we can retry it.
+            if result
+                .as_ref()
+                .err()
+                .is_some_and(|error| Self::can_retry(retries_count, *error))
+            {
+                // Lower the limit of the queue, it is likely that glycin cannot
+                // spawn a sandbox.
+                ImageRequestQueue::retry_request(&request_id, true);
+                return;
+            }
+
+            // Send the result.
+            if let Err(error) = result_sender.send(result) {
+                warn!("Could not send result of image request {request_id}: {error}");
+            }
+
+            ImageRequestQueue::remove_request(&request_id);
         });
+
+        if let Ok(Some(handle)) = task_handle.lock().map(|mut s| s.replace(abort_handle)) {
+            // This should not happen, but cancel the old task if we have one.
+            handle.abort();
+        }
     }
 }
 
@@ -458,12 +478,9 @@ impl Drop for ImageRequest {
             let request_id = self.inner.source.request_id();
             debug!("Image request {request_id} was aborted");
 
-            let result_sender = self.result_sender.clone();
-            spawn_tokio!(async move {
-                if let Err(error) = result_sender.send(Err(ImageError::Aborted)) {
-                    warn!("Could not send aborted error for image request {request_id}: {error}");
-                }
-            });
+            if let Err(error) = self.result_sender.send(Err(ImageError::Aborted)) {
+                warn!("Could not send aborted error for image request {request_id}: {error}");
+            }
         }
     }
 }
@@ -510,7 +527,7 @@ struct ImageLoaderRequest {
 }
 
 impl IntoFuture for ImageLoaderRequest {
-    type Output = Result<Image, ImageError>;
+    type Output = ImageRequestResult;
     type IntoFuture = LocalBoxFuture<'static, Self::Output>;
 
     fn into_future(self) -> Self::IntoFuture {
@@ -519,7 +536,11 @@ impl IntoFuture for ImageLoaderRequest {
             let source = self.source.try_into_decoder_source().await?;
 
             // Decode the image from the data.
-            source.decode_image(self.dimensions).await
+            let image = source.decode_image(self.dimensions).await?;
+
+            // Convert the image to a paintable only once, so that all the
+            // callers share the same paintable, and thus the same decoder.
+            Ok(gdk::Paintable::from(image))
         })
     }
 }
@@ -602,27 +623,27 @@ pub(crate) enum ImageRequestPriority {
 
 /// A handle for `await`ing an image request.
 pub(crate) struct ImageRequestHandle {
-    receiver: broadcast::Receiver<Result<Image, ImageError>>,
+    receiver: broadcast::Receiver<ImageRequestResult>,
 }
 
 impl ImageRequestHandle {
     /// Construct a new `ImageRequestHandle` with the given request ID.
-    fn new(receiver: broadcast::Receiver<Result<Image, ImageError>>) -> Self {
+    fn new(receiver: broadcast::Receiver<ImageRequestResult>) -> Self {
         Self { receiver }
     }
 }
 
 impl IntoFuture for ImageRequestHandle {
-    type Output = Result<Image, ImageError>;
-    type IntoFuture = BoxFuture<'static, Self::Output>;
+    type Output = ImageRequestResult;
+    type IntoFuture = LocalBoxFuture<'static, Self::Output>;
 
     fn into_future(self) -> Self::IntoFuture {
         let mut receiver = self.receiver;
         Box::pin(async move {
-            let handle = spawn_tokio!(async move { receiver.recv().await });
-            match handle.await.expect("task was not aborted") {
-                Ok(Ok(image)) => Ok(image),
-                Ok(err) => err,
+            // The channel does not need the tokio runtime, and we must stay on
+            // the main thread because the paintable is not `Send`.
+            match receiver.recv().await {
+                Ok(result) => result,
                 Err(error) => {
                     warn!("Could not load image: {error}");
                     Err(ImageError::Unknown)

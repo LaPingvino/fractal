@@ -205,12 +205,11 @@ mod imp {
                 prefer_thumbnail: false,
             };
 
-            if let Ok(Some(image)) = media_message
+            if let Ok(Some(paintable)) = media_message
                 .thumbnail(client, settings, ImageRequestPriority::Default)
                 .await
             {
-                self.picture
-                    .set_paintable(Some(&gdk::Paintable::from(image)));
+                self.picture.set_paintable(Some(&paintable));
                 self.preview.set(MediaPreview::Thumbnail);
             }
         }

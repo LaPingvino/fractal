@@ -680,11 +680,11 @@ mod imp {
                 prefer_thumbnail: false,
             };
 
-            let image = match media_message
+            let paintable = match media_message
                 .thumbnail(client, settings, ImageRequestPriority::Default)
                 .await
             {
-                Ok(Some(image)) => image,
+                Ok(Some(paintable)) => paintable,
                 Ok(None) => unreachable!("Image messages should always have a fallback"),
                 Err(error) => {
                     self.set_error(&error.to_string());
@@ -697,8 +697,6 @@ mod imp {
                 // task.
                 return;
             }
-
-            let paintable = gdk::Paintable::from(image);
 
             if let Some(child) = self.media_child::<gtk::Picture>() {
                 child.set_paintable(Some(&paintable));

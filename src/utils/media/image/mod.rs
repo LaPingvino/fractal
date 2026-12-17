@@ -24,7 +24,7 @@ use tracing::{error, warn};
 
 mod queue;
 
-pub(crate) use queue::{IMAGE_QUEUE, ImageRequestPriority};
+pub(crate) use queue::{ImageRequestPriority, ImageRequestQueue};
 
 use super::{FrameDimensions, MediaFileError};
 use crate::{
@@ -156,8 +156,13 @@ impl From<gio::File> for ImageDecoderSource {
 }
 
 /// An image that was just loaded.
-#[derive(Clone)]
-pub(crate) struct Image {
+///
+/// Convert it to a [`gdk::Paintable`] to use it, and share that paintable.
+///
+/// This is not `Clone` on purpose: the decoder of an animated image does not
+/// support concurrent requests, so it must be owned by a single
+/// [`AnimatedImagePaintable`].
+struct Image {
     /// The file containing the image, if any.
     ///
     /// We need to keep a strong reference to the temporary file or it will be
@@ -627,7 +632,7 @@ impl ThumbnailDownloader<'_> {
         client: Client,
         settings: ThumbnailSettings,
         priority: ImageRequestPriority,
-    ) -> Result<Image, ImageError> {
+    ) -> Result<gdk::Paintable, ImageError> {
         let dimensions = settings.dimensions;
 
         // First, select which source we are going to download from.
@@ -658,15 +663,15 @@ impl ThumbnailDownloader<'_> {
                 source: source.source.to_common_media_source(),
                 format: MediaFormat::Thumbnail(settings.into()),
             };
-            let handle = IMAGE_QUEUE.add_download_request(
+            let handle = ImageRequestQueue::add_download_request(
                 client.clone(),
                 request,
                 Some(dimensions),
                 priority,
             );
 
-            if let Ok(image) = handle.await {
-                return Ok(image);
+            if let Ok(paintable) = handle.await {
+                return Ok(paintable);
             }
         }
 
@@ -675,7 +680,8 @@ impl ThumbnailDownloader<'_> {
             source: source.source.to_common_media_source(),
             format: MediaFormat::File,
         };
-        let handle = IMAGE_QUEUE.add_download_request(client, request, Some(dimensions), priority);
+        let handle =
+            ImageRequestQueue::add_download_request(client, request, Some(dimensions), priority);
 
         handle.await
     }

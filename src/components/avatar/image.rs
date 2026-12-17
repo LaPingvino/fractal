@@ -416,7 +416,7 @@ mod imp {
             downloader
                 .download(client, settings, priority)
                 .await
-                .map(|image| Some(image.into()))
+                .map(Some)
         }
     }
 }

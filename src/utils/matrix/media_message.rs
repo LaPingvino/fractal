@@ -1,5 +1,5 @@
 use gettextrs::gettext;
-use gtk::{gio, glib, prelude::*};
+use gtk::{gdk, gio, glib, prelude::*};
 use matrix_sdk::Client;
 use ruma::events::{
     room::message::{
@@ -21,8 +21,8 @@ use crate::{
             FrameDimensions, MediaFileError,
             audio::normalize_waveform,
             image::{
-                Blurhash, Image, ImageError, ImageRequestPriority, ImageSource,
-                ThumbnailDownloader, ThumbnailSettings,
+                Blurhash, ImageError, ImageRequestPriority, ImageSource, ThumbnailDownloader,
+                ThumbnailSettings,
             },
         },
         save_data_to_tmp_file,
@@ -366,7 +366,7 @@ impl VisualMediaMessage {
         client: Client,
         settings: ThumbnailSettings,
         priority: ImageRequestPriority,
-    ) -> Result<Option<Image>, ImageError> {
+    ) -> Result<Option<gdk::Paintable>, ImageError> {
         let downloader = match &self {
             Self::Image(c) => {
                 let image_info = c.info.as_deref();

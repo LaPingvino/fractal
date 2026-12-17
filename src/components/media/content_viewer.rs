@@ -8,7 +8,7 @@ use crate::{
     MEDIA_FILE_NOTIFIER,
     components::ContextMenuBin,
     prelude::*,
-    utils::{CountedRef, File, media::image::IMAGE_QUEUE},
+    utils::{CountedRef, File, media::image::ImageRequestQueue},
 };
 
 /// The types of content supported by the [`MediaContentViewer`].
@@ -183,9 +183,9 @@ mod imp {
 
             match content_type {
                 ContentType::Image => {
-                    let handle = IMAGE_QUEUE.add_file_request(file, None);
-                    if let Ok(image) = handle.await {
-                        self.view_image(&gdk::Paintable::from(image));
+                    let handle = ImageRequestQueue::add_file_request(file, None);
+                    if let Ok(paintable) = handle.await {
+                        self.view_image(&paintable);
 
                         return;
                     }
