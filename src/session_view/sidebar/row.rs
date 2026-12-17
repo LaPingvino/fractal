@@ -586,8 +586,8 @@ mod imp {
                     ))
                     .build()]);
                 } else if !room.is_space() {
-                    // Show "Add to Current Space" option for non-space rooms not in the
-                    // space
+                    // Show "Add to Current Space" option for non-space rooms
+                    // not in the space
                     let space_id = current_space_id.clone();
                     action_group.add_action_entries([gio::ActionEntry::builder("link-to-space")
                         .activate(clone!(

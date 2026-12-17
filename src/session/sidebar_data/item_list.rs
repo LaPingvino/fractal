@@ -51,12 +51,13 @@ mod imp {
             let room_list = obj.room_list();
             let verification_list = obj.verification_list();
 
-            // Create back button and hide it initially (shown only when in a space)
+            // Create back button and hide it initially (shown only when in a
+            // space)
             let back_button = SidebarItem::new(SidebarIconItem::new(SidebarIconItemType::Back));
             back_button.set_visible(false);
 
-            // Create space settings button and hide it initially (shown only when in a
-            // space)
+            // Create space settings button and hide it initially (shown only
+            // when in a space)
             let space_settings_button =
                 SidebarItem::new(SidebarIconItem::new(SidebarIconItemType::SpaceSettings));
             space_settings_button.set_visible(false);

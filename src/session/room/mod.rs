@@ -2515,7 +2515,8 @@ impl Room {
                 let room_list = session.room_list();
                 let this_room_id = room.room_id().to_owned();
 
-                // Add children and establish parent relationship on the child side
+                // Add children and establish parent relationship on the child
+                // side
                 for child_id in child_room_ids {
                     room.add_child_room(&child_id);
                     if let Some(child_room) = room_list.get(&child_id) {
@@ -2523,7 +2524,8 @@ impl Room {
                     }
                 }
 
-                // Add parents and establish child relationship on the parent side
+                // Add parents and establish child relationship on the parent
+                // side
                 for parent_id in parent_space_ids {
                     room.add_parent_space(&parent_id);
                     if let Some(parent_space) = room_list.get(&parent_id) {
@@ -2531,7 +2533,8 @@ impl Room {
                     }
                 }
 
-                // If this is a space, calculate its initial recursive notification count
+                // If this is a space, calculate its initial recursive
+                // notification count
                 if room.is_space() {
                     room.update_recursive_notification_count();
                 }

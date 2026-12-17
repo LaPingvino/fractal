@@ -62,7 +62,8 @@ mod imp {
                 return false;
             }
 
-            // If search is active, skip space filtering to show all matching rooms
+            // If search is active, skip space filtering to show all matching
+            // rooms
             if self.is_search_active.get() {
                 return true;
             }

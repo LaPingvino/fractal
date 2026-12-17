@@ -278,8 +278,8 @@ mod imp {
                     }
                 ));
 
-                // Initialize to root view (no space selected) - defer to ensure sections are
-                // ready
+                // Initialize to root view (no space selected) - defer to ensure
+                // sections are ready
                 glib::idle_add_local_once(clone!(
                     #[weak]
                     list_model,
@@ -541,7 +541,8 @@ impl Sidebar {
                 return;
             }
 
-            // For regular rooms, navigate to their parent space if they have one
+            // For regular rooms, navigate to their parent space if they have
+            // one
             if let Some(parent_id) = room.parent_spaces().first() {
                 if let Some(session) = self.user().as_ref().map(User::session)
                     && let Some(parent) = session.room_list().get(parent_id)

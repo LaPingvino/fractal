@@ -447,8 +447,8 @@ mod imp {
             };
             let current_room = self.selected_room();
 
-            // Temporarily enable search mode to make all rooms visible (not filtered by
-            // space)
+            // Temporarily enable search mode to make all rooms visible (not
+            // filtered by space)
             let sidebar_model = self.sidebar_list_model();
             if let Some(model) = &sidebar_model {
                 model.set_is_search_active(true);

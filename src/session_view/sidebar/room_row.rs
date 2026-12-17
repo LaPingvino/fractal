@@ -379,24 +379,24 @@ enum RowKind {
 fn accessible_label_for(name: &str, kind: RowKind, notifications: u64) -> String {
     let name = match kind {
         RowKind::Call => gettext_f(
-            // Translators: Do NOT translate the content between '{' and '}', this is a
-            // variable name. Presented to screen readers for "call rooms".
-            // A "call room" is a room where an audio or video call is always active,
-            // that users can join and leave at any time.
+            // Translators: Do NOT translate the content between '{' and '}',
+            // this is a variable name. Presented to screen readers for "call
+            // rooms". A "call room" is a room where an audio or video call is
+            // always active, that users can join and leave at any time.
             "{name} (call room)",
             &[("name", name)],
         ),
         RowKind::Space => gettext_f(
-            // Translators: Do NOT translate the content between '{' and '}', this is a
-            // variable name. Presented to screen readers for a space, a room that groups
-            // other rooms.
+            // Translators: Do NOT translate the content between '{' and '}',
+            // this is a variable name. Presented to screen readers for a space,
+            // a room that groups other rooms.
             "{name} (space)",
             &[("name", name)],
         ),
         RowKind::Direct => gettext_f(
-            // Translators: Do NOT translate the content between '{' and '}', this is a
-            // variable name. Presented to screen readers when a room is a direct chat with
-            // another user.
+            // Translators: Do NOT translate the content between '{' and '}',
+            // this is a variable name. Presented to screen readers when a room
+            // is a direct chat with another user.
             "Direct chat with {name}",
             &[("name", name)],
         ),
@@ -407,9 +407,9 @@ fn accessible_label_for(name: &str, kind: RowKind, notifications: u64) -> String
         return name;
     }
     let count = ngettext_f(
-        // Translators: Do NOT translate the content between '{' and '}', this is a
-        // variable name. Presented to screen readers when a room has notifications
-        // for unread messages.
+        // Translators: Do NOT translate the content between '{' and '}', this
+        // is a variable name. Presented to screen readers when a room has
+        // notifications for unread messages.
         "1 notification",
         "{count} notifications",
         u32::try_from(notifications).unwrap_or(u32::MAX),

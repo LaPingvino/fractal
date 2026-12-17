@@ -424,9 +424,9 @@ mod imp {
                     .valign(gtk::Align::Center)
                     .build();
                 join_button.update_property(&[gtk::accessible::Property::Label(&gettext_f(
-                    // Translators: Do NOT translate the content between '{' and '}', this is a
-                    // variable name. Presented to screen readers for the button joining a
-                    // suggested room of a space.
+                    // Translators: Do NOT translate the content between '{' and
+                    // '}', this is a variable name. Presented to screen readers
+                    // for the button joining a suggested room of a space.
                     "Join {room}",
                     &[("room", &room_name)],
                 ))]);
@@ -544,16 +544,16 @@ mod tests {
 
     #[gtk::test]
     fn construct() {
-        // Check that the GObject is constructed successfully, i.e. the template file is
-        // found and correct.
+        // Check that the GObject is constructed successfully, i.e. the template
+        // file is found and correct.
         load_gresources();
         glib::Object::new::<Content>();
     }
 
     #[gtk::test]
     fn space_page_icon_is_decorative() {
-        // The space page's large folder icon repeats what its heading says: screen
-        // readers should skip it rather than announce an unnamed image.
+        // The space page's large folder icon repeats what its heading says:
+        // screen readers should skip it rather than announce an unnamed image.
         load_gresources();
         let content = glib::Object::new::<Content>();
         let mut all = Vec::new();
