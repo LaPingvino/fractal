@@ -26,6 +26,11 @@ mod imp {
         pub(super) current_frame: RefCell<Option<Frame>>,
         /// The next frame of the animation, if any.
         next_frame: RefCell<Option<Frame>>,
+        /// The task loading the next frame, if any.
+        ///
+        /// The decoder does not support concurrent requests, so we must not
+        /// request a new frame while this task is running.
+        next_frame_task: RefCell<Option<glib::JoinHandle<()>>>,
         /// The source ID of the timeout to load the next frame, if any.
         timeout_source_id: RefCell<Option<glib::SourceId>>,
         /// The counted reference for the animation.
@@ -157,6 +162,11 @@ mod imp {
         fn update_animation(&self) {
             if self.animation_ref().count() == 0 {
                 // We should not animate, remove the timeout if it exists.
+                //
+                // Do not abort the task loading the next frame: dropping a
+                // frame request cancels the decoder, so the following requests
+                // would fail. The frame will be ready when the animation
+                // resumes.
                 if let Some(source) = self.timeout_source_id.take() {
                     source.remove();
                 }
@@ -188,23 +198,33 @@ mod imp {
             );
             self.timeout_source_id.replace(Some(source_id));
 
-            spawn!(clone!(
+            if self.next_frame.borrow().is_some() || self.next_frame_task.borrow().is_some() {
+                return;
+            }
+
+            let task = spawn!(clone!(
                 #[weak(rename_to = imp)]
                 self,
                 async move {
                     imp.load_next_frame_inner().await;
                 }
             ));
+            self.next_frame_task.replace(Some(task));
         }
 
         async fn load_next_frame_inner(&self) {
-            match self.decoder().next_frame_future().await {
+            let result = self.decoder().next_frame_future().await;
+            self.next_frame_task.take();
+
+            match result {
                 Ok(next_frame) => {
                     self.next_frame.replace(Some(next_frame));
 
                     // In case loading the frame took longer than the delay
-                    // between frames.
-                    if self.timeout_source_id.borrow().is_none() {
+                    // between frames. Do not advance if the animation was
+                    // paused in the meantime.
+                    if self.timeout_source_id.borrow().is_none() && self.animation_ref().count() > 0
+                    {
                         self.show_next_frame();
                     }
                 }
