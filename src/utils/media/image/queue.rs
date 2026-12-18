@@ -652,3 +652,30 @@ impl IntoFuture for ImageRequestHandle {
         })
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use gtk::prelude::*;
+
+    use super::ImageRequestQueue;
+    use crate::{components::AnimatedImagePaintable, utils::tests::animated_image_file};
+
+    /// Concurrent requests for the same animated image must share the same
+    /// paintable, because the decoder of an animated image does not support
+    /// concurrent frame requests.
+    #[gtk::test]
+    async fn concurrent_requests_share_animated_paintable() {
+        // Add both requests before awaiting them, so the second one reuses the
+        // first one.
+        let first_handle = ImageRequestQueue::add_file_request(animated_image_file().into(), None);
+        let second_handle = ImageRequestQueue::add_file_request(animated_image_file().into(), None);
+
+        let first_paintable = first_handle.await.expect("image should load");
+        let second_paintable = second_handle.await.expect("image should load");
+        assert!(
+            first_paintable.is::<AnimatedImagePaintable>(),
+            "image should be animated"
+        );
+        assert_eq!(first_paintable, second_paintable);
+    }
+}

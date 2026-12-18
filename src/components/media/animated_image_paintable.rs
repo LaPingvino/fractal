@@ -264,3 +264,73 @@ impl AnimatedImagePaintable {
         self.imp().animation_ref().clone()
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use std::time::Duration;
+
+    use gtk::{glib, prelude::*};
+
+    use super::AnimatedImagePaintable;
+    use crate::utils::{
+        media::image::ImageRequestQueue,
+        tests::{animated_image_file, wait_for_new_frames, wait_until},
+    };
+
+    /// Load the animated image used in the tests.
+    async fn load_animated_paintable() -> AnimatedImagePaintable {
+        ImageRequestQueue::add_file_request(animated_image_file().into(), None)
+            .await
+            .expect("image should load")
+            .downcast()
+            .expect("image should be animated")
+    }
+
+    /// Animating the paintable for several viewers at once must work, like
+    /// when several widgets present the same image.
+    #[gtk::test]
+    async fn animate_for_several_viewers() {
+        let paintable = load_animated_paintable().await;
+
+        let _first_animation_ref = paintable.animation_ref();
+        let _second_animation_ref = paintable.animation_ref();
+
+        wait_for_new_frames(paintable.upcast_ref(), 2).await;
+    }
+
+    /// Restarting the animation while the next frame is loading must not
+    /// request another frame, because the decoder does not support concurrent
+    /// frame requests.
+    #[gtk::test]
+    async fn restart_animation_while_loading_frame() {
+        let paintable = load_animated_paintable().await;
+        let animation_ref = paintable.animation_ref();
+        drop(animation_ref);
+        let animation_ref = paintable.animation_ref();
+
+        wait_for_new_frames(paintable.upcast_ref(), 2).await;
+        let weak_paintable = paintable.downgrade();
+        drop(animation_ref);
+        drop(paintable);
+
+        wait_until(
+            || weak_paintable.upgrade().is_none(),
+            "all frame requests should complete and the paintable should be freed",
+        )
+        .await;
+    }
+
+    /// Pausing the animation while the decoder is loading the next frame must
+    /// not cancel the request, because cancelling it would cancel the decoder
+    /// and the animation would stop.
+    #[gtk::test]
+    async fn pause_animation_while_decoding_frame() {
+        let paintable = load_animated_paintable().await;
+        let animation_ref = paintable.animation_ref();
+        glib::timeout_future(Duration::ZERO).await;
+        drop(animation_ref);
+        let _animation_ref = paintable.animation_ref();
+
+        wait_for_new_frames(paintable.upcast_ref(), 2).await;
+    }
+}
