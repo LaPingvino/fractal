@@ -6,8 +6,8 @@
 msgid ""
 msgstr "Project-Id-Version: fractal gnome-3-30\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/fractal/issues\n"
-"POT-Creation-Date: 2026-09-06 09:13+0000\n"
-"PO-Revision-Date: 2026-09-23 10:00+0100\n"
+"POT-Creation-Date: 2026-12-04 15:02+0000\n"
+"PO-Revision-Date: 2026-12-26 10:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -116,15 +116,15 @@ msgstr "Hasi saioa kontu anitzetan aldi berean (saio-hasiera bateratuaren euskar
 msgid "The Fractal Team"
 msgstr "Fractal taldea"
 
-#: data/org.gnome.Fractal.metainfo.xml.in.in:39
+#: data/org.gnome.Fractal.metainfo.xml.in.in:38
 msgid "Fractal’s main window"
 msgstr "Fractalen leiho nagusia"
 
-#: data/org.gnome.Fractal.metainfo.xml.in.in:43
+#: data/org.gnome.Fractal.metainfo.xml.in.in:42
 msgid "View the media history of a Matrix room"
 msgstr "Ikusi Matrix gela baten multimedia-historia"
 
-#: data/org.gnome.Fractal.metainfo.xml.in.in:47
+#: data/org.gnome.Fractal.metainfo.xml.in.in:46
 msgid "Fractal’s interface adapts to small screens"
 msgstr "Fractal aplikazioaren interfazea pantaila txikietara ere egokitzen da"
 
@@ -154,97 +154,101 @@ msgstr "Fitxategia"
 msgid "Choose…"
 msgstr "Aukeratu…"
 
+#. Translators: 'Room encryption keys' are encryption keys for
+#. all rooms.
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:150
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:151
 #: src/account_settings/encryption_page/mod.blp:150
 msgid "Export Room Encryption Keys"
 msgstr "Esportatu gelaren zifratze-gakoak"
 
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:153
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:154
 msgid ""
 "Exporting your room encryption keys allows you to make a backup to be able "
 "to decrypt your messages in end-to-end encrypted rooms on another device or "
 "with another Matrix client."
 msgstr "Zure gelaren zifratze-gakoak esportatzen badituzu, muturretik muturrera zifratutako geletako zure mezuak deszifratu ahal izango dituzu beste gailu batean, Matrix bezeroa eduki zein ez."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:156
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:157
 msgid ""
 "The backup must be stored in a safe place and must be protected with a "
 "strong passphrase that will be used to encrypt the data."
 msgstr "Babeskopia toki seguruan biltegiratu behar da eta datuak zifratzeko erabiliko den pasaesaldi sendoarekin babestu behar da."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:159
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:160
 msgid "Export Keys"
 msgstr "Esportatu gakoak"
 
+#. Translators: 'Room encryption keys' are encryption keys for
+#. all rooms.
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:162
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:164
 #: src/account_settings/encryption_page/mod.blp:159
 msgid "Import Room Encryption Keys"
 msgstr "Inportatu gelaren zifratze-gakoak"
 
 #. Translators: 'Room encryption keys' are encryption keys for all rooms.
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:165
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:167
 msgid ""
 "Importing your room encryption keys allows you to decrypt your messages in "
 "end-to-end encrypted rooms with a previous backup from a Matrix client."
 msgstr "Zure gelaren zifratze-gakoak inportatzen badituzu, muturretik muturrera zifratutako geletako zure mezuak deszifratu ahal izango dituzu Matrix bezero bateko aurretiako babeskopia batekin."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:168
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:170
 msgid "Enter the passphrase provided when the backup file was created."
 msgstr "Sartu babeskopia-fitxategia sortu zenean emandako pasaesaldia."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:171
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:173
 msgid "Import Keys"
 msgstr "Inportatu gakoak"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:184
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:186
 #: src/components/avatar/editable.rs:513
 msgid "Choose"
 msgstr "Aukeratu"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:193
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:195
 msgid "fractal-encryption-keys"
 msgstr "fractal-encryption-keys"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:199
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:201
 msgid "Save Encryption Keys To…"
 msgstr "Gorde zifratze-gakoak hemen…"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:202
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:204
 msgid "Import Encryption Keys From…"
 msgstr "Inportaru zifratze-gakoak hemendik…"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:215
-#: src/utils/matrix/media_message.rs:258
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:217
+#: src/utils/matrix/media_message.rs:259
 msgid "Could not access file"
 msgstr "Ezin izan da fitxategia atzitu"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:244
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:246
 msgid "Passphrases do not match"
 msgstr "Pasaesaldiak ez datoz bat"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:321
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:323
 msgid "Room encryption keys exported successfully"
 msgstr "Gelaren zifratze-gakoak ongi esportatu dira"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:327
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:329
 #, rust-format
 msgid "Imported 1 room encryption key"
 msgid_plural "Imported {n} room encryption keys"
 msgstr[0] "Gelaren zifratze-gako 1 inportatu da"
 msgstr[1] "Gelen {n} zifratze-gako inportatu dira"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:341
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:343
 msgid "Could not export the keys"
 msgstr "Ezin dira gakoak esportatu"
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:354
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:356
 msgid "The passphrase doesn't match the one used to export the keys."
 msgstr "Pasaesaldia ez dator bat gakoak esportatzeko erabili zenarekin."
 
-#: src/account_settings/encryption_page/import_export_keys_subpage.rs:359
+#: src/account_settings/encryption_page/import_export_keys_subpage.rs:361
 msgid "Could not import the keys"
 msgstr "Ezin dira gakoak inportatu"
 
@@ -612,55 +616,55 @@ msgstr "Ezin da fitxategia kargatu"
 msgid "Could not upload avatar"
 msgstr "Ezin da avatarra kargatu"
 
-#: src/account_settings/general_page/mod.rs:389
+#: src/account_settings/general_page/mod.rs:390
 #: src/session_view/room_details/edit_details_subpage.rs:236
 msgid "Could not change avatar"
 msgstr "Ezin da avatarra aldatu"
 
-#: src/account_settings/general_page/mod.rs:406
+#: src/account_settings/general_page/mod.rs:407
 #: src/session_view/room_details/edit_details_subpage.rs:261
 msgid "Remove Avatar?"
 msgstr "Kendu avatarra?"
 
-#: src/account_settings/general_page/mod.rs:407
+#: src/account_settings/general_page/mod.rs:408
 msgid "Do you really want to remove your avatar?"
 msgstr "Benetan zure avatarra kendu nahi duzu?"
 
-#: src/account_settings/general_page/mod.rs:410
+#: src/account_settings/general_page/mod.rs:411
 #: src/components/dialogs/message_dialogs.rs:58
 #: src/components/dialogs/message_dialogs.rs:323
 #: src/components/dialogs/message_dialogs.rs:409
-#: src/components/dialogs/message_dialogs.rs:469
-#: src/components/dialogs/message_dialogs.rs:491
-#: src/components/dialogs/message_dialogs.rs:513
+#: src/components/dialogs/message_dialogs.rs:470
+#: src/components/dialogs/message_dialogs.rs:492
+#: src/components/dialogs/message_dialogs.rs:514
 #: src/identity_verification_view/confirm_qr_code_page.blp:55
 #: src/session_view/room_details/edit_details_subpage.rs:267
-#: src/session_view/room_details/general_page.rs:1021
+#: src/session_view/room_details/general_page.rs:1025
 #: src/session_view/room_details/upgrade_dialog/mod.blp:134
-#: src/session_view/room_history/event_actions/group.rs:584
-#: src/session_view/room_history/event_actions/group.rs:648
+#: src/session_view/room_history/event_actions/group.rs:602
+#: src/session_view/room_history/event_actions/group.rs:666
 #: src/session_view/room_history/message_toolbar/mod.blp:72
 #: src/session_view/room_history/verification_info_bar.rs:177
 msgid "Cancel"
 msgstr "Utzi"
 
-#: src/account_settings/general_page/mod.rs:411
+#: src/account_settings/general_page/mod.rs:412
 #: src/components/dialogs/message_dialogs.rs:232
 #: src/session_view/room_details/edit_details_subpage.rs:268
-#: src/session_view/room_history/event_actions/group.rs:585
+#: src/session_view/room_history/event_actions/group.rs:603
 msgid "Remove"
 msgstr "Kendu"
 
-#: src/account_settings/general_page/mod.rs:445
+#: src/account_settings/general_page/mod.rs:447
 #: src/session_view/room_details/edit_details_subpage.rs:293
 msgid "Could not remove avatar"
 msgstr "Ezin da avatarra kendu"
 
-#: src/account_settings/general_page/mod.rs:494
+#: src/account_settings/general_page/mod.rs:496
 msgid "Name changed successfully"
 msgstr "Izena ongi aldatu da"
 
-#: src/account_settings/general_page/mod.rs:544
+#: src/account_settings/general_page/mod.rs:548
 msgid "Could not change display name"
 msgstr "Ezin da bistaratze-izena aldatu"
 
@@ -744,12 +748,12 @@ msgid "Could not add notification keyword"
 msgstr "Ezin da jakinarazpenen gako-hitza gehitu"
 
 #: src/account_settings/safety_page/ignored_users_subpage/ignored_user_row.blp:30
-#: src/components/user_page.rs:746
+#: src/components/user_page.rs:748
 msgid "Stop Ignoring"
 msgstr "Utzi ez ikusiarena egiteari"
 
 #: src/account_settings/safety_page/ignored_users_subpage/ignored_user_row.rs:85
-#: src/components/user_page.rs:767
+#: src/components/user_page.rs:769
 msgid "Could not stop ignoring user"
 msgstr "Ezin izan zaio erabiltzaileari ez ikusiarena egiteari utzi"
 
@@ -1092,12 +1096,12 @@ msgstr "Zure zifratze-nortasuna berrezarri beharko zenuke zurea ez den gailu bat
 msgid "To proceed, you will also need to reset your account recovery key."
 msgstr "Jarraitzeko, zure kontuaren berreskuratze-gakoa berrezarri behar duzu."
 
-#: src/components/crypto/identity_setup_view.rs:415
+#: src/components/crypto/identity_setup_view.rs:416
 #: src/identity_verification_view/cancelled_page.rs:196
 msgid "Could not send a new verification request"
 msgstr "Ezin da egiaztatze-eskaera berria bidali"
 
-#: src/components/crypto/identity_setup_view.rs:467
+#: src/components/crypto/identity_setup_view.rs:468
 msgid "Could not create the crypto identity"
 msgstr "Ezin da zifratze-nortasuna sortu"
 
@@ -1116,7 +1120,7 @@ msgid "Recovery Passphrase or Key"
 msgstr "Berreskuratze-pasaesaldia edo -gakoa"
 
 #: src/components/crypto/recovery_setup_view.blp:77
-#: src/session_view/sidebar/mod.rs:362
+#: src/session_view/sidebar/mod.rs:364
 msgid "Recover"
 msgstr "Berreskuratu"
 
@@ -1243,29 +1247,29 @@ msgid ""
 "will need it to recover your account if you lose access to all your sessions."
 msgstr "Ziurtatu pasaesaldia gogoratzen duzula edo toki seguruan gordetzen duzula. Zure kontua berreskuratzeko beharko duzu zure saio guztiak galtzen badituzu."
 
-#: src/components/crypto/recovery_setup_view.rs:330
+#: src/components/crypto/recovery_setup_view.rs:331
 msgid "The recovery passphrase or key is invalid"
 msgstr "Berreskuratze-pasaesaldia edo -gakoa baliogabea da"
 
-#: src/components/crypto/recovery_setup_view.rs:333
+#: src/components/crypto/recovery_setup_view.rs:334
 msgid "Could not access recovery data"
 msgstr "Ezin dira atzitu berreskuratze-datuak"
 
-#: src/components/crypto/recovery_setup_view.rs:384
+#: src/components/crypto/recovery_setup_view.rs:385
 msgid "Could not reset the crypto identity"
 msgstr "Ezin da zifratze-nortasuna berrezarri"
 
-#: src/components/crypto/recovery_setup_view.rs:437
-#: src/components/crypto/recovery_setup_view.rs:446
-#: src/components/crypto/recovery_setup_view.rs:471
+#: src/components/crypto/recovery_setup_view.rs:439
+#: src/components/crypto/recovery_setup_view.rs:448
+#: src/components/crypto/recovery_setup_view.rs:473
 msgid "Could not reset account recovery"
 msgstr "Ezin da kontu-berreskuratzea berrezarri"
 
-#: src/components/crypto/recovery_setup_view.rs:506
+#: src/components/crypto/recovery_setup_view.rs:508
 msgid "Could not reset account recovery key"
 msgstr "Ezin da berrezarri kontua berreskuratzeko gakoa"
 
-#: src/components/crypto/recovery_setup_view.rs:544
+#: src/components/crypto/recovery_setup_view.rs:546
 msgid "Could not enable account recovery"
 msgstr "Ezin da gaitu kontuaren berreskuratzea"
 
@@ -1299,11 +1303,11 @@ msgstr "_Utzi"
 msgid "C_onfirm"
 msgstr "B_erretsi"
 
-#: src/components/dialogs/auth/mod.rs:313
+#: src/components/dialogs/auth/mod.rs:318
 msgid "The password is invalid."
 msgstr "Pasahitza baliogabea da."
 
-#: src/components/dialogs/auth/mod.rs:315 src/login/in_browser_page.rs:130
+#: src/components/dialogs/auth/mod.rs:320 src/login/mod.rs:629
 msgid "An unexpected error occurred."
 msgstr "Ustekabeko errorea gertatu da."
 
@@ -1362,15 +1366,15 @@ msgstr "Ez ikusiarena egin {user} erabiltzaileari"
 msgid "All messages or invitations sent by this user will be ignored"
 msgstr "Erabiltzaile horrek bidalitako mezu edo gonbidapen guztiei ez ikusiarena egingo zaie"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:132
 #, rust-format
 msgid "Ban {user}?"
 msgstr "Debekatu {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:136
 #, rust-format
 msgid ""
@@ -1381,19 +1385,19 @@ msgstr "Ziur zaude {user_id} debekatu nahi duzula? Ezin izango du gelarekin elka
 #. Translators: As in, 'Ban room member'.
 #: src/components/dialogs/message_dialogs.rs:139
 #: src/components/user_page.blp:142
-#: src/session_view/room_details/permissions/permissions_subpage.blp:234
+#: src/session_view/room_details/permissions/permissions_subpage.blp:240
 msgid "Ban"
 msgstr "Debekatu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:150
 #, rust-format
 msgid "Revoke Invite for {user}?"
 msgstr "Kendu {user} erabiltzailearen gonbidapena?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:157
 #, rust-format
 msgid ""
@@ -1401,8 +1405,8 @@ msgid ""
 "able to join the room on their own."
 msgstr "Ziur zaude {user_id} erabiltzaileari gonbidapena kendu nahi diozula? Gelarekin elkartu ahal izango du gonbidapenik gabe ere."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:164
 #, rust-format
 msgid ""
@@ -1411,19 +1415,19 @@ msgid ""
 msgstr "Ziur zaude {user_id} erabiltzaileari gonbidapena kendu nahi diozula? Ezin izango du gelarekin elkartu norbaitek berriro gonbidatzen duen arte."
 
 #: src/components/dialogs/message_dialogs.rs:168
-#: src/components/user_page.rs:390
+#: src/components/user_page.rs:392
 msgid "Revoke Invite"
 msgstr "Utzi bertan behera gonbidapena"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:175
 #, rust-format
 msgid "Deny Access to {user}?"
 msgstr "Ukatu sarbidea {user} erabiltzaileari?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:181
 #, rust-format
 msgid "Are you sure you want to deny access to {user_id}?"
@@ -1438,8 +1442,8 @@ msgstr "Ukatu sarbidea"
 msgid "Kick {user}?"
 msgstr "Bota {user}?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:196
 #, rust-format
 msgid ""
@@ -1447,8 +1451,8 @@ msgid ""
 "room again on their own."
 msgstr "Ziur zaude {user_id} bota nahi duzula? Gelarekin elkartu ahal izango du hala ere."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content
+#. between '{' and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:203
 #, rust-format
 msgid ""
@@ -1458,20 +1462,20 @@ msgstr "Ziur zaude {user_id} bota nahi duzula? Ezin izango du gelarekin elkartu 
 
 #. Translators: As in, 'Kick room member'.
 #: src/components/dialogs/message_dialogs.rs:207
-#: src/components/user_page.rs:393
-#: src/session_view/room_details/permissions/permissions_subpage.blp:222
+#: src/components/user_page.rs:395
+#: src/session_view/room_details/permissions/permissions_subpage.blp:228
 msgid "Kick"
 msgstr "Bota"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:218
 #, rust-format
 msgid "Remove Messages Sent by {user}?"
 msgstr "Kendu {user} erabiltzaileak bidalitako mezuak?"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:224
 #, rust-format
 msgid ""
@@ -1483,15 +1487,15 @@ msgid_plural ""
 msgstr[0] "Zerbitzaritik jasotako mezu guztiak kenduko dira. Ziur zaude {user_id} erabiltzaileak bidalitako mezu 1 kendu nahi duzula? Ezin da desegin."
 msgstr[1] "Zerbitzaritik jasotako mezu guztiak kenduko dira. Ziur zaude {user_id} erabiltzaileak bidalitako {n} mezu kendu nahi dituzula? Ezin da desegin."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:238
 #, rust-format
 msgid "No Messages Sent by {user}"
 msgstr "Ez dago {user} erabiltzaileak bidalitako mezurik"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:244
 #, rust-format
 msgid ""
@@ -1500,12 +1504,12 @@ msgid ""
 msgstr "Ez dago zerbitzaritik {user_id} erabiltzailearen izenean jasotako mezurik. Gehiago kargatuta saiatu zaitezke, gelaren historian atzerago joanda."
 
 #: src/components/dialogs/message_dialogs.rs:272
-#: src/session_view/room_history/event_actions/group.rs:630
+#: src/session_view/room_history/event_actions/group.rs:648
 msgid "Reason (optional)"
 msgstr "Arrazoia (aukerakoa)"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/components/dialogs/message_dialogs.rs:296
 #, rust-format
 msgid "Remove the latest message sent by the user"
@@ -1539,73 +1543,74 @@ msgid ""
 "new messages to this room."
 msgstr "Ziur zaude kide horiek mututu nahi dituzula? Ezin izango dute mezu berririk bidali gela honetara."
 
-#. Translators: In this string, 'Mute' is a verb, as in 'Mute room member'.
-#: src/components/dialogs/message_dialogs.rs:411
+#. Translators: In this string, 'Mute' is a verb, as in 'Mute room
+#. member'.
+#: src/components/dialogs/message_dialogs.rs:412
 msgid "Mute"
 msgstr "Mututu"
 
 #. Translators: Do NOT translate the content between '{' and '}',
 #. this is a variable name.
-#: src/components/dialogs/message_dialogs.rs:440
+#: src/components/dialogs/message_dialogs.rs:441
 #, rust-format
 msgid "Promote {user}?"
 msgstr "Jaso {user} erabiltzailearen maila?"
 
-#: src/components/dialogs/message_dialogs.rs:444
+#: src/components/dialogs/message_dialogs.rs:445
 msgid "Promote Members?"
 msgstr "Jaso kideen maila"
 
 #. Translators: Do NOT translate the content between '{' and '}',
 #. this is a variable name. The count cannot be zero.
-#: src/components/dialogs/message_dialogs.rs:453
+#: src/components/dialogs/message_dialogs.rs:454
 #, rust-format
 msgid ""
 "If you promote {user_id} to the same level as yours, you will not be able to "
 "demote them in the future."
 msgstr "{user_id} zure maila berera jasotzen baduzu, geroago ezin izango duzu bere maila jaitsi."
 
-#: src/components/dialogs/message_dialogs.rs:458
+#: src/components/dialogs/message_dialogs.rs:459
 msgid ""
 "If you promote these members to the same level as yours, you will not be "
 "able to demote them in the future."
 msgstr "{user_id} zure maila berera jasotzen baduzu, geroago ezin izango duzu bere maila jaitsi."
 
-#: src/components/dialogs/message_dialogs.rs:470
+#: src/components/dialogs/message_dialogs.rs:471
 msgid "Promote"
 msgstr "Jaso mailaz"
 
 #. / Show a dialog to confirm the demotion of our own user.
-#: src/components/dialogs/message_dialogs.rs:479
+#: src/components/dialogs/message_dialogs.rs:480
 msgid "Demote Yourself?"
 msgstr "Jaitsi zure maila?"
 
-#: src/components/dialogs/message_dialogs.rs:481
+#: src/components/dialogs/message_dialogs.rs:482
 msgid ""
 "Are you sure you want to lower your power level? You will need to ask "
 "another member with a higher power level to undo this."
 msgstr "Ziur zaude zure maila jaitsi nahi duzula? Hori egiten baduzu, maila altuagoko beste kide bati eskatu beharko diozu desegin nahi baduzu."
 
-#: src/components/dialogs/message_dialogs.rs:492
+#: src/components/dialogs/message_dialogs.rs:493
 msgid "Demote"
 msgstr "Jaitsi maila"
 
-#: src/components/dialogs/message_dialogs.rs:503
+#: src/components/dialogs/message_dialogs.rs:504
 msgid "Save Changes?"
 msgstr "Gorde aldaketak?"
 
-#: src/components/dialogs/message_dialogs.rs:505
+#: src/components/dialogs/message_dialogs.rs:506
 msgid ""
 "This page contains unsaved changes. Changes which are not saved will be lost."
 msgstr "Orri honek gorde gabeko aldaketak ditu. Gorde ez diren aldaketak betiko galduko dira."
 
-#: src/components/dialogs/message_dialogs.rs:514
+#: src/components/dialogs/message_dialogs.rs:515
 msgid "Discard"
 msgstr "Baztertu"
 
-#: src/components/dialogs/message_dialogs.rs:515
+#: src/components/dialogs/message_dialogs.rs:516
 #: src/session_view/room_details/edit_details_subpage.blp:98
 #: src/session_view/room_details/history_viewer/file_row.rs:144
-#: src/utils/matrix/media_message.rs:233
+#: src/utils/matrix/media_message.rs:234
 msgid "Save"
 msgstr "Gorde"
 
@@ -1614,7 +1619,7 @@ msgstr "Gorde"
 msgid "Join a Room"
 msgstr "Elkartu gelarekin"
 
-#: src/components/dialogs/room_preview.blp:19 src/login/greeter.blp:17
+#: src/components/dialogs/room_preview.blp:19 src/login/greeter.blp:16
 #: src/login/greeter.blp:20 src/session_view/media_viewer.blp:76
 #: src/session_view/media_viewer.blp:79
 #: src/session_view/room_details/edit_details_subpage.blp:15
@@ -1630,30 +1635,30 @@ msgstr "Sartu helbide edo esteka bat gela bilatzeko"
 
 #. Translators: This is a verb, as in 'Look up Room'.
 #: src/components/dialogs/room_preview.blp:90
-#: src/components/dialogs/room_preview.rs:257
+#: src/components/dialogs/room_preview.rs:258
 msgid "Look Up"
 msgstr "Bilatu"
 
 #. Translators: This is a verb, as in 'View Room'.
-#: src/components/dialogs/room_preview.rs:254
-#: src/components/dialogs/room_preview.rs:362
+#: src/components/dialogs/room_preview.rs:255
+#: src/components/dialogs/room_preview.rs:363
 #: src/session_view/explore/public_room_row.rs:182
-#: src/session_view/room_history/message_toolbar/mod.rs:382
+#: src/session_view/room_history/message_toolbar/mod.rs:383
 #: src/session_view/room_history/mod.blp:82
 #: src/session_view/room_history/state/creation.blp:20
 msgid "View"
 msgstr "Ikusi"
 
-#: src/components/dialogs/room_preview.rs:317
+#: src/components/dialogs/room_preview.rs:318
 msgid ""
 "The room details cannot be previewed. It can be because the room is not "
 "known by the homeserver or because its details are private. You can still "
 "try to join it."
 msgstr "Gelaren xehetasunak ezin dira aurretik ikusi. Izan daiteke zerbitzariak ez duelako gela ezagutzen edo bere xehetasunak pribatuak direlako. Hala ere, harekin bat egiten saiatu zaitezke."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/components/dialogs/room_preview.rs:340
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/components/dialogs/room_preview.rs:341
 #: src/session_view/explore/public_room_row.rs:161
 #, rust-format
 msgid "1 member"
@@ -1661,14 +1666,14 @@ msgid_plural "{n} members"
 msgstr[0] "Kide 1"
 msgstr[1] "{n} kide"
 
-#: src/components/dialogs/room_preview.rs:364
+#: src/components/dialogs/room_preview.rs:365
 #: src/session_view/explore/public_room_row.rs:187
 msgid "Request an Invite"
 msgstr "Eskatu gonbidapena"
 
-#: src/components/dialogs/room_preview.rs:366
+#: src/components/dialogs/room_preview.rs:367
 #: src/session_view/explore/public_room_row.rs:195
-#: src/session_view/room_history/message_toolbar/mod.rs:384
+#: src/session_view/room_history/message_toolbar/mod.rs:385
 msgid "Join"
 msgstr "Elkartu"
 
@@ -1684,11 +1689,11 @@ msgstr "Pausatu"
 msgid "Play"
 msgstr "Erreproduzitu"
 
-#: src/components/media/audio_player/mod.rs:387
+#: src/components/media/audio_player/mod.rs:388
 msgid "Error reading audio file"
 msgstr "Errorea audio-fitxategia irakurtzean"
 
-#: src/components/media/audio_player/mod.rs:475
+#: src/components/media/audio_player/mod.rs:477
 msgid "Could not retrieve audio file"
 msgstr "Ezin da audio-fitxategia eskuratu"
 
@@ -1766,7 +1771,7 @@ msgstr "Botere-maila"
 #: src/components/user_page.blp:128 src/session_view/invite.blp:14
 #: src/session_view/invite.blp:39
 #: src/session_view/room_details/members_page/members_list_view/mod.blp:145
-#: src/session_view/room_details/permissions/permissions_subpage.blp:210
+#: src/session_view/room_details/permissions/permissions_subpage.blp:216
 msgid "Invite"
 msgstr "Gonbidatu"
 
@@ -1786,7 +1791,7 @@ msgstr "Segurtasuna"
 #: src/components/user_page.blp:199
 #: src/identity_verification_view/accept_request_page.blp:66
 #: src/session_view/room_history/verification_info_bar.rs:172
-#: src/session_view/sidebar/mod.rs:355
+#: src/session_view/sidebar/mod.rs:357
 msgid "Verify"
 msgstr "Egiaztatu"
 
@@ -1799,7 +1804,7 @@ msgid "Create Direct Chat"
 msgstr "Sortu berriketa zuzena"
 
 #: src/components/user_page.rs:305
-#: src/session_view/create_direct_chat_dialog/mod.rs:202
+#: src/session_view/create_direct_chat_dialog/mod.rs:203
 msgid "Could not create a new Direct Chat"
 msgstr "Ezin izan da berriketa zuzen berria sortu"
 
@@ -1809,101 +1814,105 @@ msgid "In {room_name}"
 msgstr "{room_name} gelan"
 
 #. Translators: As in, 'The room member was invited'.
-#. Translators: This is singular, as in 'Invited Room Member'.
+#. Translators: This is singular, as in 'Invited Room
+#. Member'.
 #: src/components/user_page.rs:347
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:121
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:122
 msgctxt "member"
 msgid "Invited"
 msgstr "Gonbidatua"
 
 #. Translators: As in, 'The room member was banned'.
-#. Translators: This is singular, as in 'Banned Room Member'.
+#. Translators: This is singular, as in 'Banned Room
+#. Member'.
 #: src/components/user_page.rs:351
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:130
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:133
 msgctxt "member"
 msgid "Banned"
 msgstr "Debekatua"
 
-#. Translators: As in, 'The room member requested an invite'.
-#: src/components/user_page.rs:355
+#. Translators: As in, 'The room member requested an
+#. invite'.
+#: src/components/user_page.rs:356
 msgctxt "member"
 msgid "Requested an Invite"
 msgstr "Eskatu gonbidapena"
 
-#. Translators: As in, 'The room member has an unknown role'.
-#: src/components/user_page.rs:359
+#. Translators: As in, 'The room member has an unknown
+#. role'.
+#: src/components/user_page.rs:361
 msgctxt "member"
 msgid "Unknown"
 msgstr "Ezezaguna"
 
-#: src/components/user_page.rs:391
+#: src/components/user_page.rs:393
 msgid "Deny Request"
 msgstr "Ukatu eskaria"
 
-#: src/components/user_page.rs:499
+#: src/components/user_page.rs:501
 msgid "Could not change the role"
 msgstr "Ezin da egitekoa aldatu"
 
-#: src/components/user_page.rs:520
+#: src/components/user_page.rs:522
 msgid "Could not invite user"
 msgstr "Ezin izan da erabiltzailea gonbidatu"
 
-#: src/components/user_page.rs:554
-#: src/session_view/room_history/event_actions/group.rs:722
+#: src/components/user_page.rs:556
+#: src/session_view/room_history/event_actions/group.rs:764
 msgid "Could not revoke invite of user"
 msgstr "Ezin izan da erabiltzailearen gonbidapena bertan behera utzi"
 
-#: src/components/user_page.rs:555
+#: src/components/user_page.rs:557
 msgid "Could not deny access to user"
 msgstr "Ezin izan da erabiltzaileari sarbidea ukatu"
 
-#: src/components/user_page.rs:556
+#: src/components/user_page.rs:558
 msgid "Could not kick user"
 msgstr "Ezin izan da erabiltzailea bota"
 
-#: src/components/user_page.rs:602
+#: src/components/user_page.rs:604
 msgid "Could not ban user"
 msgstr "Ezin izan da erabiltzailea debekatu"
 
-#: src/components/user_page.rs:633
+#: src/components/user_page.rs:635
 msgid "Could not unban user"
 msgstr "Ezin izan zaio erabiltzaileari debekua kendu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/components/user_page.rs:681
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/components/user_page.rs:683
 #, rust-format
 msgid "Could not remove 1 message sent by the user"
 msgid_plural "Could not remove {n} messages sent by the user"
 msgstr[0] "Ezin izan da erabiltzaileak bidalitako mezu 1 kendu"
 msgstr[1] "Huts egin du erabiltzaileak bidalitako {n} mezu kentzeak"
 
-#: src/components/user_page.rs:697
+#: src/components/user_page.rs:699
 msgid "Identity verified"
 msgstr "Identitatea egiaztatu da"
 
-#: src/components/user_page.rs:704
+#: src/components/user_page.rs:706
 msgid "Identity not verified"
 msgstr "Identitatea ez da egiaztatu"
 
-#: src/components/user_page.rs:719
+#: src/components/user_page.rs:721
 msgid "Could not start user verification"
 msgstr "Ezin izan da erabiltzailearen egiaztatzea abiarazi"
 
-#: src/components/user_page.rs:744
+#: src/components/user_page.rs:746
 msgid "Ignored"
 msgstr "Ez ikusia"
 
-#: src/components/user_page.rs:749
+#: src/components/user_page.rs:751
 msgid "Not Ignored"
 msgstr "Ez ikusiarena egin gabe"
 
-#: src/components/user_page.rs:750
+#: src/components/user_page.rs:752
 msgid "Ignore"
 msgstr "Ez ikusi egin"
 
-#: src/components/user_page.rs:770 src/session_view/invite.rs:290
-#: src/session_view/sidebar/row.rs:770
+#: src/components/user_page.rs:772 src/session_view/invite.rs:309
+#: src/session_view/sidebar/row.rs:767
 msgid "Could not ignore user"
 msgstr "Ezin izan zaio erabiltzaileari ez ikusiarena egin"
 
@@ -2010,8 +2019,8 @@ msgstr "Bidali eskari berria"
 msgid "The verification was cancelled from the other session."
 msgstr "Egiaztatzea beste saiotik utzi da bertan behera."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/identity_verification_view/cancelled_page.rs:146
 #, rust-format
 msgid "The verification was cancelled by {user}."
@@ -2079,8 +2088,8 @@ msgstr "Egiaztatu saioa"
 msgid "Scan this QR code from the other session."
 msgstr "Eskaneatu beste saioko QR kode hau."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/choose_method_page.rs:190
 #, rust-format
 msgid "Ask {user} to scan this QR code from their session."
@@ -2123,8 +2132,8 @@ msgstr "Saio berria prest dago mezu seguruak bidali eta jasotzeko."
 msgid "Verification Complete"
 msgstr "Egiaztatzea osatu da"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/identity_verification_view/completed_page.rs:131
 #, rust-format
 msgid ""
@@ -2144,8 +2153,8 @@ msgstr "Berretsi"
 msgid "Does the other session show a confirmation?"
 msgstr "Beste saioak baieztapen bat erakusten al du?"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/confirm_qr_code_page.rs:135
 #, rust-format
 msgid "Does {user} see a confirmation on their session?"
@@ -2210,16 +2219,16 @@ msgid ""
 "client are supported by Fractal."
 msgstr "Saioa hasteko eskari bat jaso da, baina beste bezeroak eskainitako metodoak ez dira onartzen Fractal aplikazioan."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/no_supported_methods_page.rs:151
 #, rust-format
 msgid ""
 "None of the methods offered by {user}’s client are supported by Fractal."
 msgstr "{user} erabiltzailearen bezeroak eskainitako metodoak ez dira onartzen Fractal aplikazioan."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/no_supported_methods_page.rs:158
 #, rust-format
 msgid ""
@@ -2241,8 +2250,8 @@ msgid ""
 "verification from the other session."
 msgstr "QR kodea ongi eskaneatu da. Egiaztatzea beste saioan baieztatu beharko duzu."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/identity_verification_view/qr_code_scanned_page.rs:124
 #, rust-format
 msgid ""
@@ -2308,8 +2317,8 @@ msgstr "Erakutsi QR kode bat, beste gailu batekin eskaneatzeko"
 msgid "Scan the QR code displayed by the other session."
 msgstr "Eskaneatu beste saioan ikusten den QR kodea."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/scan_qr_code_page.rs:163
 #, rust-format
 msgid "Scan the QR code shown on the device of {user}."
@@ -2341,15 +2350,15 @@ msgstr "Erabili beste gailu batean"
 msgid "Accept the verification request from another session or device."
 msgstr "Onartu beste saio edo gailu baten egiaztatze-eskaera."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/wait_for_other_page.rs:134
 #, rust-format
 msgid "Waiting for {user}"
 msgstr "{user} erabiltzailearen zain"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/identity_verification_view/wait_for_other_page.rs:140
 #, rust-format
 msgid "Ask {user} to accept the verification request."
@@ -2384,52 +2393,43 @@ msgstr "_Hasi saioa"
 msgid "_Create Account"
 msgstr "_Sortu kontua"
 
-#: src/login/homeserver_page.blp:103 src/login/method_page.blp:129
+#: src/login/homeserver_page.blp:105 src/login/method_page.blp:132
 msgid "Next"
 msgstr "Hurrengoa"
 
 #. Translators: As in 'Advanced Settings'.
-#: src/login/homeserver_page.blp:118
+#: src/login/homeserver_page.blp:121
 msgid "Advanced…"
 msgstr "Aurreratua…"
 
-#: src/login/homeserver_page.rs:102
+#: src/login/homeserver_page.rs:123
 msgid "Domain Name"
 msgstr "Domeinu-izena"
 
-#: src/login/homeserver_page.rs:104
+#: src/login/homeserver_page.rs:125
 msgid "The domain of your Matrix homeserver, for example gnome.org"
 msgstr "Zure Matrix zerbitzariaren domeinua, adibidez gnome.org"
 
-#: src/login/homeserver_page.rs:107 src/login/method_page.blp:69
+#: src/login/homeserver_page.rs:128 src/login/method_page.blp:69
 msgid "Homeserver URL"
 msgstr "Zerbitzariaren URLa"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/login/homeserver_page.rs:111
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/login/homeserver_page.rs:132
 #, rust-format
 msgid "The URL of your Matrix homeserver, for example {address}"
 msgstr "Zure Matrix zerbitzariaren URLa, adibidea {address}"
-
-#: src/login/homeserver_page.rs:254 src/login/mod.rs:324 src/login/mod.rs:348
-#: src/login/mod.rs:397
-msgid "Could not set up login"
-msgstr "Ezin da saio-hasiera konfiguratu"
 
 #: src/login/in_browser_page.blp:55
 msgid "Click on the button below and follow the steps in the browser"
 msgstr "Egin klik beheko botoian eta jarraitu nabigatzailean agertuko diren urratsak"
 
-#: src/login/in_browser_page.rs:103
-msgid "Could not open URL"
-msgstr "Ezin izan da URLa ireki"
-
-#: src/login/local_server.rs:35
+#: src/login/local_server.rs:33
 msgid "Authorization Completed"
 msgstr "Autorizazioa osatu da"
 
-#: src/login/local_server.rs:40
+#: src/login/local_server.rs:38
 msgid ""
 "The authorization step is complete. You can close this page and go back to "
 "Fractal."
@@ -2439,42 +2439,51 @@ msgstr "Autorizazioa osatu da. Orri hau itxi eta Fractal aplikaziora itzuli zait
 msgid "Log In"
 msgstr "Hasi saioa"
 
-#: src/login/method_page.blp:94
+#: src/login/method_page.blp:95
 msgid "Matrix Username"
 msgstr "Matrix zerbitzuko erabiltzaile-izena"
 
-#: src/login/method_page.blp:109
+#: src/login/method_page.blp:111
 msgid "Password"
 msgstr "Pasahitza"
 
-#: src/login/method_page.blp:122
+#: src/login/method_page.blp:125
 msgid "Login via SSO"
 msgstr "Saio-hasiera SSO bidez"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/login/method_page.rs:90
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/login/method_page.rs:96
 #, rust-format
 msgid "Log in to {domain_name}"
 msgstr "Hasi saioa {domain_name} domeinuan"
 
-#: src/login/method_page.rs:97
+#: src/login/method_page.rs:103
 msgid "Log in"
 msgstr "Hasi saioa"
 
-#: src/login/mod.blp:22 src/login/mod.blp:54
+#: src/login/mod.blp:16 src/login/mod.blp:48
 msgid "Login Complete"
 msgstr "Saio-hasiera osatu da"
 
-#: src/login/mod.blp:75
+#: src/login/mod.blp:69
 msgid "This session is ready to send and receive secure messages"
 msgstr "Saio hau mezu seguruak bidali eta jasotzeko prest dago"
 
-#: src/login/mod.blp:84
+#: src/login/mod.blp:78
 msgid "Start Chatting"
 msgstr "Hasi berriketan"
 
-#: src/login/mod.rs:467
+#: src/login/mod.rs:386 src/login/mod.rs:543 src/login/mod.rs:554
+#: src/login/mod.rs:644 src/login/mod.rs:669
+msgid "Could not set up login"
+msgstr "Ezin da saio-hasiera konfiguratu"
+
+#: src/login/mod.rs:595 src/login/mod.rs:604
+msgid "Could not open URL"
+msgstr "Ezin izan da URLa ireki"
+
+#: src/login/mod.rs:738
 msgid "Could not store session"
 msgstr "Ezin izan da saioa biltegiratu"
 
@@ -2486,8 +2495,8 @@ msgstr "Saioaren konfigurazioa"
 msgid "Fetching Account Data…"
 msgstr "Kontu-datuak eskuratzen…"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/secret/linux.rs:249
 #, rust-format
 msgid "Fractal: Matrix credentials for {user_id}"
@@ -2564,19 +2573,19 @@ msgid ""
 "set as default."
 msgstr "Ezin da bilduma lehenetsia atzitu. Ziurtatu gako sorta bat sortu dela eta lehenetsi gisa ezarri dela."
 
-#: src/session/mod.rs:837
+#: src/session/mod.rs:835
 msgid "Could not log the session out"
 msgstr "Ezin izan da saioa amaitu"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/session/notifications/mod.rs:338
 #, rust-format
 msgid "{user} sent a verification request"
 msgstr "{user} erabiltzaileak egiaztapen-eskari bat bidali du"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/session/notifications/mod.rs:400
 #, rust-format
 msgid "Verify your new session “{name}”"
@@ -2617,8 +2626,8 @@ msgstr "{user} erabiltzaileak eranskailu bat bidali du."
 msgid "{user}: {message}"
 msgstr "{user}: {message}"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}', this
+#. is a variable name.
 #: src/session/notifications/mod.rs:579
 #, rust-format
 msgid "{user} invited you"
@@ -2628,8 +2637,8 @@ msgstr "{user} erabiltzaileak gonbidatu zaitu"
 msgid "Incoming video call. Use another client to answer."
 msgstr "Bideo-deia sartzen. Erabili beste bezero bat erantzuteko."
 
-#. Translators: Do NOT translate the content between '{' and '}', this
-#. is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/session/notifications/mod.rs:613
 #: src/session_view/room_history/call_row.rs:127
 #, rust-format
@@ -2640,8 +2649,8 @@ msgstr "{user} erabiltzailearen bideo-deia sartzen. Erabili beste bezero bat era
 msgid "Incoming call. Use another client to answer."
 msgstr "Deia sartzen. Erabili beste bezero bat erantzuteko."
 
-#. Translators: Do NOT translate the content between '{' and '}', this
-#. is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/session/notifications/mod.rs:621
 #: src/session_view/room_history/call_row.rs:141
 #, rust-format
@@ -2656,15 +2665,15 @@ msgstr "Gonbidatutako erabiltzaileak soilik, eta erabiltzaileek gonbidapena eska
 msgid "Only invited users"
 msgstr "Gonbidatutako erabiltzaileak soilik"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/session/room/join_rule.rs:275
 #, rust-format
 msgid "Members of {room}, and users can request an invite"
 msgstr "{room} gelaren kideak soilik, eta erabiltzaileek gonbidapena eskatu dezakete"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/session/room/join_rule.rs:282
 #, rust-format
 msgid "Members of {room}"
@@ -2675,25 +2684,27 @@ msgid "Any registered user"
 msgstr "Erregistratutako edozein erabiltzaile"
 
 #: src/session/room/join_rule.rs:288
-#: src/session_view/room_details/general_page.rs:966
+#: src/session_view/room_details/general_page.rs:970
 msgid "Unsupported rule"
 msgstr "Onartzen ez den araua"
 
-#. Translators: This is the name of a room that is empty but had another
-#. user before. Do NOT translate the content between
-#. '{' and '}', this is a variable name.
-#: src/session/room/mod.rs:392
+#. Translators: This is the name of a room that is empty
+#. but had another user before. Do NOT translate the
+#. content between '{' and '}', this is a variable name.
+#: src/session/room/mod.rs:393
 #, rust-format
 msgid "Empty Room (was {user})"
 msgstr "Gela hutsa ({user} zen)"
 
-#. Translators: This is the name of a room without other users.
-#: src/session/room/mod.rs:395
+#. Translators: This is the name of a room without other
+#. users.
+#: src/session/room/mod.rs:397
 msgid "Empty Room"
 msgstr "Gela hutsa"
 
-#. Translators: This is displayed when the room name is unknown yet.
-#: src/session/room/mod.rs:405
+#. Translators: This is displayed when the room name is unknown
+#. yet.
+#: src/session/room/mod.rs:408
 msgid "Unknown"
 msgstr "Ezezaguna"
 
@@ -2720,21 +2731,22 @@ msgstr "Administratzailea"
 msgid "Creator"
 msgstr "Sortzailea"
 
-#. Translators: As in 'Muted room member', a member that cannot send messages.
-#: src/session/room/permissions.rs:71
+#. Translators: As in 'Muted room member', a member that cannot send
+#. messages.
+#: src/session/room/permissions.rs:72
 msgid "Muted"
 msgstr "Mutututa"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session/room_list/mod.rs:329
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/session/room_list/mod.rs:330
 #, rust-format
 msgid "Could not join room {room_name}"
 msgstr "Ezin da {room_name} gelarekin elkartu"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session/room_list/mod.rs:361
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#: src/session/room_list/mod.rs:362
 #, rust-format
 msgid "Could not request an invite to room {room_name}"
 msgstr "Ezin da {room_name} gelarekin elkartzeko gonbidapena eskatu"
@@ -2752,13 +2764,13 @@ msgid "Verifications"
 msgstr "Egiaztapenak"
 
 #: src/session/sidebar_data/section/name.rs:83
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:140
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:385
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:144
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:387
 msgid "Invite Requests"
 msgstr "Gonbidapen-eskariak"
 
 #: src/session/sidebar_data/section/name.rs:84
-#: src/session_view/room_details/invite_subpage/list.rs:262
+#: src/session_view/room_details/invite_subpage/list.rs:263
 msgid "Invited"
 msgstr "Gonbidatua"
 
@@ -2779,86 +2791,117 @@ msgid "Historical"
 msgstr "Historikoa"
 
 #. Translators: Time in 24h format, i.e. "23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:324
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:327
 msgid "Last seen at %H:%M"
 msgstr "Azken begirada: %H:%M"
 
 #. Translators: Time in 12h format, i.e. "11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:329
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:335
 msgid "Last seen at %I:%M %p"
 msgstr "Azken begirara: %I:%M %p"
 
-#. Translators: this a time in 24h format, i.e. "Last seen yesterday at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:339
+#. Translators: this a time in 24h format, i.e. "Last seen
+#. yesterday at 23:04".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:349
 #, no-c-format
 msgid "Last seen yesterday at %H:%M"
 msgstr "Azken begirada: Atzo, %H:%M"
 
-#. Translators: this is a time in 12h format, i.e. "Last seen Yesterday at 11:04
-#. PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:346
+#. Translators: this is a time in 12h format, i.e. "Last
+#. seen Yesterday at 11:04 PM".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:359
 #, no-c-format
 msgid "Last seen yesterday at %I:%M %p"
 msgstr "Azken begirada: Atzo, %I:%M %p"
 
-#. Translators: this is the name of the week day followed by a time in 24h
-#. format, i.e. "Last seen Monday at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:357
+#. Translators: this is the name of the week day followed by
+#. a time in 24h format, i.e. "Last seen Monday at 23:04".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:373
 #, no-c-format
 msgid "Last seen %A at %H:%M"
 msgstr "Azken begirada: %A at %H:%M"
 
-#. Translators: this is the week day name followed by a time in 12h format, i.e.
-#. "Last seen Monday at 11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:364
+#. Translators: this is the week day name followed by a time
+#. in 12h format, i.e. "Last seen Monday at 11:04 PM".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:383
 #, no-c-format
 msgid "Last seen %A at %I:%M %p"
 msgstr "Azken begirada: %A at %I:%M %p"
 
-#. Translators: this is the month and day and the time in 24h format, i.e. "Last
-#. seen February 3 at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:373
+#. Translators: this is the month and day and the time in
+#. 24h format, i.e. "Last seen February 3 at 23:04".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:395
 #, no-c-format
 msgid "Last seen %B %-e at %H:%M"
 msgstr "Azken begirada: %B %-e, %H:%M"
 
-#. Translators: this is the month and day and the time in 12h format, i.e. "Last
-#. seen February 3 at 11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:380
+#. Translators: this is the month and day and the time in
+#. 12h format, i.e. "Last seen February 3 at 11:04 PM".
+#. Do not change the time format as it will follow the
+#. system settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:405
 #, no-c-format
 msgid "Last seen %B %-e at %I:%M %p"
 msgstr "Azken begirada: %B %-e at %I:%M %p"
 
-#. Translators: this is the full date and the time in 24h format, i.e. "Last
-#. seen February 3 2015 at 23:04".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:388
+#. Translators: this is the full date and the time in 24h
+#. format, i.e. "Last seen February 3 2015 at 23:04".
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:416
 #, no-c-format
 msgid "Last seen %B %-e %Y at %H:%M"
 msgstr "Azken begirada: %B %-e %Y, %H:%M"
 
-#. Translators: this is the full date and the time in 12h format, i.e. "Last
-#. seen February 3 2015 at 11:04 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session/user_sessions_list/user_session.rs:395
+#. Translators: this is the full date and the time in 12h
+#. format, i.e. "Last seen February 3 2015 at 11:04 PM".
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session/user_sessions_list/user_session.rs:426
 #, no-c-format
 msgid "Last seen %B %-e %Y at %I:%M %p"
 msgstr "Azken begirada: %B %-e %Y, %I:%M %p"
@@ -2889,8 +2932,8 @@ msgstr "Gelaren historia"
 
 #: src/session_view/content.blp:45 src/session_view/invite_request.blp:13
 #: src/session_view/invite_request.blp:37
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:138
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:383
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:142
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:385
 msgid "Invite Request"
 msgstr "Gonbidapen-eskaria"
 
@@ -2938,7 +2981,7 @@ msgstr "Ez da aurkitu bilaketarekin bat datorren erabiltzailerik"
 msgid "An error occurred while searching for matches"
 msgstr "Errorea gertatu da bat etortzeak bilatzean"
 
-#: src/session_view/create_direct_chat_dialog/mod.rs:160
+#: src/session_view/create_direct_chat_dialog/mod.rs:161
 msgid "An error occurred while searching for users"
 msgstr "Errorea gertatu da erabiltzaileak bilatzean"
 
@@ -2979,8 +3022,8 @@ msgid "Cannot be disabled later"
 msgstr "Ezin da geroago desgaitu"
 
 #: src/session_view/create_room_dialog.blp:128
-#: src/session_view/room_details/addresses_subpage/mod.rs:431
-#: src/session_view/room_details/general_page.rs:709
+#: src/session_view/room_details/addresses_subpage/mod.rs:432
+#: src/session_view/room_details/general_page.rs:713
 msgid "Main Address"
 msgstr "Helbide nagusia"
 
@@ -3069,31 +3112,36 @@ msgstr "Zerbitzari-zerrenda"
 msgid "Add Server"
 msgstr "Gehitu zerbitzaria"
 
-#: src/session_view/invite.blp:102
+#: src/session_view/invite.blp:103
+#: src/session_view/room_history/event_actions/properties_dialog.blp:85
+msgid "Show Profile"
+msgstr "Erakutsi profila"
+
+#: src/session_view/invite.blp:114
 msgid "_Decline"
 msgstr "_Ukatu"
 
-#: src/session_view/invite.blp:112 src/session_view/sidebar/mod.blp:38
+#: src/session_view/invite.blp:124 src/session_view/sidebar/mod.blp:38
 msgid "_Accept"
 msgstr "_Onartu"
 
-#. Translators: Do NOT translate the content between '{' and '}', these
-#. are variable names.
-#: src/session_view/invite.rs:189
+#. Translators: Do NOT translate the content between '{'
+#. and '}', these are variable names.
+#: src/session_view/invite.rs:192
 #, rust-format
 msgid "{user_name} ({user_id}) invited you"
 msgstr "{user_name} ({user_id}) erabiltzaileak gonbidatu zaitu"
 
 #. Translators: Do NOT translate the content between '{' and '}', this
 #. is a variable name.
-#: src/session_view/invite.rs:239 src/session_view/sidebar/row.rs:724
+#: src/session_view/invite.rs:257 src/session_view/sidebar/row.rs:721
 #, rust-format
 msgid "Could not accept invitation for {room}"
 msgstr "Ezin izan da {room} gelaren gonbidapena onartu"
 
 #. Translators: Do NOT translate the content between '{' and '}', this
 #. is a variable name.
-#: src/session_view/invite.rs:278 src/session_view/sidebar/row.rs:714
+#: src/session_view/invite.rs:297 src/session_view/sidebar/row.rs:711
 #, rust-format
 msgid "Could not decline invitation for {room}"
 msgstr "Ezin izan da {room} gelaren gonbidapena ukatu"
@@ -3141,11 +3189,11 @@ msgstr "Pantaila osoa"
 msgid "Exit Fullscreen"
 msgstr "Irten pantaila osotik"
 
-#: src/session_view/media_viewer.rs:478
+#: src/session_view/media_viewer.rs:482
 msgid "Image copied to clipboard"
 msgstr "Irudia arbelean kopiatu da"
 
-#: src/session_view/media_viewer.rs:518
+#: src/session_view/media_viewer.rs:522
 #: src/session_view/room_history/event_actions/group.rs:63
 msgid "Message link copied to clipboard"
 msgstr "Mezuaren esteka arbelean kopiatu da"
@@ -3186,82 +3234,82 @@ msgstr "Gehitu helbide publikoa"
 msgid "Register Local Address"
 msgstr "Erregistratu helbide publikoa"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:328
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:329
 #, rust-format
 msgid "Local Addresses on {homeserver}"
 msgstr "Helbide lokalak hemen: {homeserver}"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:390
+#: src/session_view/room_details/addresses_subpage/mod.rs:391
 msgid "Remove address"
 msgstr "Kendu helbidea"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:394
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:395
 #, rust-format
 msgid "Remove “{address}”"
 msgstr "Kendu “{address}”"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:455
+#: src/session_view/room_details/addresses_subpage/mod.rs:456
 msgid "Set as main address"
 msgstr "Ezarri helbide nagusi gisa"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:461
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:462
 #, rust-format
 msgid "Set “{address}” as main address"
 msgstr "Ezarri “{address}” helbide nagusi gisa"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:504
+#: src/session_view/room_details/addresses_subpage/mod.rs:505
 msgid "Could not remove public address"
 msgstr "Ezin da helbide publikoa kendu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:529
+#: src/session_view/room_details/addresses_subpage/mod.rs:530
 msgid "Could not set main public address"
 msgstr "Ezin da helbide publiko nagusia ezarri"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:577
+#: src/session_view/room_details/addresses_subpage/mod.rs:578
 msgid "Could not add public address"
 msgstr "Ezin da helbide publikoa gehitu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:581
+#: src/session_view/room_details/addresses_subpage/mod.rs:582
 msgid "This address is not registered as a local address"
 msgstr "Helbide hau ez dago erregistratuta helbide lokal gisa"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:584
+#: src/session_view/room_details/addresses_subpage/mod.rs:585
 msgid "This address does not belong to this room"
 msgstr "Helbide hau ez da gela honetakoa"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:639
+#: src/session_view/room_details/addresses_subpage/mod.rs:640
 msgid "Unregister local address"
 msgstr "Kendu helbide lokala erregistrotik"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:643
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:644
 #, rust-format
 msgid "Unregister “{address}”"
 msgstr "Kendu “{address}” erregistrotik"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:679
+#: src/session_view/room_details/addresses_subpage/mod.rs:680
 msgid "Could not unregister local address"
 msgstr "Ezin da helbide lokala erregistrotik kendu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/addresses_subpage/mod.rs:712
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/addresses_subpage/mod.rs:713
 #, rust-format
 msgid "Register “{address}”"
 msgstr "Erregistratu “{address}”"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:749
+#: src/session_view/room_details/addresses_subpage/mod.rs:750
 msgid "Could not register local address"
 msgstr "Ezin da helbide lokala erregistratu"
 
-#: src/session_view/room_details/addresses_subpage/mod.rs:753
+#: src/session_view/room_details/addresses_subpage/mod.rs:754
 msgid "This address is already registered"
 msgstr "Helbide hau dagoeneko erregistratuta dago"
 
@@ -3289,15 +3337,15 @@ msgstr "Benetan kendu nahi duzu avatarra gela honetatik?"
 msgid "Room name saved successfully"
 msgstr "Gelaren izena ongi gorde da"
 
-#: src/session_view/room_details/edit_details_subpage.rs:397
+#: src/session_view/room_details/edit_details_subpage.rs:398
 msgid "Could not change room name"
 msgstr "Ezin da gelaren izena aldatu"
 
-#: src/session_view/room_details/edit_details_subpage.rs:435
+#: src/session_view/room_details/edit_details_subpage.rs:436
 msgid "Room description saved successfully"
 msgstr "Gelaren deskribapena ongi gorde da"
 
-#: src/session_view/room_details/edit_details_subpage.rs:511
+#: src/session_view/room_details/edit_details_subpage.rs:513
 msgid "Could not change room description"
 msgstr "Ezin da gelaren deskribapena aldatu"
 
@@ -3311,7 +3359,7 @@ msgid "Edit Details"
 msgstr "Editatu xehetasunak"
 
 #: src/session_view/room_details/general_page.blp:72
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:425
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:427
 msgid "There are no members in this room"
 msgstr "Gela honetan ez dago kiderik"
 
@@ -3404,7 +3452,7 @@ msgid "Matrix room ID copied to clipboard"
 msgstr "Matrix gelaren IDa arbelean kopiatu da"
 
 #: src/session_view/room_details/general_page.blp:240
-#: src/session_view/room_details/permissions/permissions_subpage.blp:159
+#: src/session_view/room_details/permissions/permissions_subpage.blp:165
 msgid "Enable Encryption"
 msgstr "Gaitu zifratzea"
 
@@ -3427,108 +3475,108 @@ msgstr "Eguneratu…"
 msgid "Federation"
 msgstr "Federazioa"
 
-#: src/session_view/room_details/general_page.rs:486
-#: src/session_view/room_details/general_page.rs:537
-#: src/session_view/room_details/invite_subpage/list.rs:260
+#: src/session_view/room_details/general_page.rs:488
+#: src/session_view/room_details/general_page.rs:541
+#: src/session_view/room_details/invite_subpage/list.rs:261
 msgid "Member"
 msgstr "Kidea"
 
-#: src/session_view/room_details/general_page.rs:488
-#: src/session_view/room_details/general_page.rs:539
+#: src/session_view/room_details/general_page.rs:490
+#: src/session_view/room_details/general_page.rs:543
 msgid "Members"
 msgstr "Kideak"
 
-#: src/session_view/room_details/general_page.rs:664
+#: src/session_view/room_details/general_page.rs:668
 msgid "Could not change notifications setting"
 msgstr "Ezin da jakinarazpenen ezarpena aldatu"
 
-#: src/session_view/room_details/general_page.rs:704
-#: src/session_view/room_details/general_page.rs:743
+#: src/session_view/room_details/general_page.rs:708
+#: src/session_view/room_details/general_page.rs:747
 msgid "Copy address"
 msgstr "Kopiatu helbidea"
 
-#: src/session_view/room_details/general_page.rs:705
-#: src/session_view/room_details/general_page.rs:744
+#: src/session_view/room_details/general_page.rs:709
+#: src/session_view/room_details/general_page.rs:748
 msgid "Address copied to clipboard"
 msgstr "Helbidea arbelean kopiatu da"
 
-#: src/session_view/room_details/general_page.rs:786
+#: src/session_view/room_details/general_page.rs:790
 msgid "Room link copied to clipboard"
 msgstr "Gelaren esteka arbelean kopiatu da"
 
-#: src/session_view/room_details/general_page.rs:845
+#: src/session_view/room_details/general_page.rs:849
 msgid "Could not change guest access"
 msgstr "Ezin izan da gonbidatuen sarbidea aldatu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_details/general_page.rs:862
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_details/general_page.rs:866
 #, rust-format
 msgid "Publish in the {homeserver} directory"
 msgstr "Argitaratu {homeserver} direktorioan"
 
-#: src/session_view/room_details/general_page.rs:937
+#: src/session_view/room_details/general_page.rs:941
 msgid "Could not publish room in directory"
 msgstr "Ezin izan da gela direktorioan argitaratu"
 
-#: src/session_view/room_details/general_page.rs:939
+#: src/session_view/room_details/general_page.rs:943
 msgid "Could not unpublish room from directory"
 msgstr "Ezin izan da gela direktorioan argitaratzetik kendu"
 
-#: src/session_view/room_details/general_page.rs:957
+#: src/session_view/room_details/general_page.rs:961
 #: src/session_view/room_details/history_visibility_subpage.blp:53
 msgid "Anyone, even if they are not in the room"
 msgstr "Edonor, baita gelan ez badago ere"
 
-#: src/session_view/room_details/general_page.rs:960
+#: src/session_view/room_details/general_page.rs:964
 #: src/session_view/room_details/history_visibility_subpage.blp:59
 msgid "Members only, since this option was selected"
 msgstr "Kideak soilik, aukera hau hautatu denetik"
 
-#: src/session_view/room_details/general_page.rs:962
+#: src/session_view/room_details/general_page.rs:966
 #: src/session_view/room_details/history_visibility_subpage.blp:65
 msgid "Members only, since they were invited"
 msgstr "Kideak soilik, gonbidatu direnetik"
 
-#: src/session_view/room_details/general_page.rs:964
+#: src/session_view/room_details/general_page.rs:968
 #: src/session_view/room_details/history_visibility_subpage.blp:71
 msgid "Members only, since they joined the room"
 msgstr "Kideak soilik, gelarekin bat egin dutenetik"
 
-#: src/session_view/room_details/general_page.rs:1016
+#: src/session_view/room_details/general_page.rs:1020
 msgid "Enable Encryption?"
 msgstr "Gaitu zifratzea?"
 
-#: src/session_view/room_details/general_page.rs:1017
+#: src/session_view/room_details/general_page.rs:1021
 msgid ""
 "Enabling encryption will prevent new members to read the history before they "
 "arrived. This cannot be disabled later."
 msgstr "Zifratzea gaitzen bada, kide berriek ezingo dute haiek iritsi baino lehenagoko historia irakurri. Hau ezin da desegin geroago."
 
-#: src/session_view/room_details/general_page.rs:1022
-#: src/session_view/sidebar/mod.rs:353 src/session_view/sidebar/mod.rs:359
+#: src/session_view/room_details/general_page.rs:1026
+#: src/session_view/sidebar/mod.rs:355 src/session_view/sidebar/mod.rs:361
 msgid "Enable"
 msgstr "Gaitu"
 
-#: src/session_view/room_details/general_page.rs:1033
+#: src/session_view/room_details/general_page.rs:1037
 msgid "Could not enable encryption"
 msgstr "Ezin izan da zifratzea gaitu"
 
 #. Translators: As in, 'Room federated'.
-#: src/session_view/room_details/general_page.rs:1093
+#: src/session_view/room_details/general_page.rs:1097
 msgid "Federated"
 msgstr "Federatuta"
 
 #. Translators: As in, 'Room not federated'.
-#: src/session_view/room_details/general_page.rs:1096
+#: src/session_view/room_details/general_page.rs:1100
 msgid "Not federated"
 msgstr "Ez federatua"
 
-#: src/session_view/room_details/general_page.rs:1130
+#: src/session_view/room_details/general_page.rs:1134
 msgid "Room upgraded successfully"
 msgstr "Gela ongi eguneratu da"
 
-#: src/session_view/room_details/general_page.rs:1134
+#: src/session_view/room_details/general_page.rs:1138
 msgid "Could not upgrade room"
 msgstr "Ezin izan da gela eguneratu"
 
@@ -3580,12 +3628,12 @@ msgstr "Fitxategien historia"
 #: src/session_view/room_details/history_viewer/file_row.rs:143
 #: src/session_view/room_history/message_row/file.blp:24
 #: src/session_view/room_history/message_row/file.blp:28
-#: src/utils/matrix/media_message.rs:231
+#: src/utils/matrix/media_message.rs:232
 msgid "Save File"
 msgstr "Gorde fitxategia"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/session_view/room_details/history_viewer/file_row.rs:74
 #, rust-format
 msgid "Save {filename}"
@@ -3600,7 +3648,7 @@ msgid "Open File"
 msgstr "Ireki fitxategia"
 
 #: src/session_view/room_details/history_viewer/file_row.rs:157
-#: src/utils/matrix/media_message.rs:250
+#: src/utils/matrix/media_message.rs:251
 msgid "Could not save file"
 msgstr "Ezin da fitxategia gorde"
 
@@ -3632,7 +3680,7 @@ msgstr "_Gorde"
 msgid "Could not change who can read history"
 msgstr "Ezin da aldatu historia nork irakurri dezakeen"
 
-#: src/session_view/room_details/invite_subpage/list.rs:261
+#: src/session_view/room_details/invite_subpage/list.rs:262
 msgid "Banned"
 msgstr "Debekatua"
 
@@ -3662,14 +3710,14 @@ msgstr "Erabiltzaileak bilatzen"
 
 #. Translators: Do NOT translate the content between '{' and '}', these
 #. are variable names.
-#: src/session_view/room_details/invite_subpage/mod.rs:235
+#: src/session_view/room_details/invite_subpage/mod.rs:236
 #, rust-format
 msgid "Could not invite {user} to {room}"
 msgstr "Ezin da {user} erabiltzailea {room} gelara gonbidatu"
 
 #. Translators: Do NOT translate the content between '{' and '}', these
 #. are variable names. The count is always greater than 1.
-#: src/session_view/room_details/invite_subpage/mod.rs:247
+#: src/session_view/room_details/invite_subpage/mod.rs:248
 #, rust-format
 msgid "Could not invite 1 user to {room}"
 msgid_plural "Could not invite {n} users to {room}"
@@ -3702,14 +3750,16 @@ msgstr "Ezin da aldatu nor batu daitekeen"
 msgid "Identity Verified"
 msgstr "Identitatea egiaztatu da"
 
-#. Translators: This is plural, as in 'Invited Room Members'.
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:124
+#. Translators: This is plural, as in 'Invited Room
+#. Members'.
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:126
 msgctxt "members"
 msgid "Invited"
 msgstr "Gonbidatua"
 
-#. Translators: This is plural, as in 'Banned Room Members'.
-#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:133
+#. Translators: This is plural, as in 'Banned Room
+#. Members'.
+#: src/session_view/room_details/members_page/members_list_view/membership_subpage_row.rs:137
 msgctxt "members"
 msgid "Banned"
 msgstr "Debekatua"
@@ -3729,60 +3779,60 @@ msgid "Search for room members"
 msgstr "Bilatu gelako kideen artean"
 
 #: src/session_view/room_details/members_page/members_list_view/mod.blp:73
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:339
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:341
 msgid "Could not load the full list of room members"
 msgstr "Ezin izan da gelako kide guztien zerrenda osoa kargatu"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:362
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:364
 msgid "Room Member"
 msgstr "Gelakidea"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:364
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:366
 msgid "Room Members"
 msgstr "Gelakideak"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:369
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:371
 msgid "Invited Room Member"
 msgstr "Gonbidatutako gelakidea"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:371
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:373
 msgid "Invited Room Members"
 msgstr "Gonbidatutako gelakideak"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:376
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:378
 msgid "Banned Room Member"
 msgstr "Debekatutako gelakidea"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:378
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:380
 msgid "Banned Room Members"
 msgstr "Debekatutako gelakideak"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:424
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:426
 #: src/session_view/room_details/permissions/members_subpage.blp:51
 msgid "No Room Members"
 msgstr "Ez dago kiderik gelan"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:429
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:431
 msgid "No Invited Room Members"
 msgstr "Ez dago gonbidatutako kiderik gelan"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:430
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:432
 msgid "There are no invited members in this room"
 msgstr "Ez dago kiderik gonbidatuta gela honetan"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:434
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:436
 msgid "No Banned Room Members"
 msgstr "Ez dago debekatutako kiderik gelan"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:435
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:437
 msgid "There are no banned members in this room"
 msgstr "Ez dago debekatutako kiderik gela honetan"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:439
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:441
 msgid "No Invite Requests"
 msgstr "Ez dago gonbidapen-eskaririk"
 
-#: src/session_view/room_details/members_page/members_list_view/mod.rs:440
+#: src/session_view/room_details/members_page/members_list_view/mod.rs:442
 msgid "There are no invite requests in this room"
 msgstr "Ez dago gonbidapen-eskaririk gela honetan"
 
@@ -3818,7 +3868,7 @@ msgstr "Ez da aurkitu bilaketarekin bat datorren gela-erabiltzailerik"
 
 #. Translators: value used to assign room member roles.
 #: src/session_view/room_details/permissions/members_subpage.blp:6
-#: src/session_view/room_details/permissions/permissions_subpage.blp:282
+#: src/session_view/room_details/permissions/permissions_subpage.blp:288
 msgid "Members With Assigned Power Levels"
 msgstr "Esleitutako botere-mailak dituzten kideak"
 
@@ -3836,13 +3886,13 @@ msgid ""
 msgstr "Ez dago esleitutako botere-mailak dituen kiderik gela honetan"
 
 #: src/session_view/room_details/permissions/permissions_subpage.blp:44
-msgid "Room Actions"
-msgstr "Gelaren ekintzak"
+msgid "Message Actions"
+msgstr "Mezu-ekintzak"
 
 #. Translators: value used to assign room member roles.
 #: src/session_view/room_details/permissions/permissions_subpage.blp:46
-msgid "Power level required to perform different actions in the room"
-msgstr "Gelan ekintzak gauzatzeko behar den botere-maila"
+msgid "Power level required to perform message-related actions"
+msgstr "Mezuei lotutako ekintzak gauzatzeko behar den botere-maila"
 
 #: src/session_view/room_details/permissions/permissions_subpage.blp:49
 msgid "Send Messages"
@@ -3860,68 +3910,77 @@ msgstr "Kendu beste kideen mezuak"
 msgid "Notify Entire Room"
 msgstr "Jakinarazi gela osoari"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:93
-msgid "Change Room Settings"
-msgstr "Aldatu gelaren ezarpenak"
+#: src/session_view/room_details/permissions/permissions_subpage.blp:94
+msgid "Room Settings Actions"
+msgstr "Gelen ezarpen-ekintzak"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:104
-msgid "Change Room Name"
-msgstr "Aldatu gelaren izena"
+#. Translators: value used to assign room member roles.
+#: src/session_view/room_details/permissions/permissions_subpage.blp:96
+msgid "Power level required to change room settings"
+msgstr "Gelen ezarpenak aldatzeko behar den botere-maila"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:115
-msgid "Change Room Description"
-msgstr "Aldatu gelaren deskribapena"
+#: src/session_view/room_details/permissions/permissions_subpage.blp:99
+msgid "Change Settings"
+msgstr "Aldatu ezarpenak"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:126
-msgid "Change Room Avatar"
-msgstr "Aldatu gelaren avatarra"
+#: src/session_view/room_details/permissions/permissions_subpage.blp:110
+msgid "Change Name"
+msgstr "Aldatu izena"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:137
+#: src/session_view/room_details/permissions/permissions_subpage.blp:121
+msgid "Change Description"
+msgstr "Aldatu deskribapena"
+
+#: src/session_view/room_details/permissions/permissions_subpage.blp:132
+msgid "Change Avatar"
+msgstr "Aldatu avatarra"
+
+#: src/session_view/room_details/permissions/permissions_subpage.blp:143
 msgid "Change Addresses"
 msgstr "Aldatu helbideak"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:148
+#: src/session_view/room_details/permissions/permissions_subpage.blp:154
 msgid "Change Who Can Read History"
 msgstr "Aldatu historia nork irakurri dezakeen"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:170
+#: src/session_view/room_details/permissions/permissions_subpage.blp:176
 msgid "Change Permissions"
 msgstr "Aldatu baimenak"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:181
+#: src/session_view/room_details/permissions/permissions_subpage.blp:187
 msgid "Change Server Access Control List"
 msgstr "Aldatu zerbitzaria atzitzeko kontrol-zerrenda"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:192
+#: src/session_view/room_details/permissions/permissions_subpage.blp:198
 msgid "Upgrade Room"
 msgstr "Eguneratu gela"
 
-#: src/session_view/room_details/permissions/permissions_subpage.blp:204
+#: src/session_view/room_details/permissions/permissions_subpage.blp:210
 msgid "Member Actions"
 msgstr "Kideen ekintzak"
 
 #. Translators: value used to assign room member roles.
-#: src/session_view/room_details/permissions/permissions_subpage.blp:206
+#: src/session_view/room_details/permissions/permissions_subpage.blp:212
 msgid "Power level required to perform different actions on room members"
 msgstr "Gela-kideengan ekintzak gauzatzeko behar den botere-maila"
 
 #. Translators: value used to assign room member roles.
-#: src/session_view/room_details/permissions/permissions_subpage.blp:247
+#: src/session_view/room_details/permissions/permissions_subpage.blp:253
 msgid "Members Power Levels"
 msgstr "Kideen botere-mailak"
 
 #. Translators: value used to assign room member roles.
-#: src/session_view/room_details/permissions/permissions_subpage.blp:249
+#: src/session_view/room_details/permissions/permissions_subpage.blp:255
 msgid "Power levels defined for all members of the room"
 msgstr "Gelako kide guztietarako definitutako botere-mailak"
 
 #. Translators: value used to assign room member roles.
-#: src/session_view/room_details/permissions/permissions_subpage.blp:253
-#: src/session_view/room_details/permissions/permissions_subpage.blp:267
+#: src/session_view/room_details/permissions/permissions_subpage.blp:259
+#: src/session_view/room_details/permissions/permissions_subpage.blp:273
 msgid "Default Power Level"
 msgstr "Botere-maila lehenetsia"
 
-#: src/session_view/room_details/permissions/permissions_subpage.rs:584
+#: src/session_view/room_details/permissions/permissions_subpage.rs:585
 msgid "Could not save permissions"
 msgstr "Ezin dira baimenak gorde"
 
@@ -4002,23 +4061,29 @@ msgstr "Irteerako deia"
 msgid "This is the start of the visible history"
 msgstr "Hau historia ikusgaiaren hasiera da"
 
-#. Translators: This is a date format in the day divider without the
-#. year. For example, "Friday, May 5".
-#. Please use `-` before specifiers that add spaces on single
-#. digits. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/divider_row.rs:102
+#. Translators: This is a date format in the day divider
+#. without the year. For example, "Friday, May 5".
+#. Please use `-` before specifiers that add spaces on
+#. single digits.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/divider_row.rs:105
 msgid "%A, %B %-e"
 msgstr "%A, %B %-e"
 
-#. Translators: This is a date format in the day divider with the
-#. year. For ex. "Friday, May 5, 2023".
-#. Please use `-` before specifiers that add spaces on single
-#. digits. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/divider_row.rs:108
+#. Translators: This is a date format in the day divider
+#. with the year. For ex. "Friday, May 5, 2023".
+#. Please use `-` before specifiers that add spaces on
+#. single digits.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/divider_row.rs:114
 msgid "%A, %B %-e, %Y"
 msgstr "%A, %B %-e, %Y"
 
-#: src/session_view/room_history/divider_row.rs:115
+#: src/session_view/room_history/divider_row.rs:121
 msgid "New Messages"
 msgstr "Mezu berriak"
 
@@ -4061,48 +4126,52 @@ msgstr "_Propietateak"
 msgid "_Discard"
 msgstr "_Baztertu"
 
-#: src/session_view/room_history/event_actions/context_menu.blp:98
+#: src/session_view/room_history/event_actions/context_menu.blp:96
+msgid "_Discard Edit"
+msgstr "_Baztertu edizioa"
+
+#: src/session_view/room_history/event_actions/context_menu.blp:104
 msgid "Rep_ort…"
 msgstr "_Jakinarazi…"
 
-#: src/session_view/room_history/event_actions/context_menu.blp:104
+#: src/session_view/room_history/event_actions/context_menu.blp:110
 msgid "Re_move"
 msgstr "_Kendu"
 
 #: src/session_view/room_history/event_actions/context_menu.rs:83
-#: src/session_view/sidebar/mod.rs:405
+#: src/session_view/sidebar/mod.rs:407
 msgid "Context Menu"
 msgstr "Testuinguru-menua"
 
-#: src/session_view/room_history/event_actions/group.rs:337
+#: src/session_view/room_history/event_actions/group.rs:355
 msgid "Thumbnail copied to clipboard"
 msgstr "Miniatura arbelean kopiatu da"
 
-#: src/session_view/room_history/event_actions/group.rs:511
+#: src/session_view/room_history/event_actions/group.rs:529
 msgid "Text copied to clipboard"
 msgstr "Testua arbelean kopiatu da"
 
-#: src/session_view/room_history/event_actions/group.rs:578
+#: src/session_view/room_history/event_actions/group.rs:596
 msgid "Remove Message?"
 msgstr "Kendu mezua?"
 
-#: src/session_view/room_history/event_actions/group.rs:580
+#: src/session_view/room_history/event_actions/group.rs:598
 msgid "Do you really want to remove this message? This cannot be undone."
 msgstr "Benetan kendu nahi duzu mezu hau? Ekintza ezin da desegin."
 
-#: src/session_view/room_history/event_actions/group.rs:594
+#: src/session_view/room_history/event_actions/group.rs:612
 msgid "Could not remove message"
 msgstr "Ezin izan da mezua kendu"
 
-#: src/session_view/room_history/event_actions/group.rs:609
+#: src/session_view/room_history/event_actions/group.rs:627
 msgid "Could not toggle reaction"
 msgstr "Ezin izan da erreakzioa txandakatu"
 
-#: src/session_view/room_history/event_actions/group.rs:641
+#: src/session_view/room_history/event_actions/group.rs:659
 msgid "Report Event?"
 msgstr "Jakinarazi gertaera?"
 
-#: src/session_view/room_history/event_actions/group.rs:643
+#: src/session_view/room_history/event_actions/group.rs:661
 msgid ""
 "Reporting an event will send its unique ID to the administrator of your "
 "homeserver. The administrator will not be able to see the content of the "
@@ -4110,19 +4179,23 @@ msgid ""
 msgstr "Gertaera baten berri ematen denean, bere ID bakarra zerbitzariaren administratzaileari bidaliko zaio. Administratzaileak ezin izango du ikusi gertaeraren edukia hura zifratuta edo estalita badago."
 
 #. Translators: This is a verb, as in 'Report Event'.
-#: src/session_view/room_history/event_actions/group.rs:650
+#: src/session_view/room_history/event_actions/group.rs:668
 msgid "Report"
 msgstr "Jakinarazi"
 
-#: src/session_view/room_history/event_actions/group.rs:668
+#: src/session_view/room_history/event_actions/group.rs:686
 msgid "Could not report event"
 msgstr "Ezin izan da gertaera jakinarazi"
 
-#: src/session_view/room_history/event_actions/group.rs:688
+#: src/session_view/room_history/event_actions/group.rs:706
 msgid "Could not discard message"
 msgstr "Ezin izan da mezua baztertu"
 
-#: src/session_view/room_history/event_actions/group.rs:717
+#: src/session_view/room_history/event_actions/group.rs:730
+msgid "Could not discard edit"
+msgstr "Ezin da edizioa baztertu"
+
+#: src/session_view/room_history/event_actions/group.rs:759
 msgid "Revoking invite…"
 msgstr "Gonbidapena bertan behera uzten…"
 
@@ -4165,10 +4238,6 @@ msgstr "Gelaren IDa arbelean kopiatu da"
 #: src/session_view/room_history/event_actions/properties_dialog.blp:75
 msgid "Sender ID"
 msgstr "Bidaltzailearen IDa"
-
-#: src/session_view/room_history/event_actions/properties_dialog.blp:85
-msgid "Show Profile"
-msgstr "Erakutsi profila"
 
 #: src/session_view/room_history/event_actions/properties_dialog.blp:96
 #: src/session_view/room_history/event_actions/properties_dialog.blp:142
@@ -4229,17 +4298,23 @@ msgstr "Bidaltze-ordua: {time}"
 
 #. Translators: this is a date and a time in 12h format.
 #. For example, "May 5 at 01:20 PM".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/member_timestamp/row.rs:109
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/member_timestamp/row.rs:112
 msgid "%B %-e at %I:%M %p"
 msgstr "%B %-e, %I:%M %p"
 
 #. Translators: this is a date and a time in 24h format.
 #. For example, "May 5 at 13:20".
-#. Do not change the time format as it will follow the system settings.
-#. See `man strftime` or the documentation of g_date_time_format for the available specifiers: <https://docs.gtk.org/glib/method.DateTime.format.html>
-#: src/session_view/room_history/member_timestamp/row.rs:115
+#. Do not change the time format as it will follow the system
+#. settings.
+#. See `man strftime` or the documentation of
+#. g_date_time_format for the available specifiers:
+#. <https://docs.gtk.org/glib/method.DateTime.format.html>
+#: src/session_view/room_history/member_timestamp/row.rs:121
 msgid "%B %-e at %H:%M"
 msgstr "%B %-e, %H:%M"
 
@@ -4304,8 +4379,8 @@ msgstr "Editatua"
 msgid "Show Sender Profile"
 msgstr "Erakutsi bidaltzailearen profila"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/message_row/reaction/mod.rs:200
 #, rust-format
 msgid "1 member reacted with {reaction_key}"
@@ -4327,12 +4402,12 @@ msgid "In Reply To"
 msgstr "Honi erantzunez:"
 
 #. Translators: This is a verb, as in 'Mention user'.
-#: src/session_view/room_history/message_row/sender_name.rs:186
+#: src/session_view/room_history/message_row/sender_name.rs:187
 msgid "Mention"
 msgstr "Aipamena"
 
 #. Translators: this is the fallback title for an expander.
-#: src/session_view/room_history/message_row/text/widgets.rs:465
+#: src/session_view/room_history/message_row/text/widgets.rs:467
 msgid "Details"
 msgstr "Xehetasunak"
 
@@ -4344,40 +4419,40 @@ msgstr "Egin klik aurrebista erakusteko"
 msgid "Hide media preview"
 msgstr "Ezkutatu multimedia-aurrebista"
 
-#: src/session_view/room_history/message_row/visual_media.rs:553
+#: src/session_view/room_history/message_row/visual_media.rs:554
 msgid "Image"
 msgstr "Irudia"
 
-#: src/session_view/room_history/message_row/visual_media.rs:554
+#: src/session_view/room_history/message_row/visual_media.rs:555
 msgid "Sticker"
 msgstr "Eranskailua"
 
-#: src/session_view/room_history/message_row/visual_media.rs:555
+#: src/session_view/room_history/message_row/visual_media.rs:556
 msgid "Video"
 msgstr "Bideoa"
 
-#: src/session_view/room_history/message_row/visual_media.rs:560
+#: src/session_view/room_history/message_row/visual_media.rs:561
 #, rust-format
 msgid "Image: {filename}"
 msgstr "Irudia: {filename}"
 
-#: src/session_view/room_history/message_row/visual_media.rs:563
+#: src/session_view/room_history/message_row/visual_media.rs:564
 #, rust-format
 msgid "Sticker: {filename}"
 msgstr "Eranskailua: {filename}"
 
-#: src/session_view/room_history/message_row/visual_media.rs:566
+#: src/session_view/room_history/message_row/visual_media.rs:567
 #, rust-format
 msgid "Video: {filename}"
 msgstr "Bideoa: {filename}"
 
-#: src/session_view/room_history/message_row/visual_media.rs:740
-#: src/utils/media/image/mod.rs:932
+#: src/session_view/room_history/message_row/visual_media.rs:744
+#: src/utils/media/image/mod.rs:933
 msgid "Could not retrieve media"
 msgstr "Ezin dira multimedia-elementuak eskuratu"
 
-#: src/session_view/room_history/message_row/visual_media.rs:789
-#: src/utils/media/image/mod.rs:934
+#: src/session_view/room_history/message_row/visual_media.rs:794
+#: src/utils/media/image/mod.rs:935
 msgid "An unexpected error occurred"
 msgstr "Ustekabeko errorea gertatu da"
 
@@ -4385,11 +4460,11 @@ msgstr "Ustekabeko errorea gertatu da"
 msgid "_Send"
 msgstr "_Bidali"
 
-#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:685
+#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:689
 msgid "Public Room Mention Auto-completion"
 msgstr "Gela publikoaren aipamenaren osatze automatikoa"
 
-#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:687
+#: src/session_view/room_history/message_toolbar/completion/completion_popover.rs:691
 msgid "Room Member Mention Auto-completion"
 msgstr "Gelako kidearen aipamenaren osatze automatikoa"
 
@@ -4428,93 +4503,94 @@ msgstr "Bidali mezua"
 msgid "You don’t have permission to send messages to this room"
 msgstr "Ez duzu baimenik gela honetara mezuak bidaltzeko"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:372
+#: src/session_view/room_history/message_toolbar/mod.rs:373
 msgid "The conversation continues in a new room"
 msgstr "Berriketak gela berri batean jarraitzen du"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:374
+#: src/session_view/room_history/message_toolbar/mod.rs:375
 msgid "The conversation has ended"
 msgstr "Berriketa amaitu da"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name. In this string, 'Reply' is a noun.
-#: src/session_view/room_history/message_toolbar/mod.rs:540
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. In this string, 'Reply' is a
+#. noun.
+#: src/session_view/room_history/message_toolbar/mod.rs:543
 #, rust-format
 msgid "Reply to {user}"
 msgstr "Erantzun {user} erabiltzaileari"
 
 #. / Update the displayed related event for the given edit.
 #. Translators: In this string, 'Edit' is a noun.
-#: src/session_view/room_history/message_toolbar/mod.rs:558
+#: src/session_view/room_history/message_toolbar/mod.rs:561
 msgctxt "room-history"
 msgid "Edit"
 msgstr "Editatu"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:735
+#: src/session_view/room_history/message_toolbar/mod.rs:738
 msgid "Could not send reply"
 msgstr "Ezin da erantzuna bidali"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:751
+#: src/session_view/room_history/message_toolbar/mod.rs:772
 msgid "Could not send edit"
 msgstr "Ezin da edizioa bidali"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:762
+#: src/session_view/room_history/message_toolbar/mod.rs:783
 msgid "Could not send message"
 msgstr "Ezin da mezua bidali"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:808
+#: src/session_view/room_history/message_toolbar/mod.rs:830
 msgid "Your Location"
 msgstr "Zure kokalekua"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session_view/room_history/message_toolbar/mod.rs:868
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_history/message_toolbar/mod.rs:893
 #, rust-format
 msgid "User Location {geo_uri} at {iso8601_datetime}"
 msgstr "Erabiltzailearen kokalekua: {geo_uri} / {iso8601_datetime}"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:890
+#: src/session_view/room_history/message_toolbar/mod.rs:915
 msgid "Could not send location"
 msgstr "Ezin da kokalekua bidali"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:897
+#: src/session_view/room_history/message_toolbar/mod.rs:922
 msgid "The location request has been cancelled"
 msgstr "Kokaleku-eskaera bertan behera utzi da"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:898
+#: src/session_view/room_history/message_toolbar/mod.rs:923
 msgid "The location services are disabled"
 msgstr "Kokaleku-zerbitzuak desgaituta daude"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:899
+#: src/session_view/room_history/message_toolbar/mod.rs:924
 msgid "Could not retrieve current location"
 msgstr "Ezin izan da uneko kokalekua atzitu"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:934
+#: src/session_view/room_history/message_toolbar/mod.rs:959
 msgid "Could not send file"
 msgstr "Ezin da fitxategia bidali"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:988
+#: src/session_view/room_history/message_toolbar/mod.rs:1013
 msgid "Select File"
 msgstr "Hautatu fitxategia"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:990
+#: src/session_view/room_history/message_toolbar/mod.rs:1015
 msgid "Select"
 msgstr "Hautatu"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1005
+#: src/session_view/room_history/message_toolbar/mod.rs:1030
 msgid "Could not open file"
 msgstr "Ezin da fitxategia ireki"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1031
-#: src/session_view/room_history/message_toolbar/mod.rs:1039
+#: src/session_view/room_history/message_toolbar/mod.rs:1056
+#: src/session_view/room_history/message_toolbar/mod.rs:1064
 msgid "Error reading file"
 msgstr "Errorea fitxategia irakurtzean"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1100
+#: src/session_view/room_history/message_toolbar/mod.rs:1125
 msgid "Error getting image from clipboard"
 msgstr "Errorea irudia arbeletik eskuratzean"
 
-#: src/session_view/room_history/message_toolbar/mod.rs:1117
+#: src/session_view/room_history/message_toolbar/mod.rs:1142
 msgid "Error getting file from clipboard"
 msgstr "Errorea fitxategia arbeletik eskuratzean"
 
@@ -4562,43 +4638,43 @@ msgstr "Korritu beheraino"
 msgid "Drop Here to Send"
 msgstr "Jaregin hemen bidaltzeko"
 
-#: src/session_view/room_history/mod.rs:422
+#: src/session_view/room_history/mod.rs:424
 msgid "Error getting file from drop"
 msgstr "Errorea fitxategia jaregitetik eskuratzean"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a variable name.
-#: src/session_view/room_history/mod.rs:1027
-#: src/session_view/sidebar/row.rs:747
+#: src/session_view/room_history/mod.rs:1031
+#: src/session_view/sidebar/row.rs:744
 #, rust-format
 msgid "Could not leave {room}"
 msgstr "Ezin izan da {room} gela utzi"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a
 #. variable name.
-#: src/session_view/room_history/mod.rs:1050
-#: src/session_view/sidebar/row.rs:736
+#: src/session_view/room_history/mod.rs:1054
+#: src/session_view/sidebar/row.rs:733
 #, rust-format
 msgid "Could not join {room}"
 msgstr "Ezin izan da {room} gelarekin elkartu"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a variable name.
-#: src/session_view/room_history/mod.rs:1067
-#: src/session_view/sidebar/row.rs:780
+#: src/session_view/room_history/mod.rs:1071
+#: src/session_view/sidebar/row.rs:777
 #, rust-format
 msgid "Could not forget {room}"
 msgstr "Ezin izan da {room} gela ahaztu"
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
-#: src/session_view/room_history/mod.rs:1111
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_history/mod.rs:1116
 #, rust-format
 msgid "There is a pending invite request"
 msgid_plural "There are {n} pending invite requests"
 msgstr[0] "Gonbidapen-eskari bat zain dago"
 msgstr[1] "{n} gonbidapen-eskari zain daude"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/read_receipts_list/mod.rs:257
 #, rust-format
 msgid "Seen by 1 member"
@@ -4607,8 +4683,8 @@ msgstr[0] "Kide batek ikusi du"
 msgstr[1] "{n} kidek ikusi dute"
 
 #. / Update the tooltip of this list for a single member.
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and '}',
+#. this is a variable name.
 #: src/session_view/room_history/read_receipts_list/mod.rs:271
 #, rust-format
 msgid "Seen by {name}"
@@ -4618,10 +4694,10 @@ msgstr "Honek ikusi du: {name}"
 msgid "This room is encrypted from this point on."
 msgstr "Gela hau zifratuta dago oraindik aurrera."
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#. Translators: Do NOT translate the content between '{' and '}', these are
-#. variable names.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', these are variable names.
 #: src/session_view/room_history/state/content.rs:115
 #: src/session_view/room_history/state/content.rs:203
 #, rust-format
@@ -4638,8 +4714,8 @@ msgstr "Onartzen ez den egoera-gertaera bat jaso da."
 msgid "{user} joined this room."
 msgstr "{user} erabiltzailea gela honekin elkartu da."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/state/content.rs:171
 #, rust-format
 msgid "{user} left the room."
@@ -4687,8 +4763,8 @@ msgstr "{user} erabiltzaileak gonbidapena baztertu du."
 msgid "{sender} revoked the invitation for {user}."
 msgstr "{sender} bidaltzaileak {user} erabiltzailearen gonbidapena atzera bota du."
 
-#. Translators: Do NOT translate the content between '{' and '}', this
-#. is a variable name.
+#. Translators: Do NOT translate the content between '{'
+#. and '}', this is a variable name.
 #: src/session_view/room_history/state/content.rs:239
 #, rust-format
 msgid "{user} requested to be invited to this room."
@@ -4762,10 +4838,10 @@ msgstr "Berriketa beste gela batean hasi zen."
 msgid "The conversation starts here."
 msgstr "Berriketa hemen hasi zen."
 
-#. Translators: This is a change in the room, not a change between
-#. rooms. Do NOT translate the content between '{' and '}', this
-#. is a variable name.
-#: src/session_view/room_history/state/group_row.rs:224
+#. Translators: This is a change in the room, not a change
+#. between rooms. Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/room_history/state/group_row.rs:225
 #, rust-format
 msgid "1 room change"
 msgid_plural "{n} room changes"
@@ -4776,15 +4852,15 @@ msgstr[1] "{n} gela-aldaketa"
 msgid "Open Room Details"
 msgstr "Ireki gelaren xehetasunak"
 
-#. Translators: Do NOT translate the content between '{' and '}', these are
-#. variable names.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', these are variable names.
 #: src/session_view/room_history/typing_row.rs:135
 #, rust-format
 msgid "{user} is typing…"
 msgstr "{user} idazten ari da…"
 
-#. Translators: Do NOT translate the content between '{' and '}', these are
-#. variable names.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', these are variable names.
 #: src/session_view/room_history/typing_row.rs:142
 #, rust-format
 msgid "{n} member is typing…"
@@ -4800,8 +4876,8 @@ msgstr "Ezin da egiaztatzea onartu"
 msgid "Could not decline verification"
 msgstr "Ezin da egiaztatzea baztertu"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
 #: src/session_view/room_history/verification_info_bar.rs:166
 #, rust-format
 msgid "{user_name} wants to be verified"
@@ -4891,53 +4967,55 @@ msgstr "Gelen zerrenda"
 msgid "Allows to navigate between rooms"
 msgstr "Gelen artean nabigatzea ahalbidetzen du"
 
-#: src/session_view/sidebar/mod.rs:353
+#: src/session_view/sidebar/mod.rs:355
 msgid "No crypto identity"
 msgstr "Zifratze-nortasunik ez"
 
-#: src/session_view/sidebar/mod.rs:355
+#: src/session_view/sidebar/mod.rs:357
 msgid "Crypto identity incomplete"
 msgstr "Zifratze-nortasuna ez dago osatuta"
 
-#: src/session_view/sidebar/mod.rs:359
+#: src/session_view/sidebar/mod.rs:361
 msgid "Account recovery disabled"
 msgstr "Kontuaren berreskuratzea desgaituta dago"
 
-#: src/session_view/sidebar/mod.rs:362
+#: src/session_view/sidebar/mod.rs:364
 msgid "Account recovery incomplete"
 msgstr "Kontuaren berreskuratzea ez dago osatuta"
 
-#. Translators: A "call room" is a room where an audio or video call
-#. is always active, that users can join and leave at any time.
-#: src/session_view/sidebar/room_row.rs:257
+#. Translators: A "call room" is a room where an audio or video
+#. call is always active, that users can join and leave at any
+#. time.
+#: src/session_view/sidebar/room_row.rs:258
 msgid "Call room"
 msgstr "Dei-gela"
 
-#: src/session_view/sidebar/room_row.rs:262
+#: src/session_view/sidebar/room_row.rs:263
 msgid "Direct chat"
 msgstr "Berriketa zuzena"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name. Presented to screen readers for "call rooms".
-#. A "call room" is a room where an audio or video call is always active,
-#. that users can join and leave at any time.
-#: src/session_view/sidebar/room_row.rs:289
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. Presented to screen readers
+#. for "call rooms". A "call room" is a room where an audio
+#. or video call is always active, that users can join and
+#. leave at any time.
+#: src/session_view/sidebar/room_row.rs:291
 #, rust-format
 msgid "{name} (call room)"
 msgstr "{name} (call room)"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name. Presented to screen readers when a room is a direct chat with
-#. another user.
-#: src/session_view/sidebar/room_row.rs:297
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. Presented to screen readers
+#. when a room is a direct chat with another user.
+#: src/session_view/sidebar/room_row.rs:299
 #, rust-format
 msgid "Direct chat with {name}"
 msgstr "Berriketa zuzena {name} erabiltzailearekin"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name. Presented to screen readers when a room has notifications
-#. for unread messages.
-#: src/session_view/sidebar/room_row.rs:309
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name. Presented to screen readers
+#. when a room has notifications for unread messages.
+#: src/session_view/sidebar/room_row.rs:311
 #, rust-format
 msgid "1 notification"
 msgid_plural "{count} notifications"
@@ -4945,27 +5023,27 @@ msgstr[0] "Jakinarazpen 1"
 msgstr[1] "{count} jakinarazpen"
 
 #. Translators: Do NOT translate the content between '{' and '}', this is a variable name.
-#: src/session_view/sidebar/row.rs:756
+#: src/session_view/sidebar/row.rs:753
 #, rust-format
 msgid "Could not move {room} from {previous_category} to {new_category}"
 msgstr "Ezin izan da {room} gela {previous_category} kategoriatik {new_category} kategoriara eraman"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session_view/sidebar/row.rs:798
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/sidebar/row.rs:795
 #, rust-format
 msgid "Could not mark {room} as direct chat"
 msgstr "Ezin da {room} gela berriketa zuzen gisa markatu"
 
-#. Translators: Do NOT translate the content between '{' and '}', this is a
-#. variable name.
-#: src/session_view/sidebar/row.rs:803
+#. Translators: Do NOT translate the content between '{' and
+#. '}', this is a variable name.
+#: src/session_view/sidebar/row.rs:800
 #, rust-format
 msgid "Could not unmark {room} as direct chat"
 msgstr "Ezin zaio {room} gelari berriketa zuzenaren marka kendu"
 
-#. Translators: This is an action to join a room and put it in the "Favorites"
-#. section.
+#. Translators: This is an action to join a room and put it
+#. in the "Favorites" section.
 #: src/session_view/sidebar/section_row.rs:124
 msgid "Join Room as Favorite"
 msgstr "Elkartu gelarekin gogoko gisa"
@@ -4974,8 +5052,8 @@ msgstr "Elkartu gelarekin gogoko gisa"
 msgid "Join Room"
 msgstr "Elkartu gelara"
 
-#. Translators: This is an action to join a room and put it in the "Low
-#. Priority" section.
+#. Translators: This is an action to join a room and put it
+#. in the "Low Priority" section.
 #: src/session_view/sidebar/section_row.rs:128
 msgid "Join Room as Low Priority"
 msgstr "Elkartu gelarekin lehentasun baxuarekin"
@@ -5005,8 +5083,8 @@ msgstr "Irten gelatik"
 msgid "Move to Favorites"
 msgstr "Eraman gogokoetara"
 
-#. Translators: This is an action to rejoin a room and put it in the "Favorites"
-#. section.
+#. Translators: This is an action to rejoin a room and put
+#. it in the "Favorites" section.
 #: src/session_view/sidebar/section_row.rs:153
 msgid "Rejoin Room as Favorite"
 msgstr "Elkartu berriro gelarekin gogoko gisa"
@@ -5015,8 +5093,8 @@ msgstr "Elkartu berriro gelarekin gogoko gisa"
 msgid "Rejoin Room"
 msgstr "Elkartu berriro gelarekin"
 
-#. Translators: This is an action to rejoin a room and put it in the "Low
-#. Priority" section.
+#. Translators: This is an action to rejoin a room and put
+#. it in the "Low Priority" section.
 #: src/session_view/sidebar/section_row.rs:157
 msgid "Rejoin Room as Low Priority"
 msgstr "Elkartu berriro gelarekin lehentasun baxuarekin"
@@ -5122,8 +5200,8 @@ msgstr "Kredentzial baliogabeak."
 msgid "Account deactivated."
 msgstr "Kontua desaktibatu da."
 
-#. Translators: Do NOT translate the content between '{' and '}',
-#. this is a variable name.
+#. Translators: Do NOT translate the content between
+#. '{' and '}', this is a variable name.
 #: src/user_facing_error.rs:43
 #, rust-format
 msgid "Rate limit exceeded, retry in 1 second."
@@ -5163,7 +5241,7 @@ msgstr "Ezin da biltegia ireki."
 msgid "Voice Message"
 msgstr "Ahots-mezua"
 
-#: src/utils/matrix/media_message.rs:125
+#: src/utils/matrix/media_message.rs:126
 #, rust-format
 msgid "Voice Message From {datetime}"
 msgstr "Ahots-mezua, data: {datetime}"
@@ -5176,7 +5254,7 @@ msgstr "Ezin da saioaren ID bakarra sortu"
 msgid "Could not access the session tokens"
 msgstr "Ezin dira saioaren tokenak atzitu"
 
-#: src/utils/media/image/mod.rs:933
+#: src/utils/media/image/mod.rs:934
 msgid "Image format not supported"
 msgstr "Irudi-formatua ez da onartzen"
 
